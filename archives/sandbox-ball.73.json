@@ -1,0 +1,86 @@
+{
+  "setId": 72,
+  "date": "2026-11-28",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently third from bottom of the Premier League table today, Saturday, 28th November 2026?",
+      "options": ["Coventry City", "Manchester United", "Sunderland"],
+      "answer": "Sunderland",
+      "clue": "Known as \"The Black Cats,\" this Wearside club plays its home matches at the Stadium of Light.",
+      "funFact": "They sit 18th in the table on 8 points, occupying the final relegation spot ahead of Manchester United and Crystal Palace."
+    },
+    {
+      "id": 2,
+      "question": "Nottingham Forest played and won last night in the Friday night match; who did they beat?",
+      "options": ["Liverpool", "Coventry City", "Leeds United", "Chelsea"],
+      "answer": "Chelsea",
+      "clue": "A West London club that plays its home matches at Stamford Bridge.",
+      "funFact": "Forest claimed a massive three points under the Friday night floodlights against the West London visitors."
+    },
+    {
+      "id": 3,
+      "question": "What was the score in that match?",
+      "options": ["2-0", "1-0", "3-2"],
+      "answer": "3-2",
+      "clue": "A narrow one-goal victory for the hosts in which five goals were scored in total.",
+      "funFact": "Fans were treated to an end-to-end five-goal thriller on Friday night."
+    },
+    {
+      "id": 4,
+      "question": "Which Nottingham Forest player scored twice last night (Friday)?",
+      "options": ["Igor Jesus", "Daniel Muñoz", "Morgan Gibbs-White"],
+      "answer": "Morgan Gibbs-White",
+      "clue": "An English attacking midfielder who wears the number 10 shirt at the City Ground.",
+      "funFact": "The creative midfielder spearheaded Forest's attack with a decisive brace to sink the Blues."
+    },
+    {
+      "id": 5,
+      "question": "On this day in football history, 28th November 1862, which Midlands professional football club was formed, making it the world's oldest?",
+      "options": ["Birmingham City", "Aston Villa", "Leicester City", "Notts County"],
+      "answer": "Notts County",
+      "clue": "Nicknamed \"The Magpies,\" they play across the River Trent from local rivals Nottingham Forest.",
+      "funFact": "Formed in 1862, they were one of the 12 founding members of the Football League in 1888 and famously inspired Juventus's iconic black-and-white striped kits."
+    },
+    {
+      "id": 6,
+      "question": "Which country is Tottenham Hotspur midfielder Xavi Simons from?",
+      "options": ["Spain", "Belgium", "Peru", "Netherlands"],
+      "answer": "Netherlands",
+      "clue": "He represents the European footballing nation famously known as \"Oranje.\"",
+      "funFact": "Named after Barcelona legend Xavi Hernández, he developed in the youth academies of Barcelona and Paris Saint-Germain before starring at the international level."
+    },
+    {
+      "id": 7,
+      "question": "What squad number does Jordan Pickford wear for Everton?",
+      "options": ["21", "31", "41", "1"],
+      "answer": "1",
+      "clue": "The traditional single-digit number worn by a team's first-choice goalkeeper.",
+      "funFact": "He has worn Everton's primary goalkeeping jersey ever since arriving from Sunderland in 2017."
+    },
+    {
+      "id": 8,
+      "question": "How many Premier League titles has Pep Guardiola won?",
+      "options": ["3", "4", "5", "6"],
+      "answer": "6",
+      "clue": "An even single-digit number equal to three multiplied by two.",
+      "funFact": "He made English football history in 2023–24 by guiding Manchester City to an unprecedented fourth consecutive Premier League crown."
+    },
+    {
+      "id": 9,
+      "question": "Who is Arsenal's top scorer (in all competitions) so far this season?",
+      "options": ["Kai Havertz", "Bukayo Saka", "Noni Madueke", "Martin Ødegaard"],
+      "answer": "Martin Ødegaard",
+      "clue": "The Norwegian playmaker who wears the captain's armband at the Emirates Stadium.",
+      "funFact": "The inspirational skipper leads the Gunners' scoring charts across domestic and European competitions this season."
+    },
+    {
+      "id": 10,
+      "question": "What is the seating capacity of Arsenal's Emirates Stadium?",
+      "options": ["50,704", "70,704", "60,704"],
+      "answer": "60,704",
+      "clue": "A five-digit number sitting exactly 10,000 above 50,704 and 10,000 below 70,704.",
+      "funFact": "Opened in July 2006 in Holloway, North London, it replaced Arsenal's historic former home at Highbury."
+    }
+  ]
+}
