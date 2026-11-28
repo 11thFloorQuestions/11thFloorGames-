@@ -1,86 +1,86 @@
 {
-  "setId": 72,
-  "date": "2026-11-28",
+  "setId": 73,
+  "date": "2026-11-29",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently third from bottom of the Premier League table today, Saturday, 28th November 2026?",
-      "options": ["Coventry City", "Manchester United", "Sunderland"],
-      "answer": "Sunderland",
-      "clue": "Known as \"The Black Cats,\" this Wearside club plays its home matches at the Stadium of Light.",
-      "funFact": "They sit 18th in the table on 8 points, occupying the final relegation spot ahead of Manchester United and Crystal Palace."
+      "question": "Who is currently top of the Premier League table today, Sunday, 29th November 2026?",
+      "options": ["Brighton & Hove Albion", "Manchester City", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "They sit clear at the summit of the table as November draws to a close in the 2026–27 season."
     },
     {
       "id": 2,
-      "question": "Nottingham Forest played and won last night in the Friday night match; who did they beat?",
-      "options": ["Liverpool", "Coventry City", "Leeds United", "Chelsea"],
-      "answer": "Chelsea",
-      "clue": "A West London club that plays its home matches at Stamford Bridge.",
-      "funFact": "Forest claimed a massive three points under the Friday night floodlights against the West London visitors."
+      "question": "Manchester United continued their losing streak by losing to which London club yesterday (Saturday)?",
+      "options": ["Tottenham Hotspur", "Chelsea", "Brentford"],
+      "answer": "Brentford",
+      "clue": "Nicknamed \"The Bees,\" they play their home matches at the Gtech Community Stadium.",
+      "funFact": "The West London visitors produced a clinical attacking masterclass at Old Trafford to heap further pressure on the Red Devils."
     },
     {
       "id": 3,
-      "question": "What was the score in that match?",
-      "options": ["2-0", "1-0", "3-2"],
-      "answer": "3-2",
-      "clue": "A narrow one-goal victory for the hosts in which five goals were scored in total.",
-      "funFact": "Fans were treated to an end-to-end five-goal thriller on Friday night."
+      "question": "What was the score in that Old Trafford match yesterday?",
+      "options": ["0-6", "0-8", "0-3", "0-4"],
+      "answer": "0-4",
+      "clue": "A four-goal clean-sheet victory for the away side.",
+      "funFact": "The visitors hit four unanswered goals to hand Manchester United a heavy home defeat."
     },
     {
       "id": 4,
-      "question": "Which Nottingham Forest player scored twice last night (Friday)?",
-      "options": ["Igor Jesus", "Daniel Muñoz", "Morgan Gibbs-White"],
-      "answer": "Morgan Gibbs-White",
-      "clue": "An English attacking midfielder who wears the number 10 shirt at the City Ground.",
-      "funFact": "The creative midfielder spearheaded Forest's attack with a decisive brace to sink the Blues."
+      "question": "Leeds United beat Coventry 3-nil yesterday (Saturday); who got Leeds’ opener?",
+      "options": ["Sean Longstaff", "Dominic Calvert-Lewin"],
+      "answer": "Dominic Calvert-Lewin",
+      "clue": "A towering English striker who previously spent nearly a decade starring for Everton.",
+      "funFact": "He broke the deadlock early on to set the Whites on their way to a comfortable three-goal triumph."
     },
     {
       "id": 5,
-      "question": "On this day in football history, 28th November 1862, which Midlands professional football club was formed, making it the world's oldest?",
-      "options": ["Birmingham City", "Aston Villa", "Leicester City", "Notts County"],
-      "answer": "Notts County",
-      "clue": "Nicknamed \"The Magpies,\" they play across the River Trent from local rivals Nottingham Forest.",
-      "funFact": "Formed in 1862, they were one of the 12 founding members of the Football League in 1888 and famously inspired Juventus's iconic black-and-white striped kits."
+      "question": "On this day, 29th November, which former Newcastle and Bournemouth manager celebrates his birthday today (49)?",
+      "options": ["Eddie Van Halen", "Eddie Edwards", "Eddie Howe"],
+      "answer": "Eddie Howe",
+      "clue": "An English tactician who also guided Newcastle United back into the UEFA Champions League.",
+      "funFact": "Born on 29 November 1977 in Amersham, he famously guided Bournemouth from the bottom tier of the Football League all the way to the Premier League."
     },
     {
       "id": 6,
-      "question": "Which country is Tottenham Hotspur midfielder Xavi Simons from?",
-      "options": ["Spain", "Belgium", "Peru", "Netherlands"],
-      "answer": "Netherlands",
-      "clue": "He represents the European footballing nation famously known as \"Oranje.\"",
-      "funFact": "Named after Barcelona legend Xavi Hernández, he developed in the youth academies of Barcelona and Paris Saint-Germain before starring at the international level."
+      "question": "Which country does Aston Villa striker Nicolas Jackson play for internationally?",
+      "options": ["England", "Wales", "Australia", "Senegal"],
+      "answer": "Senegal",
+      "clue": "He plays for the West African national team famously nicknamed \"The Lions of Teranga.\"",
+      "funFact": "He earned his first senior international call-up in 2022 and represented his country at both the FIFA World Cup and the Africa Cup of Nations."
     },
     {
       "id": 7,
-      "question": "What squad number does Jordan Pickford wear for Everton?",
-      "options": ["21", "31", "41", "1"],
-      "answer": "1",
-      "clue": "The traditional single-digit number worn by a team's first-choice goalkeeper.",
-      "funFact": "He has worn Everton's primary goalkeeping jersey ever since arriving from Sunderland in 2017."
+      "question": "What squad number does Nicolas Jackson wear for Aston Villa?",
+      "options": ["21", "31", "41", "11"],
+      "answer": "11",
+      "clue": "An odd double-digit number traditionally worn by wingers and forwards, sitting right after ten.",
+      "funFact": "He wears the exact same squad number for both Aston Villa and his national team."
     },
     {
       "id": 8,
-      "question": "How many Premier League titles has Pep Guardiola won?",
-      "options": ["3", "4", "5", "6"],
-      "answer": "6",
-      "clue": "An even single-digit number equal to three multiplied by two.",
-      "funFact": "He made English football history in 2023–24 by guiding Manchester City to an unprecedented fourth consecutive Premier League crown."
+      "question": "How many Premier League titles has Erling Haaland won?",
+      "options": ["3", "1", "0", "2"],
+      "answer": "2",
+      "clue": "The even single-digit number representing a pair of championship medals.",
+      "funFact": "He lifted back-to-back Premier League trophies in his first two seasons in England (2022–23 and 2023–24), winning the Golden Boot in both campaigns."
     },
     {
       "id": 9,
-      "question": "Who is Arsenal's top scorer (in all competitions) so far this season?",
-      "options": ["Kai Havertz", "Bukayo Saka", "Noni Madueke", "Martin Ødegaard"],
-      "answer": "Martin Ødegaard",
-      "clue": "The Norwegian playmaker who wears the captain's armband at the Emirates Stadium.",
-      "funFact": "The inspirational skipper leads the Gunners' scoring charts across domestic and European competitions this season."
+      "question": "Who is Ipswich's top scorer (in all competitions) so far this season?",
+      "options": ["Leif Davis", "Emersonn"],
+      "answer": "Emersonn",
+      "clue": "A 22-year-old Brazilian forward who wears the number 19 shirt for the Tractor Boys.",
+      "funFact": "He added to his tally with an 18th-minute strike in Ipswich's 2–2 draw against Aston Villa at Portman Road."
     },
     {
       "id": 10,
-      "question": "What is the seating capacity of Arsenal's Emirates Stadium?",
-      "options": ["50,704", "70,704", "60,704"],
-      "answer": "60,704",
-      "clue": "A five-digit number sitting exactly 10,000 above 50,704 and 10,000 below 70,704.",
-      "funFact": "Opened in July 2006 in Holloway, North London, it replaced Arsenal's historic former home at Highbury."
+      "question": "What is the seating capacity of Ipswich’s Portman Road Stadium?",
+      "options": ["39,673", "19,673", "29,673"],
+      "answer": "29,673",
+      "clue": "A five-digit number sitting exactly 10,000 above 19,673 and 10,000 below 39,673.",
+      "funFact": "Located in Suffolk, it has been Ipswich Town's home ground since 1884 and once hosted a senior England international friendly against Croatia in 2003."
     }
   ]
 }
