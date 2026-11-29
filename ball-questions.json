@@ -1,86 +1,86 @@
 {
-  "setId": 73,
-  "date": "2026-11-29",
+  "setId": 74,
+  "date": "2026-11-30",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently top of the Premier League table today, Sunday, 29th November 2026?",
+      "question": "Who is currently top of the Premier League table today, Monday, 30th November 2026?",
       "options": ["Brighton & Hove Albion", "Manchester City", "Arsenal"],
       "answer": "Arsenal",
       "clue": "This North London club plays its home matches at the Emirates Stadium.",
-      "funFact": "They sit clear at the summit of the table as November draws to a close in the 2026–27 season."
+      "funFact": "They sit clear at the summit of the Premier League table as November concludes in the 2026–27 campaign."
     },
     {
       "id": 2,
-      "question": "Manchester United continued their losing streak by losing to which London club yesterday (Saturday)?",
-      "options": ["Tottenham Hotspur", "Chelsea", "Brentford"],
-      "answer": "Brentford",
-      "clue": "Nicknamed \"The Bees,\" they play their home matches at the Gtech Community Stadium.",
-      "funFact": "The West London visitors produced a clinical attacking masterclass at Old Trafford to heap further pressure on the Red Devils."
+      "question": "What was the score in Arsenal’s game versus Manchester City yesterday (Sunday)?",
+      "options": ["1-1", "0-0", "3-3", "2-2"],
+      "answer": "2-2",
+      "clue": "A high-scoring draw in which both teams found the back of the net twice.",
+      "funFact": "Both title contenders traded blows in an entertaining four-goal heavyweight clash to share the points."
     },
     {
       "id": 3,
-      "question": "What was the score in that Old Trafford match yesterday?",
-      "options": ["0-6", "0-8", "0-3", "0-4"],
-      "answer": "0-4",
-      "clue": "A four-goal clean-sheet victory for the away side.",
-      "funFact": "The visitors hit four unanswered goals to hand Manchester United a heavy home defeat."
+      "question": "Bournemouth continued their impressive win streak by beating whom yesterday 1-2 away?",
+      "options": ["Brighton", "Sunderland", "Everton", "Fulham"],
+      "answer": "Fulham",
+      "clue": "London's oldest professional football club, playing beside the River Thames at Craven Cottage.",
+      "funFact": "The Cherries claimed another clinical victory on the road at Craven Cottage to keep their momentum rolling."
     },
     {
       "id": 4,
-      "question": "Leeds United beat Coventry 3-nil yesterday (Saturday); who got Leeds’ opener?",
-      "options": ["Sean Longstaff", "Dominic Calvert-Lewin"],
-      "answer": "Dominic Calvert-Lewin",
-      "clue": "A towering English striker who previously spent nearly a decade starring for Everton.",
-      "funFact": "He broke the deadlock early on to set the Whites on their way to a comfortable three-goal triumph."
+      "question": "Everton and Liverpool managed a draw in the Merseyside Derby; who scored Liverpool’s opener?",
+      "options": ["Jeremie Frimpong", "Florian Wirtz", "Dominik Szoboszlai"],
+      "answer": "Dominik Szoboszlai",
+      "clue": "Liverpool's dynamic Hungarian midfield captain who wears the number 8 shirt.",
+      "funFact": "He broke the deadlock to give the Reds an early advantage in a fiercely contested derby clash."
     },
     {
       "id": 5,
-      "question": "On this day, 29th November, which former Newcastle and Bournemouth manager celebrates his birthday today (49)?",
-      "options": ["Eddie Van Halen", "Eddie Edwards", "Eddie Howe"],
-      "answer": "Eddie Howe",
-      "clue": "An English tactician who also guided Newcastle United back into the UEFA Champions League.",
-      "funFact": "Born on 29 November 1977 in Amersham, he famously guided Bournemouth from the bottom tier of the Football League all the way to the Premier League."
+      "question": "On this day, 30th November, which former England captain and goalhanger celebrates his birthday today?",
+      "options": ["Alan Shearer", "Wayne Rooney", "Michael Owen", "Gary Lineker"],
+      "answer": "Gary Lineker",
+      "clue": "The iconic former Match of the Day host and winner of the 1986 FIFA World Cup Golden Boot.",
+      "funFact": "Born in Leicester on 30 November 1960, he scored 48 goals in 80 caps for England and astonishingly never received a yellow or red card in his entire career."
     },
     {
       "id": 6,
-      "question": "Which country does Aston Villa striker Nicolas Jackson play for internationally?",
-      "options": ["England", "Wales", "Australia", "Senegal"],
-      "answer": "Senegal",
-      "clue": "He plays for the West African national team famously nicknamed \"The Lions of Teranga.\"",
-      "funFact": "He earned his first senior international call-up in 2022 and represented his country at both the FIFA World Cup and the Africa Cup of Nations."
+      "question": "Which country does Liverpool player Dominik Szoboszlai play for internationally?",
+      "options": ["Croatia", "Turkey", "Greece", "Hungary"],
+      "answer": "Hungary",
+      "clue": "A Central European nation whose home matches are played at the Puskás Aréna in Budapest.",
+      "funFact": "Appointed national team captain at just 22 years old, he has become the talisman of his country's modern resurgence."
     },
     {
       "id": 7,
-      "question": "What squad number does Nicolas Jackson wear for Aston Villa?",
-      "options": ["21", "31", "41", "11"],
-      "answer": "11",
-      "clue": "An odd double-digit number traditionally worn by wingers and forwards, sitting right after ten.",
-      "funFact": "He wears the exact same squad number for both Aston Villa and his national team."
+      "question": "What squad number did Gary Lineker wear for Everton?",
+      "options": ["9", "10", "11", "8"],
+      "answer": "8",
+      "clue": "An even single-digit squad number sitting right between seven and nine.",
+      "funFact": "Out of superstition after a slow start wearing number 9 early in his career, he wore number 8 in every single one of his 56 appearances for Everton in 1985–86, scoring 40 goals."
     },
     {
       "id": 8,
-      "question": "How many Premier League titles has Erling Haaland won?",
-      "options": ["3", "1", "0", "2"],
-      "answer": "2",
-      "clue": "The even single-digit number representing a pair of championship medals.",
-      "funFact": "He lifted back-to-back Premier League trophies in his first two seasons in England (2022–23 and 2023–24), winning the Golden Boot in both campaigns."
+      "question": "How many Premier League titles has Gary Lineker won?",
+      "options": ["3", "1", "2", "0"],
+      "answer": "0",
+      "clue": "The single-digit number representing none at all.",
+      "funFact": "He left English football for Japanese club Nagoya Grampus Eight in the summer of 1992, the exact year the Premier League was founded."
     },
     {
       "id": 9,
-      "question": "Who is Ipswich's top scorer (in all competitions) so far this season?",
-      "options": ["Leif Davis", "Emersonn"],
-      "answer": "Emersonn",
-      "clue": "A 22-year-old Brazilian forward who wears the number 19 shirt for the Tractor Boys.",
-      "funFact": "He added to his tally with an 18th-minute strike in Ipswich's 2–2 draw against Aston Villa at Portman Road."
+      "question": "Who is Brentford’s top scorer (in all competitions) so far this season?",
+      "options": ["Kevin Schade", "Callum Wilson"],
+      "answer": "Callum Wilson",
+      "clue": "A veteran English striker who previously starred in the Premier League for Bournemouth and Newcastle United.",
+      "funFact": "His clinical penalty-box instincts and movement have spearheaded the Bees' attack across all competitions this campaign."
     },
     {
       "id": 10,
-      "question": "What is the seating capacity of Ipswich’s Portman Road Stadium?",
-      "options": ["39,673", "19,673", "29,673"],
-      "answer": "29,673",
-      "clue": "A five-digit number sitting exactly 10,000 above 19,673 and 10,000 below 39,673.",
-      "funFact": "Located in Suffolk, it has been Ipswich Town's home ground since 1884 and once hosted a senior England international friendly against Croatia in 2003."
+      "question": "Not bottom yet! When was the last season in top-flight football Manchester United were bottom of the league after 12 games?",
+      "options": ["1951/52", "1973/74", "1974/75", "1930/31"],
+      "answer": "1930/31",
+      "clue": "A season from the early 1930s, more than nine decades ago.",
+      "funFact": "During that dismal 1930–31 campaign, United opened with 12 straight league defeats and ended up relegated to the Second Division."
     }
   ]
 }
