@@ -1,0 +1,86 @@
+{
+  "setId": 74,
+  "date": "2026-11-30",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently top of the Premier League table today, Monday, 30th November 2026?",
+      "options": ["Brighton & Hove Albion", "Manchester City", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "They sit clear at the summit of the Premier League table as November concludes in the 2026–27 campaign."
+    },
+    {
+      "id": 2,
+      "question": "What was the score in Arsenal’s game versus Manchester City yesterday (Sunday)?",
+      "options": ["1-1", "0-0", "3-3", "2-2"],
+      "answer": "2-2",
+      "clue": "A high-scoring draw in which both teams found the back of the net twice.",
+      "funFact": "Both title contenders traded blows in an entertaining four-goal heavyweight clash to share the points."
+    },
+    {
+      "id": 3,
+      "question": "Bournemouth continued their impressive win streak by beating whom yesterday 1-2 away?",
+      "options": ["Brighton", "Sunderland", "Everton", "Fulham"],
+      "answer": "Fulham",
+      "clue": "London's oldest professional football club, playing beside the River Thames at Craven Cottage.",
+      "funFact": "The Cherries claimed another clinical victory on the road at Craven Cottage to keep their momentum rolling."
+    },
+    {
+      "id": 4,
+      "question": "Everton and Liverpool managed a draw in the Merseyside Derby; who scored Liverpool’s opener?",
+      "options": ["Jeremie Frimpong", "Florian Wirtz", "Dominik Szoboszlai"],
+      "answer": "Dominik Szoboszlai",
+      "clue": "Liverpool's dynamic Hungarian midfield captain who wears the number 8 shirt.",
+      "funFact": "He broke the deadlock to give the Reds an early advantage in a fiercely contested derby clash."
+    },
+    {
+      "id": 5,
+      "question": "On this day, 30th November, which former England captain and goalhanger celebrates his birthday today?",
+      "options": ["Alan Shearer", "Wayne Rooney", "Michael Owen", "Gary Lineker"],
+      "answer": "Gary Lineker",
+      "clue": "The iconic former Match of the Day host and winner of the 1986 FIFA World Cup Golden Boot.",
+      "funFact": "Born in Leicester on 30 November 1960, he scored 48 goals in 80 caps for England and astonishingly never received a yellow or red card in his entire career."
+    },
+    {
+      "id": 6,
+      "question": "Which country does Liverpool player Dominik Szoboszlai play for internationally?",
+      "options": ["Croatia", "Turkey", "Greece", "Hungary"],
+      "answer": "Hungary",
+      "clue": "A Central European nation whose home matches are played at the Puskás Aréna in Budapest.",
+      "funFact": "Appointed national team captain at just 22 years old, he has become the talisman of his country's modern resurgence."
+    },
+    {
+      "id": 7,
+      "question": "What squad number did Gary Lineker wear for Everton?",
+      "options": ["9", "10", "11", "8"],
+      "answer": "8",
+      "clue": "An even single-digit squad number sitting right between seven and nine.",
+      "funFact": "Out of superstition after a slow start wearing number 9 early in his career, he wore number 8 in every single one of his 56 appearances for Everton in 1985–86, scoring 40 goals."
+    },
+    {
+      "id": 8,
+      "question": "How many Premier League titles has Gary Lineker won?",
+      "options": ["3", "1", "2", "0"],
+      "answer": "0",
+      "clue": "The single-digit number representing none at all.",
+      "funFact": "He left English football for Japanese club Nagoya Grampus Eight in the summer of 1992, the exact year the Premier League was founded."
+    },
+    {
+      "id": 9,
+      "question": "Who is Brentford’s top scorer (in all competitions) so far this season?",
+      "options": ["Kevin Schade", "Callum Wilson"],
+      "answer": "Callum Wilson",
+      "clue": "A veteran English striker who previously starred in the Premier League for Bournemouth and Newcastle United.",
+      "funFact": "His clinical penalty-box instincts and movement have spearheaded the Bees' attack across all competitions this campaign."
+    },
+    {
+      "id": 10,
+      "question": "Not bottom yet! When was the last season in top-flight football Manchester United were bottom of the league after 12 games?",
+      "options": ["1951/52", "1973/74", "1974/75", "1930/31"],
+      "answer": "1930/31",
+      "clue": "A season from the early 1930s, more than nine decades ago.",
+      "funFact": "During that dismal 1930–31 campaign, United opened with 12 straight league defeats and ended up relegated to the Second Division."
+    }
+  ]
+}
