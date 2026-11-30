@@ -37,7 +37,7 @@
     {
       "id": 5,
       "question": "On this day in football history, 1st December 2003, which 18-year-old scored his first goal for Manchester United (the first of many)?",
-      "options": ["Gary Neville", "Wayne Rooney", "Phil Neville", "Cristiano Ronaldo"],
+      "options": ["Gary Neville",  "Phil Neville", "Cristiano Ronaldo"],
       "answer": "Cristiano Ronaldo",
       "clue": "A five-time Ballon d'Or-winning Portuguese superstar who wore the iconic number 7 shirt.",
       "funFact": "He opened his Old Trafford account with a curling free-kick from the left flank against Portsmouth before going on to score 145 goals for the club."
