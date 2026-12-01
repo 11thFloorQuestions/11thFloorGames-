@@ -1,86 +1,86 @@
 {
-  "setId": 74,
-  "date": "2026-11-30",
+  "setId": 75,
+  "date": "2026-12-01",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently top of the Premier League table today, Monday, 30th November 2026?",
-      "options": ["Brighton & Hove Albion", "Manchester City", "Arsenal"],
-      "answer": "Arsenal",
-      "clue": "This North London club plays its home matches at the Emirates Stadium.",
-      "funFact": "They sit clear at the summit of the Premier League table as November concludes in the 2026–27 campaign."
+      "question": "Who is currently top of the Scottish Premiership table today, Tuesday, 1st December 2026?",
+      "options": ["Celtic", "Hearts", "Rangers"],
+      "answer": "Rangers",
+      "clue": "A Glasgow powerhouse that plays its home matches at Ibrox Stadium and wears royal blue.",
+      "funFact": "Known as \"The Gers,\" they are one of the most successful clubs in world football, holding over 50 Scottish top-flight league titles."
     },
     {
       "id": 2,
-      "question": "What was the score in Arsenal’s game versus Manchester City yesterday (Sunday)?",
-      "options": ["1-1", "0-0", "3-3", "2-2"],
-      "answer": "2-2",
-      "clue": "A high-scoring draw in which both teams found the back of the net twice.",
-      "funFact": "Both title contenders traded blows in an entertaining four-goal heavyweight clash to share the points."
+      "question": "Which Brentford player celebrates his 27th birthday today, 1st December?",
+      "options": ["Connor Anthony", "Spencer Anthony", "Jordan Anthony", "Jaidon Anthony"],
+      "answer": "Jaidon Anthony",
+      "clue": "An English winger whose first name is spelled J-A-I-D-O-N.",
+      "funFact": "Born in Hackney, London, on 1 December 1999, he spent a decade in Arsenal's youth academy before making his senior breakthrough at Bournemouth and Burnley."
     },
     {
       "id": 3,
-      "question": "Bournemouth continued their impressive win streak by beating whom yesterday 1-2 away?",
-      "options": ["Brighton", "Sunderland", "Everton", "Fulham"],
-      "answer": "Fulham",
-      "clue": "London's oldest professional football club, playing beside the River Thames at Craven Cottage.",
-      "funFact": "The Cherries claimed another clinical victory on the road at Craven Cottage to keep their momentum rolling."
+      "question": "How many points does Manchester United have so far this season after 12 games?",
+      "options": ["10", "12", "18", "8"],
+      "answer": "8",
+      "clue": "An even single-digit number equal to two cubed (2×2×2).",
+      "funFact": "Their low points tally after a dozen league matches marks their worst start to a top-flight season in over nine decades."
     },
     {
       "id": 4,
-      "question": "Everton and Liverpool managed a draw in the Merseyside Derby; who scored Liverpool’s opener?",
-      "options": ["Jeremie Frimpong", "Florian Wirtz", "Dominik Szoboszlai"],
-      "answer": "Dominik Szoboszlai",
-      "clue": "Liverpool's dynamic Hungarian midfield captain who wears the number 8 shirt.",
-      "funFact": "He broke the deadlock to give the Reds an early advantage in a fiercely contested derby clash."
+      "question": "There is one Premier League game today (Tuesday); who’s playing?",
+      "options": ["Hull v Leeds", "Bournemouth v Nottingham Forest", "Coventry v Ipswich"],
+      "answer": "Coventry v Ipswich",
+      "clue": "The Sky Blues host the Tractor Boys at the Coventry Building Society Arena.",
+      "funFact": "Two newly promoted sides go head-to-head under the Tuesday night floodlights in a crucial midweek clash."
     },
     {
       "id": 5,
-      "question": "On this day, 30th November, which former England captain and goalhanger celebrates his birthday today?",
-      "options": ["Alan Shearer", "Wayne Rooney", "Michael Owen", "Gary Lineker"],
-      "answer": "Gary Lineker",
-      "clue": "The iconic former Match of the Day host and winner of the 1986 FIFA World Cup Golden Boot.",
-      "funFact": "Born in Leicester on 30 November 1960, he scored 48 goals in 80 caps for England and astonishingly never received a yellow or red card in his entire career."
+      "question": "On this day in football history, 1st December 2003, which 18-year-old scored his first goal for Manchester United (the first of many)?",
+      "options": ["Gary Neville", "Wayne Rooney", "Phil Neville", "Cristiano Ronaldo"],
+      "answer": "Cristiano Ronaldo",
+      "clue": "A five-time Ballon d'Or-winning Portuguese superstar who wore the iconic number 7 shirt.",
+      "funFact": "He opened his Old Trafford account with a curling free-kick from the left flank against Portsmouth before going on to score 145 goals for the club."
     },
     {
       "id": 6,
-      "question": "Which country does Liverpool player Dominik Szoboszlai play for internationally?",
-      "options": ["Croatia", "Turkey", "Greece", "Hungary"],
-      "answer": "Hungary",
-      "clue": "A Central European nation whose home matches are played at the Puskás Aréna in Budapest.",
-      "funFact": "Appointed national team captain at just 22 years old, he has become the talisman of his country's modern resurgence."
+      "question": "Which nationality is Everton player Thierno Barry?",
+      "options": ["Welsh", "Belgian", "Italian", "French"],
+      "answer": "French",
+      "clue": "He hails from the two-time World Cup-winning European nation known as Les Bleus.",
+      "funFact": "Born in Lyon on 21 October 2002, he represented his country at youth international level before making his mark in England."
     },
     {
       "id": 7,
-      "question": "What squad number did Gary Lineker wear for Everton?",
-      "options": ["9", "10", "11", "8"],
-      "answer": "8",
-      "clue": "An even single-digit squad number sitting right between seven and nine.",
-      "funFact": "Out of superstition after a slow start wearing number 9 early in his career, he wore number 8 in every single one of his 56 appearances for Everton in 1985–86, scoring 40 goals."
+      "question": "What squad number does Thierno Barry wear for Everton?",
+      "options": ["8", "11"],
+      "answer": "11",
+      "clue": "An odd double-digit number sitting right after ten.",
+      "funFact": "Standing at 6ft 5in, he wears this classic forward's number while leading the line at Hill Dickinson Stadium."
     },
     {
       "id": 8,
-      "question": "How many Premier League titles has Gary Lineker won?",
+      "question": "How many Premier League titles has Jamie Carragher won?",
       "options": ["3", "1", "2", "0"],
       "answer": "0",
       "clue": "The single-digit number representing none at all.",
-      "funFact": "He left English football for Japanese club Nagoya Grampus Eight in the summer of 1992, the exact year the Premier League was founded."
+      "funFact": "Despite making 508 Premier League appearances for Liverpool and winning the 2005 Champions League, his closest league finishes were runner-up spots in 2001–02 and 2008–09."
     },
     {
       "id": 9,
-      "question": "Who is Brentford’s top scorer (in all competitions) so far this season?",
-      "options": ["Kevin Schade", "Callum Wilson"],
-      "answer": "Callum Wilson",
-      "clue": "A veteran English striker who previously starred in the Premier League for Bournemouth and Newcastle United.",
-      "funFact": "His clinical penalty-box instincts and movement have spearheaded the Bees' attack across all competitions this campaign."
+      "question": "Who is Leeds United's top scorer (in all competitions) so far this season?",
+      "options": ["Noah Okafor", "Dominic Calvin-Harris", "Dominic Calvert-Lewin"],
+      "answer": "Dominic Calvert-Lewin",
+      "clue": "An experienced English striker who previously scored over 70 goals for Everton.",
+      "funFact": "His aerial prowess and sharp movement inside the box have made him Leeds' focal point in attack this campaign."
     },
     {
       "id": 10,
-      "question": "Not bottom yet! When was the last season in top-flight football Manchester United were bottom of the league after 12 games?",
-      "options": ["1951/52", "1973/74", "1974/75", "1930/31"],
-      "answer": "1930/31",
-      "clue": "A season from the early 1930s, more than nine decades ago.",
-      "funFact": "During that dismal 1930–31 campaign, United opened with 12 straight league defeats and ended up relegated to the Second Division."
+      "question": "When was the last season that Manchester United won the Premier League?",
+      "options": ["2015/16", "2016/17", "2012/13"],
+      "answer": "2012/13",
+      "clue": "The campaign that ended in May 2013.",
+      "funFact": "Sealed with a Robin van Persie hat-trick against Aston Villa, it was the 13th and final Premier League crown of Sir Alex Ferguson's legendary managerial career."
     }
   ]
 }
