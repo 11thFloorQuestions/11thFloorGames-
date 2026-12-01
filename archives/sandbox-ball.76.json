@@ -1,0 +1,86 @@
+{
+  "setId": 75,
+  "date": "2026-12-01",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently top of the Scottish Premiership table today, Tuesday, 1st December 2026?",
+      "options": ["Celtic", "Hearts", "Rangers"],
+      "answer": "Rangers",
+      "clue": "A Glasgow powerhouse that plays its home matches at Ibrox Stadium and wears royal blue.",
+      "funFact": "Known as \"The Gers,\" they are one of the most successful clubs in world football, holding over 50 Scottish top-flight league titles."
+    },
+    {
+      "id": 2,
+      "question": "Which Brentford player celebrates his 27th birthday today, 1st December?",
+      "options": ["Connor Anthony", "Spencer Anthony", "Jordan Anthony", "Jaidon Anthony"],
+      "answer": "Jaidon Anthony",
+      "clue": "An English winger whose first name is spelled J-A-I-D-O-N.",
+      "funFact": "Born in Hackney, London, on 1 December 1999, he spent a decade in Arsenal's youth academy before making his senior breakthrough at Bournemouth and Burnley."
+    },
+    {
+      "id": 3,
+      "question": "How many points does Manchester United have so far this season after 12 games?",
+      "options": ["10", "12", "18", "8"],
+      "answer": "8",
+      "clue": "An even single-digit number equal to two cubed (2×2×2).",
+      "funFact": "Their low points tally after a dozen league matches marks their worst start to a top-flight season in over nine decades."
+    },
+    {
+      "id": 4,
+      "question": "There is one Premier League game today (Tuesday); who’s playing?",
+      "options": ["Hull v Leeds", "Bournemouth v Nottingham Forest", "Coventry v Ipswich"],
+      "answer": "Coventry v Ipswich",
+      "clue": "The Sky Blues host the Tractor Boys at the Coventry Building Society Arena.",
+      "funFact": "Two newly promoted sides go head-to-head under the Tuesday night floodlights in a crucial midweek clash."
+    },
+    {
+      "id": 5,
+      "question": "On this day in football history, 1st December 2003, which 18-year-old scored his first goal for Manchester United (the first of many)?",
+      "options": ["Gary Neville", "Wayne Rooney", "Phil Neville", "Cristiano Ronaldo"],
+      "answer": "Cristiano Ronaldo",
+      "clue": "A five-time Ballon d'Or-winning Portuguese superstar who wore the iconic number 7 shirt.",
+      "funFact": "He opened his Old Trafford account with a curling free-kick from the left flank against Portsmouth before going on to score 145 goals for the club."
+    },
+    {
+      "id": 6,
+      "question": "Which nationality is Everton player Thierno Barry?",
+      "options": ["Welsh", "Belgian", "Italian", "French"],
+      "answer": "French",
+      "clue": "He hails from the two-time World Cup-winning European nation known as Les Bleus.",
+      "funFact": "Born in Lyon on 21 October 2002, he represented his country at youth international level before making his mark in England."
+    },
+    {
+      "id": 7,
+      "question": "What squad number does Thierno Barry wear for Everton?",
+      "options": ["8", "11"],
+      "answer": "11",
+      "clue": "An odd double-digit number sitting right after ten.",
+      "funFact": "Standing at 6ft 5in, he wears this classic forward's number while leading the line at Hill Dickinson Stadium."
+    },
+    {
+      "id": 8,
+      "question": "How many Premier League titles has Jamie Carragher won?",
+      "options": ["3", "1", "2", "0"],
+      "answer": "0",
+      "clue": "The single-digit number representing none at all.",
+      "funFact": "Despite making 508 Premier League appearances for Liverpool and winning the 2005 Champions League, his closest league finishes were runner-up spots in 2001–02 and 2008–09."
+    },
+    {
+      "id": 9,
+      "question": "Who is Leeds United's top scorer (in all competitions) so far this season?",
+      "options": ["Noah Okafor", "Dominic Calvin-Harris", "Dominic Calvert-Lewin"],
+      "answer": "Dominic Calvert-Lewin",
+      "clue": "An experienced English striker who previously scored over 70 goals for Everton.",
+      "funFact": "His aerial prowess and sharp movement inside the box have made him Leeds' focal point in attack this campaign."
+    },
+    {
+      "id": 10,
+      "question": "When was the last season that Manchester United won the Premier League?",
+      "options": ["2015/16", "2016/17", "2012/13"],
+      "answer": "2012/13",
+      "clue": "The campaign that ended in May 2013.",
+      "funFact": "Sealed with a Robin van Persie hat-trick against Aston Villa, it was the 13th and final Premier League crown of Sir Alex Ferguson's legendary managerial career."
+    }
+  ]
+}
