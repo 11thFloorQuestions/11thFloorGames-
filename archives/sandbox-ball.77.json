@@ -1,0 +1,86 @@
+{
+  "setId": 76,
+  "date": "2026-12-02",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently top of the Premier League table today, Wednesday, 2nd December 2026?",
+      "options": ["Manchester City", "Brighton", "Bournemouth", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "They sit clear at the summit of the Premier League table heading into the busy December schedule."
+    },
+    {
+      "id": 2,
+      "question": "Which former Leeds academy graduate and Manchester City midfielder (now at Sheffield United) celebrates his birthday today, 2nd December?",
+      "options": ["Jack Grealish", "Kalvin Phillips"],
+      "answer": "Kalvin Phillips",
+      "clue": "A tenacious English defensive midfielder affectionately nicknamed \"The Yorkshire Pirlo.\"",
+      "funFact": "Born in Leeds on 2 December 1995, he earned 31 caps for England and was named England Men's Player of the Year for 2020–21."
+    },
+    {
+      "id": 3,
+      "question": "Coventry City won last night (Tuesday) in the Premier League; whom did they beat?",
+      "options": ["Fulham", "Nottingham Forest", "Ipswich Town"],
+      "answer": "Ipswich Town",
+      "clue": "A Suffolk-based club nicknamed \"The Tractor Boys\" that plays at Portman Road.",
+      "funFact": "The Sky Blues claimed all three points under the Tuesday night floodlights to boost their top-flight survival bid."
+    },
+    {
+      "id": 4,
+      "question": "What was the score in that match?",
+      "options": ["1-0", "3-0", "2-1", "2-0"],
+      "answer": "2-0",
+      "clue": "A two-goal winning margin where the visitors failed to find the net.",
+      "funFact": "Coventry secured a clinical two-goal clean-sheet victory in front of their home supporters at the Coventry Building Society Arena."
+    },
+    {
+      "id": 5,
+      "question": "On this day in football history, 1st December, Lionel Messi won his first Ballon d'Or! What was the year?",
+      "options": ["2010", "2011", "2012", "2009"],
+      "answer": "2009",
+      "clue": "The final year of the 2000s decade.",
+      "funFact": "He won his maiden Ballon d'Or by a record margin ahead of Cristiano Ronaldo after inspiring Barcelona to an unprecedented sextuple under Pep Guardiola."
+    },
+    {
+      "id": 6,
+      "question": "Who is Coventry City’s manager?",
+      "options": ["Thomas Frank", "Xabi Alonso", "Frank Lampard"],
+      "answer": "Frank Lampard",
+      "clue": "A former England international midfielder and Chelsea's all-time record goalscorer.",
+      "funFact": "He led Coventry City back into the Premier League after taking charge of the Sky Blues in November 2024."
+    },
+    {
+      "id": 7,
+      "question": "What squad number does Jack Grealish wear for Everton?",
+      "options": ["8", "11", "7", "10"],
+      "answer": "10",
+      "clue": "A classic double-digit forward and attacking midfielder shirt number right after nine.",
+      "funFact": "He wears the same iconic playmaker shirt number he previously wore during his standout years at Aston Villa and Manchester City."
+    },
+    {
+      "id": 8,
+      "question": "How many Premier League titles has Kasper Schmeichel won?",
+      "options": ["3", "0", "2", "1"],
+      "answer": "1",
+      "clue": "The single-digit number representing one historic championship medal.",
+      "funFact": "He played every single minute of Leicester City's miraculous 5,000-to-1 Premier League title triumph in 2015–16."
+    },
+    {
+      "id": 9,
+      "question": "Who is Newcastle United’s top scorer (in all competitions) so far this season?",
+      "options": ["Joe Willock", "Yoane Wissa", "Harvey Barnes"],
+      "answer": "Harvey Barnes",
+      "clue": "An English winger who joined the Magpies from Leicester City in 2023.",
+      "funFact": "Cutting inside from the left flank onto his favoured right foot, he has spearheaded Newcastle's goalscoring charts across domestic and cup action."
+    },
+    {
+      "id": 10,
+      "question": "When was the last season that Manchester City won the Premier League?",
+      "options": ["2022/23", "2024/25", "2023/24"],
+      "answer": "2023/24",
+      "clue": "The campaign that concluded in May 2024.",
+      "funFact": "Sealed with a 3–1 final-day win over West Ham United, it made Manchester City the first club in English top-flight history to win four consecutive league titles."
+    }
+  ]
+}
