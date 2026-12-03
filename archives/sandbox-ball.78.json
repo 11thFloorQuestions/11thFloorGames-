@@ -1,0 +1,86 @@
+{
+  "setId": 77,
+  "date": "2026-12-03",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently bottom of the Premier League table today, Thursday, 3rd December 2026?",
+      "options": ["Manchester United", "Ipswich Town", "Sunderland", "Crystal Palace"],
+      "answer": "Crystal Palace",
+      "clue": "Known as \"The Eagles,\" this South London club plays its home matches at Selhurst Park.",
+      "funFact": "They sit at the foot of the table as December gets underway in the 2026–27 season."
+    },
+    {
+      "id": 2,
+      "question": "Which former Liverpool, Aston Villa, and Crystal Palace striker celebrates his birthday today, 3rd December (36)?",
+      "options": ["Philippe Coutinho", "Darren Bent", "Peter Crouch", "Christian Benteke"],
+      "answer": "Christian Benteke",
+      "clue": "A towering 6ft 3in Belgian centre-forward famous for his dominant aerial prowess.",
+      "funFact": "Born in Kinshasa on 3 December 1990, the Belgian international scored 86 Premier League goals across his spells with Aston Villa, Liverpool, and Crystal Palace."
+    },
+    {
+      "id": 3,
+      "question": "Arsenal were held to a draw last night in the Premier League (Wednesday); whom were they playing?",
+      "options": ["Brighton", "Bournemouth", "Brentford"],
+      "answer": "Brentford",
+      "clue": "Nicknamed \"The Bees,\" they play their home matches at the Gtech Community Stadium.",
+      "funFact": "The West London visitors frustrated the league leaders to earn a valuable point on the road."
+    },
+    {
+      "id": 4,
+      "question": "What was the score in that match?",
+      "options": ["0-0", "2-2", "3-3", "1-1"],
+      "answer": "1-1",
+      "clue": "A low-scoring stalemate in which each team scored a single goal.",
+      "funFact": "Both London sides found the net once apiece before settling for a share of the spoils."
+    },
+    {
+      "id": 5,
+      "question": "Liverpool beat Sunderland 2-1 last night (Wednesday); who scored the opening goal?",
+      "options": ["Alexander Isak", "Bradley Barcola", "Florian Wirtz"],
+      "answer": "Florian Wirtz",
+      "clue": "A creative German attacking midfielder signed by Liverpool from Bayer Leverkusen.",
+      "funFact": "He broke the deadlock early on to set the Reds on their way to all three points at Anfield."
+    },
+    {
+      "id": 6,
+      "question": "Who is Liverpool’s manager?",
+      "options": ["Thomas Frank", "Arne Slot", "Andoni Iraola"],
+      "answer": "Andoni Iraola",
+      "clue": "A Basque coach and former Athletic Bilbao right-back who previously managed Rayo Vallecano and Bournemouth.",
+      "funFact": "The Spanish tactician earned widespread praise in the Premier League for his high-pressing, aggressive style of play with Bournemouth before taking the Anfield hot seat."
+    },
+    {
+      "id": 7,
+      "question": "What squad number does Harvey Barnes wear for Newcastle United?",
+      "options": ["8", "10", "7", "11"],
+      "answer": "11",
+      "clue": "An odd double-digit number sitting right after ten.",
+      "funFact": "He has worn this classic winger's shirt number at St. James' Park since joining the Magpies from Leicester City in 2023."
+    },
+    {
+      "id": 8,
+      "question": "How many Premier League titles did Ian Wright win?",
+      "options": ["3", "0", "2", "1"],
+      "answer": "1",
+      "clue": "The single-digit number representing one top-flight championship triumph.",
+      "funFact": "He lifted his lone Premier League trophy with Arsenal during the 1997–98 Double-winning campaign under Arsène Wenger."
+    },
+    {
+      "id": 9,
+      "question": "Who was the Manchester United Director of Football who was sacked this week?",
+      "options": ["Jason Manford", "Jasper Carrott", "Mark Goldbridge", "Jason Wilcox"],
+      "answer": "Jason Wilcox",
+      "clue": "A former Blackburn Rovers Premier League-winning winger whose first name is Jason.",
+      "funFact": "He originally joined Manchester United as Technical Director from Southampton in April 2024 before stepping up to Director of Football."
+    },
+    {
+      "id": 10,
+      "question": "When was the last season that Chelsea won the Premier League?",
+      "options": ["2022/23", "2019/20", "2016/17"],
+      "answer": "2016/17",
+      "clue": "The campaign that concluded in May 2017.",
+      "funFact": "Guided by Antonio Conte's switch to a 3-4-3 formation, Chelsea racked up 93 points and 30 league wins to claim the crown."
+    }
+  ]
+}
