@@ -1,0 +1,2098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>11th Floor Shaft Stack — Prototype</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+    <link rel="apple-touch-icon" href="/favicon.svg?v=2">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@700;800&family=Montserrat:wght@300;400;600;700;800;900&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- HTML2CANVAS LIBRARY FOR RECEIPT SCREENSHOT CAPTURE -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <style>
+        :root {
+            --bg-deep: #000000;
+            --surface: #0a0a0a;
+            --surface-border: #222222;
+            --surface-border-light: #333333;
+            --text-primary: #ffffff;
+            --text-muted: #888888;
+            --genre-silver: #94A3B8;
+            --genre-silver-glow: rgba(148, 163, 184, 0.35);
+            --brand-red: #cc0000;
+            --brand-red-glow: rgba(204, 0, 0, 0.35);
+            --state-active: #facc15;
+            --state-active-glow: rgba(250, 204, 21, 0.3);
+            --state-success: #22c55e;
+            --state-success-glow: rgba(34, 197, 94, 0.3);
+            --state-error: #ef4444;
+            --state-error-glow: rgba(239, 68, 68, 0.3);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html {
+            background-color: var(--bg-deep);
+            height: 100%;
+        }
+
+        body {
+            background-color: var(--bg-deep);
+            color: var(--text-primary);
+            font-family: 'Montserrat', sans-serif;
+            min-height: 100vh;
+            min-height: 100dvh;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 10px;
+            overflow: hidden;
+        }
+
+        .main-wrapper {
+            width: 100%;
+            max-width: 600px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 100vh;
+            min-height: 100dvh;
+            flex-grow: 1;
+        }
+
+        .top-bar {
+            width: 100%;
+            max-width: 600px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 4px;
+            flex-shrink: 0;
+        }
+
+        .pill-btn {
+            background: var(--surface);
+            border: 1px solid var(--surface-border-light);
+            color: var(--text-primary);
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.68rem;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .pill-btn:hover {
+            border-color: var(--genre-silver);
+            color: var(--genre-silver);
+        }
+
+        /* Header Timer Display */
+        .header-timer {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 800;
+            color: var(--state-active);
+            letter-spacing: 1px;
+            background: var(--surface);
+            border: 1px solid var(--surface-border);
+            padding: 4px 12px;
+            border-radius: 12px;
+            display: none;
+        }
+
+        /* Landing Logo Box */
+        .game-logo-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 6px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .game-logo-silver {
+            font-family: 'Anton', sans-serif;
+            font-size: 3.2rem;
+            font-weight: 400;
+            color: var(--genre-silver);
+            line-height: 0.85;
+            letter-spacing: -1px;
+            text-shadow: 0 0 20px var(--genre-silver-glow);
+            margin-bottom: 4px;
+        }
+
+        .game-logo-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 300;
+            color: #ffffff;
+            letter-spacing: 1.5px;
+            margin-bottom: 2px;
+        }
+
+        .game-logo-sub {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.6rem;
+            font-weight: 700;
+            color: var(--genre-silver);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        /* Gameplay Compact Header Box */
+        .gameplay-header-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 4px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .gameplay-header-box .game-logo-title {
+            font-size: 0.85rem;
+            letter-spacing: 1.5px;
+            margin-bottom: 1px;
+        }
+
+        .gameplay-header-box .game-logo-sub {
+            font-size: 0.55rem;
+            letter-spacing: 3px;
+        }
+
+        #start-screen {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex-grow: 1;
+            justify-content: center;
+        }
+
+        .landing-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 14px;
+            padding: 16px 14px;
+            width: 100%;
+            max-width: 600px;
+            background: var(--surface);
+            border: 1px solid var(--surface-border-light);
+            border-radius: 8px;
+            margin-top: 4px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+        }
+
+        .landing-shaft-graphic {
+            display: flex;
+            flex-direction: column;
+            width: 52px;
+            height: 140px;
+            border: 1px solid var(--surface-border-light);
+            border-radius: 8px;
+            padding: 6px;
+            gap: 3px;
+            background-color: #111111;
+        }
+
+        .landing-shaft-box {
+            flex: 1;
+            background-color: #080808;
+            border: 1px solid var(--surface-border);
+            border-radius: 2px;
+        }
+
+        .landing-shaft-graphic .landing-shaft-box { animation: sweepMiddle 1.2s ease-in-out forwards; }
+        .landing-shaft-graphic .landing-shaft-box:nth-child(11) { animation: sweepBottomSettle 2.6s ease-in-out forwards; animation-delay: 0.05s; }
+        .landing-shaft-graphic .landing-shaft-box:nth-child(10) { animation-delay: 0.15s; }
+        .landing-shaft-graphic .landing-shaft-box:nth-child(9)  { animation-delay: 0.25s; }
+        .landing-shaft-graphic .landing-shaft-box:nth-child(8)  { animation-delay: 0.35s; }
+        .landing-shaft-graphic .landing-shaft-box:nth-child(7)  { animation-delay: 0.45s; }
+        .landing-shaft-graphic .landing-shaft-box:nth-child(6)  { animation-delay: 0.55s; }
+        .landing-shaft-graphic .landing-shaft-box:nth-child(5)  { animation-delay: 0.65s; }
+        .landing-shaft-graphic .landing-shaft-box:nth-child(4)  { animation-delay: 0.75s; }
+        .landing-shaft-graphic .landing-shaft-box:nth-child(3)  { animation-delay: 0.85s; }
+        .landing-shaft-graphic .landing-shaft-box:nth-child(2)  { animation-delay: 0.95s; }
+        .landing-shaft-graphic .landing-shaft-box:nth-child(1)  { animation: sweepTopGreen 1.6s ease-in-out forwards; animation-delay: 1.05s; }
+
+        @keyframes sweepMiddle {
+            0% { background-color: #080808; border-color: var(--surface-border); box-shadow: none; }
+            30% { background-color: var(--genre-silver); border-color: var(--genre-silver); box-shadow: 0 0 10px var(--genre-silver-glow); }
+            60%, 100% { background-color: #080808; border-color: var(--surface-border); box-shadow: none; }
+        }
+
+        @keyframes sweepTopGreen {
+            0% { background-color: #080808; border-color: var(--surface-border); box-shadow: none; }
+            20%, 70% { background-color: var(--state-success); border-color: var(--state-success); box-shadow: 0 0 16px var(--state-success-glow); }
+            100% { background-color: #080808; border-color: var(--surface-border); box-shadow: none; }
+        }
+
+        @keyframes sweepBottomSettle {
+            0% { background-color: #080808; border-color: var(--surface-border); box-shadow: none; }
+            15% { background-color: var(--genre-silver); border-color: var(--genre-silver); box-shadow: 0 0 10px var(--genre-silver-glow); }
+            30%, 80% { background-color: #080808; border-color: var(--surface-border); box-shadow: none; }
+            95%, 100% { background-color: var(--genre-silver); border-color: var(--genre-silver); box-shadow: 0 0 8px var(--genre-silver-glow); }
+        }
+
+        .landing-challenge-text {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            line-height: 1.4;
+        }
+
+        .btn-start {
+            background-color: var(--surface);
+            border: 1px solid var(--genre-silver);
+            color: var(--genre-silver);
+            padding: 11px 26px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.82rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-radius: 24px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-start:hover {
+            background-color: var(--genre-silver);
+            color: #000000;
+            box-shadow: 0 4px 25px var(--genre-silver-glow);
+        }
+
+        /* Gameplay Area Header & Tower Stack */
+        .hud-sidebar-container {
+            width: 100%;
+            max-width: 600px;
+            display: flex;
+            align-items: stretch;
+            gap: 8px;
+            margin-bottom: 4px;
+            flex-shrink: 0;
+        }
+
+        .tower-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            width: 44px;
+            background: var(--surface);
+            border: 1px solid var(--surface-border-light);
+            border-radius: 8px;
+            padding: 4px;
+            justify-content: space-between;
+            flex-shrink: 0;
+        }
+
+        .tower-floor {
+            height: 6px;
+            border: 1px solid var(--surface-border);
+            background: #111111;
+            transition: all 0.2s ease;
+            border-radius: 2px;
+        }
+
+        .tower-floor.active { border-color: var(--state-active); background: var(--state-active); box-shadow: 0 0 8px var(--state-active-glow); }
+        .tower-floor.completed { border-color: var(--state-success); background: var(--state-success); box-shadow: 0 0 6px var(--state-success-glow); }
+        .tower-floor.failed { border-color: var(--state-error); background: var(--state-error); box-shadow: 0 0 6px var(--state-error-glow); }
+
+        .floor-info-box {
+            flex-grow: 1;
+            background: var(--surface);
+            border: 1px solid var(--surface-border-light);
+            border-radius: 8px;
+            padding: 8px 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .floor-left-group { display: flex; flex-direction: column; gap: 2px; }
+        .current-floor-display { font-family: 'Montserrat', sans-serif; font-size: 1rem; font-weight: 800; letter-spacing: 1px; }
+        .floor-rule-text { font-family: 'Montserrat', sans-serif; font-size: 0.62rem; font-weight: 700; color: var(--genre-silver); letter-spacing: 0.8px; text-transform: uppercase; }
+
+        .play-card {
+            width: 100%;
+            max-width: 600px;
+            background: var(--surface);
+            border: 1px solid var(--surface-border-light);
+            border-radius: 8px;
+            padding: 8px 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            flex-grow: 1;
+            margin-bottom: 4px;
+            overflow: hidden;
+            min-height: 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+            position: relative;
+        }
+
+        /* Row Progress Bar (replaces countdown bar visually, shows rows cleared / target) */
+        .row-progress-track {
+            width: 100%;
+            height: 4px;
+            background: #111111;
+            border-radius: 2px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+        .row-progress-fill {
+            width: 0%;
+            height: 100%;
+            background: var(--genre-silver);
+            transition: width 0.2s ease, background-color 0.2s ease;
+        }
+
+        #message-box {
+            min-height: 14px;
+            color: var(--state-error);
+            font-weight: 700;
+            font-size: 0.66rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        /* Shaft Arena & Side Next Preview */
+        .shaft-stage {
+            flex-grow: 1;
+            width: 100%;
+            min-height: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 2px 0;
+        }
+
+        .shaft-well {
+            height: 100%;
+            max-height: 100%;
+            aspect-ratio: 10 / 16;
+            background: #060606;
+            border: 1px solid var(--surface-border-light);
+            border-top: 3px solid var(--genre-silver);
+            border-bottom: 1px dashed rgba(239, 68, 68, 0.45);
+            border-radius: 6px;
+            padding: 3px;
+            display: grid;
+            grid-template-columns: repeat(10, 1fr);
+            grid-template-rows: repeat(16, 1fr);
+            gap: 1.5px;
+            box-shadow: inset 0 8px 18px rgba(148, 163, 184, 0.08);
+            touch-action: none;
+        }
+
+        .shaft-cell {
+            background: #0d0d0d;
+            border: 1px solid #151515;
+            border-radius: 2px;
+            transition: background-color 0.06s ease;
+        }
+
+        .shaft-cell.ghost {
+            background: rgba(148, 163, 184, 0.14);
+            border: 1px dashed rgba(148, 163, 184, 0.55);
+        }
+
+        .shaft-cell.active {
+            background: var(--state-active);
+            border-color: #fef08a;
+            box-shadow: 0 0 6px var(--state-active-glow);
+        }
+
+        .shaft-cell.locked {
+            background: var(--genre-silver);
+            border-color: #cbd5e1;
+        }
+
+        .shaft-cell.obstacle-static {
+            background: #2a2a2a;
+            border-color: #555555;
+            background-image: repeating-linear-gradient(
+                45deg,
+                #262626,
+                #262626 3px,
+                #383838 3px,
+                #383838 6px
+            );
+        }
+
+        .shaft-cell.obstacle-moving {
+            background: var(--state-error);
+            border-color: #fca5a5;
+            box-shadow: 0 0 6px var(--state-error-glow);
+        }
+
+        .shaft-cell.clearing {
+            background: var(--state-success) !important;
+            border-color: #86efac !important;
+            box-shadow: 0 0 10px var(--state-success-glow);
+        }
+
+        .shaft-side-panel {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 8px;
+            align-self: flex-start;
+            padding-top: 2px;
+        }
+
+        .side-stat-card {
+            background: #111111;
+            border: 1px solid var(--surface-border);
+            border-radius: 6px;
+            padding: 6px 8px;
+            width: 64px;
+            text-align: center;
+        }
+
+        .side-stat-label {
+            font-size: 0.52rem;
+            font-weight: 800;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .side-stat-val {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .next-mini-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(4, 1fr);
+            gap: 1.5px;
+            width: 44px;
+            height: 44px;
+            margin: 0 auto;
+        }
+
+        .mini-cell {
+            background: transparent;
+            border-radius: 1.5px;
+        }
+
+        .mini-cell.filled {
+            background: var(--genre-silver);
+            border: 1px solid #cbd5e1;
+        }
+
+        /* Touch / PC Action Controls (matches Cluegram action-panel footprint) */
+        .action-panel {
+            width: 100%;
+            max-width: 600px;
+            display: flex;
+            gap: 6px;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-bottom: 4px;
+        }
+
+        .btn {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 11px 8px;
+            cursor: pointer;
+            border-radius: 8px;
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.12s ease;
+        }
+
+        .btn-secondary {
+            background: #111111;
+            color: var(--text-primary);
+            border: 1px solid var(--surface-border-light);
+        }
+
+        .btn-secondary:active {
+            border-color: var(--genre-silver);
+            background: #1c1c1c;
+        }
+
+        .btn-primary {
+            background: #111111;
+            color: var(--state-active);
+            border: 1px solid var(--state-active);
+            box-shadow: 0 0 10px var(--state-active-glow);
+        }
+
+        .btn-primary:active {
+            background: var(--state-active);
+            color: #000000;
+        }
+
+        footer {
+            font-size: 0.58rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-top: 2px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.92);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 100;
+        }
+
+        .modal-overlay.hidden { display: none !important; }
+
+        .modal-card {
+            background-color: var(--surface);
+            border: 1px solid var(--genre-silver);
+            box-shadow: 0 0 20px var(--genre-silver-glow);
+            padding: 24px 20px;
+            border-radius: 14px;
+            width: 92%;
+            max-width: 380px;
+            text-align: center;
+            max-height: 94vh;
+            overflow-y: auto;
+        }
+
+        .modal-sub-header {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.65rem;
+            font-weight: 800;
+            color: var(--genre-silver);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .modal-main-title {
+            font-family: 'Anton', sans-serif;
+            font-size: 1.8rem;
+            color: #ffffff;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            line-height: 1;
+            margin-bottom: 14px;
+        }
+
+        .stats-summary-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin: 12px 0 16px 0;
+            background: var(--bg-deep);
+            border: 1px solid var(--surface-border);
+            border-radius: 10px;
+            padding: 12px 8px;
+        }
+
+        .stat-item { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        .stat-value { font-family: 'Montserrat', sans-serif; font-size: 1rem; font-weight: 800; color: #ffffff; }
+        .stat-value.active { color: var(--state-active); }
+        .stat-value.silver { color: var(--genre-silver); }
+        .stat-label { font-family: 'Montserrat', sans-serif; font-size: 0.55rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-top: 2px; }
+
+        .falls-box { display: none; text-align: left; background: var(--bg-deep); border: 1px solid var(--surface-border); border-radius: 10px; padding: 10px 12px; margin: 0 0 14px 0; }
+        .falls-title { font-family: 'Montserrat', sans-serif; font-size: 0.55rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+        .falls-row { display: flex; justify-content: space-between; font-family: 'Montserrat', sans-serif; font-size: 0.7rem; font-weight: 700; color: #ffffff; padding: 2px 0; }
+        .falls-row span:last-child { color: var(--state-error); }
+
+        .rules-body { text-align: left; font-family: 'Montserrat', sans-serif; font-size: 0.78rem; font-weight: 600; line-height: 1.5; color: #d4d4d4; margin-bottom: 4px; }
+        .rules-body p { margin-bottom: 10px; }
+        .rules-body strong { color: #ffffff; font-weight: 800; }
+
+        .btn-modal {
+            width: 100%;
+            background-color: #111111;
+            border: 1px solid var(--surface-border-light);
+            color: var(--text-primary);
+            padding: 12px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            border-radius: 24px;
+            cursor: pointer;
+            margin-top: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        /* VICTORY SCREEN & RECEIPT (same shape as Cluegram & Parity) */
+        #victory-screen {
+            width: 100%;
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+        }
+
+        .victory-receipt-card {
+            width: 100%;
+            max-width: 340px;
+            background-color: #111111;
+            border: 1px solid var(--genre-silver);
+            border-radius: 14px;
+            padding: 22px 20px 16px 20px;
+            box-shadow: 0 0 25px var(--genre-silver-glow);
+            margin-bottom: 16px;
+            text-align: left;
+            display: block;
+        }
+
+        .hero-flex-box {
+            text-align: center;
+            padding: 4px 0;
+            margin-bottom: 14px;
+        }
+
+        .game-title-header {
+            font-family: 'Anton', sans-serif;
+            font-size: 1.8rem;
+            color: #ffffff;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            line-height: 1;
+            margin-bottom: 14px;
+        }
+
+        .flex-status-label {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .brand-silver { color: var(--genre-silver); }
+        .brand-white { color: #ffffff; }
+
+        .hero-time {
+            font-family: 'Space Mono', monospace;
+            font-size: 3.6rem;
+            font-weight: 700;
+            color: #ffffff;
+            line-height: 1;
+            letter-spacing: -2px;
+            font-variant-numeric: tabular-nums;
+            white-space: nowrap;
+            text-shadow: 0 0 18px var(--genre-silver-glow);
+            margin: 8px 0 10px 0;
+        }
+
+        .flex-tier-badge {
+            display: block;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 800;
+            color: #ffffff;
+            letter-spacing: 1.5px;
+            text-transform: none;
+            margin-top: 2px;
+        }
+
+        .receipt-details {
+            border-top: 1px solid #333333;
+            padding-top: 14px;
+            margin-bottom: 14px;
+        }
+
+        .receipt-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .receipt-row:last-child { margin-bottom: 0; }
+
+        .row-label {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: #888888;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .row-val {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 800;
+            color: #ffffff;
+            letter-spacing: 0.5px;
+        }
+
+        .card-footer-cta {
+            text-align: center;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.6rem;
+            font-weight: 800;
+            color: #888888;
+            letter-spacing: 1.5px;
+            border-top: 1px dashed #333333;
+            padding-top: 10px;
+            text-transform: none;
+        }
+
+        .controls-group {
+            width: 100%;
+            max-width: 340px;
+            display: block;
+        }
+
+        .btn-flex-action {
+            width: 100%;
+            background-color: var(--genre-silver);
+            border: 1px solid var(--genre-silver);
+            color: #000000;
+            padding: 14px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-radius: 24px;
+            cursor: pointer;
+            box-shadow: 0 0 15px var(--genre-silver-glow);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .btn-secondary-action {
+            width: 100%;
+            background-color: #111111;
+            border: 1px solid #333333;
+            color: #ffffff;
+            padding: 12px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            border-radius: 24px;
+            cursor: pointer;
+            display: block;
+        }
+
+        #toast-msg {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--genre-silver);
+            color: #000000;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 0.75rem;
+            padding: 8px 16px;
+            border-radius: 20px;
+            display: none;
+            z-index: 1000;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* LIFT RIDE: arrives from the bottom of the game frame and stops (tap to skip) */
+        .lift-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: var(--surface);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 5;
+            cursor: pointer;
+        }
+        .lift-overlay.hidden { display: none !important; }
+        .lift-graphic { height: min(80%, 230px); aspect-ratio: 233 / 232; }
+        .lift-svg { width: 100%; height: 100%; display: block; }
+        .lift-frame { fill: var(--genre-silver); }
+        .lift-overlay.victory .lift-frame { fill: var(--genre-silver); }
+        .lift-overlay.victory .lift-graphic.rising { animation-name: liftDepart; }
+        @keyframes liftDepart {
+            0%   { transform: translateY(0); }
+            25%  { transform: translateY(0); animation-timing-function: cubic-bezier(0.55, 0, 0.9, 0.6); }
+            100% { transform: translateY(-80vh); }
+        }
+        .lift-graphic.rising { animation: liftArrive var(--lift-ms, 1000ms) forwards; }
+        @keyframes liftArrive {
+            0%   { transform: translateY(80vh); animation-timing-function: cubic-bezier(0.22, 0.8, 0.3, 1); }
+            65%  { transform: translateY(0); }
+            100% { transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="game-shaft-stack">
+
+    <div class="main-wrapper">
+        <div class="top-bar">
+            <a href="index.html" class="pill-btn">← LOBBY</a>
+            <button class="pill-btn" id="btn-rules" aria-label="How to play">?</button>
+            <button class="pill-btn" id="btn-sound">SOUND: ON</button>
+        </div>
+
+        <!-- LANDING SCREEN -->
+        <div id="start-screen" style="display: flex;">
+            <div class="game-logo-box">
+                <h1 class="game-logo-silver">11FL?</h1>
+                <p class="game-logo-title">Eleventh Floor</p>
+                <p class="game-logo-sub">SHAFT <span style="color: #ffffff;">STACK</span></p>
+            </div>
+
+            <div class="landing-container">
+                <div class="landing-shaft-graphic">
+                    <div class="landing-shaft-box"></div>
+                    <div class="landing-shaft-box"></div>
+                    <div class="landing-shaft-box"></div>
+                    <div class="landing-shaft-box"></div>
+                    <div class="landing-shaft-box"></div>
+                    <div class="landing-shaft-box"></div>
+                    <div class="landing-shaft-box"></div>
+                    <div class="landing-shaft-box"></div>
+                    <div class="landing-shaft-box"></div>
+                    <div class="landing-shaft-box"></div>
+                    <div class="landing-shaft-box"></div>
+                </div>
+
+                <div class="landing-challenge-text">
+                    <strong>CAN YOU REACH THE 11TH FLOOR?</strong><br><br>
+                    Blocks rise up the shaft and lock onto the ceiling. Complete the target rows on each floor — overflow the shaft and you drop back to Ground Floor.
+                </div>
+
+                <div style="display: flex; gap: 8px; margin-top: 4px;">
+                    <button id="btn-landing-stats" class="pill-btn" style="padding: 10px 18px; border-radius: 24px;">STATS</button>
+                    <button id="start-climb-btn" class="btn-start">Start Climb</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- GAMEPLAY HEADER -->
+        <div id="gameplay-header" class="gameplay-header-box" style="display: none;">
+            <p class="game-logo-title">Eleventh Floor</p>
+            <p class="game-logo-sub">SHAFT <span style="color: #ffffff;">STACK</span></p>
+        </div>
+
+        <!-- Gameplay HUD Header -->
+        <div class="hud-sidebar-container" id="floor-hud-container" style="display: none;">
+            <div class="tower-stack" id="tower-stack">
+                <div class="tower-floor" data-floor="11"></div>
+                <div class="tower-floor" data-floor="10"></div>
+                <div class="tower-floor" data-floor="9"></div>
+                <div class="tower-floor" data-floor="8"></div>
+                <div class="tower-floor" data-floor="7"></div>
+                <div class="tower-floor" data-floor="6"></div>
+                <div class="tower-floor" data-floor="5"></div>
+                <div class="tower-floor" data-floor="4"></div>
+                <div class="tower-floor" data-floor="3"></div>
+                <div class="tower-floor" data-floor="2"></div>
+                <div class="tower-floor" data-floor="1"></div>
+            </div>
+
+            <div class="floor-info-box">
+                <div class="floor-left-group">
+                    <div class="current-floor-display" id="floor-number-val"><span style="color: var(--genre-silver);">1st</span> <span style="color: #ffffff;">Floor</span></div>
+                    <div class="floor-rule-text" id="floor-rule-text">Clear 3 rows • Don't overflow!</div>
+                </div>
+                <div id="active-game-timer" class="header-timer">0:00</div>
+            </div>
+        </div>
+
+        <!-- Main Play Card Workspace -->
+        <div id="game-workspace" class="play-card" style="display: none;">
+            <!-- LIFT RIDE (sits inside the game frame, tap to skip) -->
+            <div id="lift-overlay" class="lift-overlay hidden" aria-hidden="true">
+                <div id="lift-graphic" class="lift-graphic">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="lift-svg" viewBox="0 0 232 232" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+                        <rect class="lift-frame" x="16" y="8" width="200" height="216" rx="18" fill="#94A3B8"/>
+                        <rect x="30" y="24" width="172" height="184" rx="10" fill="#0a0a0a"/>
+                        <line x1="116" y1="24" x2="116" y2="208" stroke="#262626" stroke-width="3"/>
+                        <circle cx="192" cy="64" r="7" fill="#facc15"/>
+                        <polygon points="116,84 96,112 136,112" fill="#22c55e"/>
+                        <text x="116" y="152" text-anchor="middle" fill="#ffffff" font-family="Anton, sans-serif" font-size="34" letter-spacing="2">11FL</text>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="row-progress-track">
+                <div class="row-progress-fill" id="row-progress-fill"></div>
+            </div>
+
+            <div id="message-box"></div>
+
+            <div class="shaft-stage">
+                <div id="shaft-well" class="shaft-well" aria-label="Shaft Stack Grid"></div>
+
+                <div class="shaft-side-panel">
+                    <div class="side-stat-card">
+                        <div class="side-stat-label">ROWS</div>
+                        <div class="side-stat-val" id="rows-counter-val">0/3</div>
+                    </div>
+                    <div class="side-stat-card">
+                        <div class="side-stat-label">NEXT</div>
+                        <div class="next-mini-grid" id="next-piece-grid"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile & PC Action Controls -->
+        <div id="game-controls" class="action-panel" style="display: none;">
+            <button id="ctrl-left" class="btn btn-secondary" aria-label="Move Left">◀ LEFT</button>
+            <button id="ctrl-rotate" class="btn btn-secondary" aria-label="Rotate">↻ ROTATE</button>
+            <button id="ctrl-right" class="btn btn-secondary" aria-label="Move Right">RIGHT ▶</button>
+            <button id="ctrl-drop" class="btn btn-primary" aria-label="Up-Drop">▲ LOCK</button>
+        </div>
+
+        <!-- VICTORY SCREEN -->
+        <div id="victory-screen" style="display: none;">
+            <div class="victory-receipt-card" id="victory-receipt-card">
+                <div class="hero-flex-box">
+                    <div class="flex-status-label">
+                        <span class="brand-silver">11TH FLOOR</span> <span class="brand-white">REACHED</span>
+                    </div>
+                    <div class="game-title-header">SHAFT STACK</div>
+                    <div class="hero-time" id="victory-time-display">0:00</div>
+                    <div class="flex-tier-badge" id="receipt-badge-display">on 1st attempt</div>
+                </div>
+
+                <div class="receipt-details">
+                    <div class="receipt-row">
+                        <span class="row-label">DATE</span>
+                        <span class="row-val" id="receipt-date-display">—</span>
+                    </div>
+                    <div class="receipt-row">
+                        <span class="row-label">ACCURACY</span>
+                        <span class="row-val" id="victory-run-summary-display">10/10</span>
+                    </div>
+                </div>
+
+                <div class="card-footer-cta">11thfloor.games</div>
+            </div>
+
+            <div class="controls-group">
+                <button id="btn-share-receipt" class="btn-flex-action">SHARE RESULT</button>
+                <button id="btn-victory-stats" class="btn-secondary-action">STATS / PLAY AGAIN</button>
+            </div>
+        </div>
+
+        <footer id="footer-text">11THFLOOR.GAMES • PROTOTYPE BUILD</footer>
+    </div>
+
+    <!-- RULES MODAL -->
+    <div id="modal-rules" class="modal-overlay hidden">
+        <div class="modal-card">
+            <div class="modal-sub-header">HOW TO PLAY</div>
+            <div class="modal-main-title">SHAFT STACK</div>
+            <div class="rules-body">
+                <p><strong>1. Ceiling Gravity:</strong> Pieces rise from the bottom of the shaft and lock onto the ceiling.</p>
+                <p><strong>2. Complete Rows:</strong> Fill horizontal rows across the shaft to clear them and hit each floor's target.</p>
+                <p><strong>3. Higher Floors:</strong> Higher floors need more rows and add static and moving shaft obstacles.</p>
+                <p><strong>4. Don't Overflow:</strong> If blocks stack down to the bottom entry line, you fall back to Ground Floor.</p>
+                <p><strong>Controls:</strong> Arrow keys / A-D to move, Up / W to rotate, Space / Enter to slam upward — or use the on-screen buttons / swipe.</p>
+            </div>
+            <button id="btn-close-rules" class="btn-modal">GOT IT</button>
+        </div>
+    </div>
+
+    <!-- STATS MODAL -->
+    <div id="modal-vault" class="modal-overlay hidden">
+        <div class="modal-card">
+            <div class="modal-sub-header">ELEVENTH FLOOR</div>
+            <div class="modal-main-title">SHAFT STATS</div>
+            <div class="stats-summary-grid">
+                <div class="stat-item">
+                    <div class="stat-value" id="stat-played">0</div>
+                    <div class="stat-label">PLAYED</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value silver" id="stat-wins">0</div>
+                    <div class="stat-label">11TH FLOOR</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value active" id="stat-best">--:--</div>
+                    <div class="stat-label">BEST TIME</div>
+                </div>
+            </div>
+            <div class="falls-box" id="falls-box">
+                <div class="falls-title">FALLS BY FLOOR</div>
+                <div id="falls-list"></div>
+            </div>
+            <button id="btn-close-vault" class="btn-modal">CLOSE</button>
+        </div>
+    </div>
+
+    <div id="toast-msg">COPIED TO CLIPBOARD</div>
+
+    <script>
+    // ==========================================================================
+    // 11th Floor Shaft Stack — Prototype v0.1 (Trial & Error Build)
+    //
+    // Tunable Floor Configuration & Debug Switches:
+    //  - shaft-stack-test.html?debug=win&attempt=2&fail=5&time=94
+    //  - shaft-stack-test.html?debug=ride&attempt=1&time=80
+    //  - shaft-stack-test.html?debug=floor&n=6
+    // ==========================================================================
+
+    document.addEventListener('DOMContentLoaded', () => {
+        // --- TUNABLE PROTOTYPE SETTINGS ---
+        const COLS = 10;
+        const ROWS = 16;
+        const STATS_KEY = '11th_floor_shaft_stack_proto_stats';
+
+        // Floor definitions (Floors 1 to 10 -> 11th Floor Victory)
+        // Adjust targetRows, riseMs, staticObstacles, and movingObstacles freely to test feel!
+        const FLOOR_CONFIGS = [
+            // Floor 1
+            { floor: 1, targetRows: 3, riseMs: 650, staticObstacles: [], movingObstacles: [] },
+            // Floor 2
+            { floor: 2, targetRows: 3, riseMs: 610, staticObstacles: [], movingObstacles: [] },
+            // Floor 3
+            { floor: 3, targetRows: 4, riseMs: 575, staticObstacles: [], movingObstacles: [] },
+            // Floor 4: First static shaft obstacles (anchored slightly in the way)
+            { floor: 4, targetRows: 4, riseMs: 545, staticObstacles: [[0, 3], [9, 3]], movingObstacles: [] },
+            // Floor 5
+            { floor: 5, targetRows: 4, riseMs: 515, staticObstacles: [[4, 4], [5, 4]], movingObstacles: [] },
+            // Floor 6
+            { floor: 6, targetRows: 5, riseMs: 490, staticObstacles: [[1, 3], [8, 3], [4, 6]], movingObstacles: [] },
+            // Floor 7: Moving obstacle introduced (sweeps horizontally across mid-shaft)
+            { floor: 7, targetRows: 5, riseMs: 465, staticObstacles: [[0, 2], [9, 2]], movingObstacles: [{ row: 8, col: 2, width: 2, dir: 1, speedMs: 480 }] },
+            // Floor 8
+            { floor: 8, targetRows: 5, riseMs: 440, staticObstacles: [[2, 3], [7, 3]], movingObstacles: [{ row: 7, col: 6, width: 2, dir: -1, speedMs: 420 }] },
+            // Floor 9
+            { floor: 9, targetRows: 6, riseMs: 415, staticObstacles: [[0, 2], [9, 2], [4, 5], [5, 5]], movingObstacles: [{ row: 9, col: 1, width: 2, dir: 1, speedMs: 380 }] },
+            // Floor 10: Final climb before 11th Floor
+            { floor: 10, targetRows: 6, riseMs: 390, staticObstacles: [[1, 2], [8, 2], [3, 4], [6, 4]], movingObstacles: [{ row: 8, col: 0, width: 2, dir: 1, speedMs: 340 }, { row: 11, col: 7, width: 2, dir: -1, speedMs: 400 }] }
+        ];
+
+        // Standard 7 Tetrominoes
+        const SHAPES = {
+            I: [[0,1],[1,1],[2,1],[3,1]],
+            O: [[1,0],[2,0],[1,1],[2,1]],
+            T: [[1,0],[0,1],[1,1],[2,1]],
+            S: [[1,0],[2,0],[0,1],[1,1]],
+            Z: [[0,0],[1,0],[1,1],[2,1]],
+            J: [[0,0],[0,1],[1,1],[2,1]],
+            L: [[2,0],[0,1],[1,1],[2,1]]
+        };
+        const SHAPE_KEYS = Object.keys(SHAPES);
+
+        // --- STATE VARIABLES ---
+        let currentFloorIndex = 0;
+        let grid = []; // 0 = empty, 1 = locked block, 2 = static obstacle
+        let movingObs = [];
+        let activePiece = null;
+        let nextShapeKey = null;
+        let bag = [];
+        let rowsClearedThisFloor = 0;
+        let isProcessing = false;
+        let soundEnabled = true;
+        let debugMode = false;
+
+        let riseInterval = null;
+        let obstacleInterval = null;
+
+        // Session tracking (same rules as Cluegram & Parity)
+        let attemptsToday = 1;
+        let firstFailFloor = null;
+        let gameStartTime = 0;
+        let activeGameTimerInterval = null;
+        let totalElapsedSeconds = 0;
+
+        // Lift Ride state
+        const LIFT_OPENING_MS = 1400;
+        const LIFT_RISE_MS = 1000;
+        const LIFT_VICTORY_MS = 2000;
+        let liftRideToken = 0;
+        let liftFirstRideDone = false;
+
+        // --- DOM REFERENCES ---
+        const startScreen = document.getElementById('start-screen');
+        const startClimbBtn = document.getElementById('start-climb-btn');
+        const gameplayHeader = document.getElementById('gameplay-header');
+        const hudContainer = document.getElementById('floor-hud-container');
+        const gameWorkspace = document.getElementById('game-workspace');
+        const gameControls = document.getElementById('game-controls');
+        const victoryScreen = document.getElementById('victory-screen');
+
+        const activeGameTimer = document.getElementById('active-game-timer');
+        const victoryTimeDisplay = document.getElementById('victory-time-display');
+        const floorNumberVal = document.getElementById('floor-number-val');
+        const floorRuleText = document.getElementById('floor-rule-text');
+        const rowsCounterVal = document.getElementById('rows-counter-val');
+        const rowProgressFill = document.getElementById('row-progress-fill');
+        const messageBox = document.getElementById('message-box');
+
+        const shaftWell = document.getElementById('shaft-well');
+        const nextPieceGrid = document.getElementById('next-piece-grid');
+
+        const ctrlLeft = document.getElementById('ctrl-left');
+        const ctrlRotate = document.getElementById('ctrl-rotate');
+        const ctrlRight = document.getElementById('ctrl-right');
+        const ctrlDrop = document.getElementById('ctrl-drop');
+
+        const statsModal = document.getElementById('modal-vault');
+        const statsBtn = document.getElementById('btn-landing-stats');
+        const victoryStatsBtn = document.getElementById('btn-victory-stats');
+        const closeVaultBtn = document.getElementById('btn-close-vault');
+        const soundBtn = document.getElementById('btn-sound');
+        const rulesBtn = document.getElementById('btn-rules');
+        const closeRulesBtn = document.getElementById('btn-close-rules');
+        const rulesModal = document.getElementById('modal-rules');
+        const shareBtn = document.getElementById('btn-share-receipt');
+
+        const ordinals = ["1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th", "9th", "10th", "11th"];
+        let cellElements = [];
+        let miniCellElements = [];
+
+        // --- WEB AUDIO SYNTHESIS ---
+        let audioCtx = null;
+        function getAudioCtx() {
+            if (!audioCtx) {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+            return audioCtx;
+        }
+
+        function playTone(freq, type, duration, gainVal = 0.12) {
+            if (!soundEnabled) return;
+            try {
+                const ctx = getAudioCtx();
+                const now = ctx.currentTime;
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                osc.type = type;
+                osc.frequency.setValueAtTime(freq, now);
+                gain.gain.setValueAtTime(gainVal, now);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+                osc.start(now);
+                osc.stop(now + duration);
+            } catch (e) {}
+        }
+
+        function sfxMove() { playTone(260, 'triangle', 0.04, 0.06); }
+        function sfxRotate() { playTone(380, 'sine', 0.06, 0.08); }
+        function sfxLock() { playTone(140, 'square', 0.09, 0.12); }
+        function sfxClear() {
+            playTone(523.25, 'sine', 0.14, 0.14);
+            setTimeout(() => playTone(659.25, 'sine', 0.18, 0.14), 65);
+        }
+        function sfxFloorUp() {
+            playTone(587.33, 'sine', 0.14, 0.15);
+            setTimeout(() => playTone(880, 'sine', 0.25, 0.16), 90);
+        }
+        function sfxFall() {
+            playTone(180, 'sawtooth', 0.18, 0.14);
+            setTimeout(() => playTone(110, 'sawtooth', 0.28, 0.14), 120);
+        }
+
+        // --- HAPTICS & INTERACTION BINDING ---
+        function triggerHaptic(pattern) {
+            if ('vibrate' in navigator) {
+                try { navigator.vibrate(pattern); } catch (e) {}
+            }
+        }
+
+        function bindInteraction(element, handler) {
+            if (!element) return;
+            let handled = false;
+            element.addEventListener('pointerdown', (e) => {
+                handled = true;
+                handler(e);
+            });
+            element.addEventListener('click', (e) => {
+                if (handled) {
+                    handled = false;
+                    e.preventDefault();
+                    return;
+                }
+                handler(e);
+            });
+        }
+
+        // --- HELPERS ---
+        function ordinal(n) {
+            const mod100 = n % 100;
+            if (mod100 >= 11 && mod100 <= 13) return `${n}th`;
+            const mod10 = n % 10;
+            if (mod10 === 1) return `${n}st`;
+            if (mod10 === 2) return `${n}nd`;
+            if (mod10 === 3) return `${n}rd`;
+            return `${n}th`;
+        }
+
+        function getFormattedDateString() {
+            const days = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+            const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+            const now = new Date();
+            return `${days[now.getDay()]} ${ordinal(now.getDate())} ${months[now.getMonth()]} ${now.getFullYear()}`;
+        }
+
+        function formatTime(totalSeconds) {
+            if (totalSeconds === null || totalSeconds === undefined) return "--:--";
+            const m = Math.floor(totalSeconds / 60);
+            const s = (totalSeconds % 60).toString().padStart(2, '0');
+            return `${m}:${s}`;
+        }
+
+        function showMessage(text, isSuccess = false) {
+            if (!messageBox) return;
+            messageBox.textContent = text;
+            messageBox.style.color = isSuccess ? 'var(--state-success)' : 'var(--state-error)';
+        }
+
+        function updateTowerStack(activeFloorNum) {
+            const floors = document.querySelectorAll('.tower-floor');
+            floors.forEach(el => {
+                const f = parseInt(el.dataset.floor, 10);
+                el.classList.remove('active', 'completed', 'failed');
+                if (f < activeFloorNum) {
+                    el.classList.add('completed');
+                } else if (f === activeFloorNum) {
+                    el.classList.add('active');
+                }
+            });
+        }
+
+        function getOrdinalFloorHTML(floorNum) {
+            const ord = ordinals[floorNum - 1] || `${floorNum}th`;
+            return `<span style="color: var(--genre-silver); font-weight: 800;">${ord}</span> <span style="color: #ffffff;">Floor</span>`;
+        }
+
+        // --- LIFT RIDE ---
+        function playLiftRide(durationMs, onArrive, options) {
+            const overlay = document.getElementById('lift-overlay');
+            const graphic = document.getElementById('lift-graphic');
+            if (!overlay || !graphic) {
+                onArrive();
+                return;
+            }
+
+            const myToken = ++liftRideToken;
+            let finished = false;
+            let arriveTimeout = null;
+
+            const finish = () => {
+                if (finished || myToken !== liftRideToken) return;
+                finished = true;
+                clearTimeout(arriveTimeout);
+                overlay.onclick = null;
+                onArrive();
+                overlay.classList.add('hidden');
+                graphic.classList.remove('rising');
+            };
+
+            graphic.classList.remove('rising');
+            graphic.style.setProperty('--lift-ms', `${durationMs}ms`);
+            overlay.classList.toggle('victory', !!(options && options.victory));
+            overlay.classList.remove('hidden');
+            void graphic.offsetWidth;
+            graphic.classList.add('rising');
+
+            arriveTimeout = setTimeout(finish, durationMs);
+
+            setTimeout(() => {
+                if (!finished && myToken === liftRideToken) {
+                    overlay.onclick = finish;
+                }
+            }, 250);
+        }
+
+        // --- OVERALL SESSION CLOCK ---
+        function startMatchTimer() {
+            stopMatchTimer();
+            totalElapsedSeconds = 0;
+            gameStartTime = Date.now();
+            if (activeGameTimer) {
+                activeGameTimer.style.display = 'block';
+                activeGameTimer.textContent = '0:00';
+            }
+            activeGameTimerInterval = setInterval(() => {
+                totalElapsedSeconds = Math.floor((Date.now() - gameStartTime) / 1000);
+                if (activeGameTimer) {
+                    activeGameTimer.textContent = formatTime(totalElapsedSeconds);
+                }
+            }, 1000);
+        }
+
+        function stopMatchTimer() {
+            if (activeGameTimerInterval) {
+                clearInterval(activeGameTimerInterval);
+                activeGameTimerInterval = null;
+            }
+        }
+
+        function stopGameLoops() {
+            if (riseInterval) { clearInterval(riseInterval); riseInterval = null; }
+            if (obstacleInterval) { clearInterval(obstacleInterval); obstacleInterval = null; }
+        }
+
+        // --- BUILD DOM GRIDS ONCE ---
+        function buildDomGrids() {
+            if (shaftWell) {
+                shaftWell.innerHTML = '';
+                cellElements = [];
+                for (let r = 0; r < ROWS; r++) {
+                    const rowArr = [];
+                    for (let c = 0; c < COLS; c++) {
+                        const cell = document.createElement('div');
+                        cell.className = 'shaft-cell';
+                        shaftWell.appendChild(cell);
+                        rowArr.push(cell);
+                    }
+                    cellElements.push(rowArr);
+                }
+            }
+            if (nextPieceGrid) {
+                nextPieceGrid.innerHTML = '';
+                miniCellElements = [];
+                for (let r = 0; r < 4; r++) {
+                    const rowArr = [];
+                    for (let c = 0; c < 4; c++) {
+                        const cell = document.createElement('div');
+                        cell.className = 'mini-cell';
+                        nextPieceGrid.appendChild(cell);
+                        rowArr.push(cell);
+                    }
+                    miniCellElements.push(rowArr);
+                }
+            }
+        }
+
+        // --- PIECE BAG & GEOMETRY ---
+        function nextFromBag() {
+            if (bag.length === 0) {
+                bag = [...SHAPE_KEYS];
+                for (let i = bag.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [bag[i], bag[j]] = [bag[j], bag[i]];
+                }
+            }
+            return bag.pop();
+        }
+
+        function cloneBlocks(blocks) {
+            return blocks.map(([x, y]) => [x, y]);
+        }
+
+        function isCellBlocked(col, row) {
+            if (col < 0 || col >= COLS || row < 0 || row >= ROWS) return true;
+            if (grid[row][col] !== 0) return true;
+            for (const obs of movingObs) {
+                if (obs.row === row && col >= obs.col && col < obs.col + obs.width) {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        function isValidPosition(piece, offsetX = 0, offsetY = 0, testBlocks = null) {
+            const blocks = testBlocks || piece.blocks;
+            for (const [bx, by] of blocks) {
+                const c = piece.x + bx + offsetX;
+                const r = piece.y + by + offsetY;
+                if (isCellBlocked(c, r)) return false;
+            }
+            return true;
+        }
+
+        function renderNextPreview() {
+            for (let r = 0; r < 4; r++) {
+                for (let c = 0; c < 4; c++) {
+                    miniCellElements[r][c].classList.remove('filled');
+                }
+            }
+            if (!nextShapeKey) return;
+            const blocks = SHAPES[nextShapeKey];
+            for (const [bx, by] of blocks) {
+                if (miniCellElements[by + 1] && miniCellElements[by + 1][bx]) {
+                    miniCellElements[by + 1][bx].classList.add('filled');
+                }
+            }
+        }
+
+        function spawnPiece() {
+            if (!nextShapeKey) nextShapeKey = nextFromBag();
+            const shapeKey = nextShapeKey;
+            nextShapeKey = nextFromBag();
+            renderNextPreview();
+
+            const blocks = cloneBlocks(SHAPES[shapeKey]);
+            // Spawn at the bottom of the shaft (row 14..15)
+            const maxBy = Math.max(...blocks.map(b => b[1]));
+            const spawnY = ROWS - 1 - maxBy;
+            const spawnX = 3;
+
+            activePiece = {
+                shapeKey,
+                blocks,
+                x: spawnX,
+                y: spawnY
+            };
+
+            // If spawn at the bottom entry line is blocked, the shaft has overflowed -> Fall!
+            if (!isValidPosition(activePiece, 0, 0)) {
+                handleFloorFailure('SHAFT OVERFLOW — DROPPED TO GROUND FLOOR');
+                return false;
+            }
+            return true;
+        }
+
+        // --- PLAYER ACTIONS ---
+        function moveHorizontal(dx) {
+            if (isProcessing || !activePiece) return;
+            if (isValidPosition(activePiece, dx, 0)) {
+                activePiece.x += dx;
+                sfxMove();
+                triggerHaptic(10);
+                renderBoard();
+            }
+        }
+
+        function rotatePiece() {
+            if (isProcessing || !activePiece || activePiece.shapeKey === 'O') return;
+            // Rotate clockwise around bounding box center (1.5, 1.5)
+            const rotated = activePiece.blocks.map(([bx, by]) => [3 - by, bx]);
+            const minX = Math.min(...rotated.map(b => b[0]));
+            const minY = Math.min(...rotated.map(b => b[1]));
+            const normalized = rotated.map(([bx, by]) => [bx - minX, by - minY]);
+
+            // Simple wall/ceiling kick offsets
+            const kicks = [[0, 0], [-1, 0], [1, 0], [-2, 0], [2, 0], [0, 1]];
+            for (const [kx, ky] of kicks) {
+                if (isValidPosition(activePiece, kx, ky, normalized)) {
+                    activePiece.x += kx;
+                    activePiece.y += ky;
+                    activePiece.blocks = normalized;
+                    sfxRotate();
+                    triggerHaptic(12);
+                    renderBoard();
+                    return;
+                }
+            }
+        }
+
+        function getCeilingGhostY() {
+            if (!activePiece) return 0;
+            let dy = 0;
+            while (isValidPosition(activePiece, 0, dy - 1)) {
+                dy--;
+            }
+            return activePiece.y + dy;
+        }
+
+        function hardUpDrop() {
+            if (isProcessing || !activePiece) return;
+            while (isValidPosition(activePiece, 0, -1)) {
+                activePiece.y--;
+            }
+            triggerHaptic(20);
+            lockActivePiece();
+        }
+
+        function stepUpward() {
+            if (isProcessing || !activePiece) return;
+            if (isValidPosition(activePiece, 0, -1)) {
+                activePiece.y--;
+                renderBoard();
+            } else {
+                lockActivePiece();
+            }
+        }
+
+        // --- LOCKING, CEILING GRAVITY & ROW CLEARING ---
+        function lockActivePiece() {
+            if (!activePiece || isProcessing) return;
+            sfxLock();
+
+            for (const [bx, by] of activePiece.blocks) {
+                const c = activePiece.x + bx;
+                const r = activePiece.y + by;
+                if (r >= 0 && r < ROWS && c >= 0 && c < COLS) {
+                    grid[r][c] = 1;
+                }
+            }
+            activePiece = null;
+            renderBoard();
+
+            // Check for complete rows (all 10 cells non-empty: locked blocks + any static obstacle in that row)
+            const fullRows = [];
+            for (let r = 0; r < ROWS; r++) {
+                let isFull = true;
+                for (let c = 0; c < COLS; c++) {
+                    if (grid[r][c] === 0) {
+                        isFull = false;
+                        break;
+                    }
+                }
+                if (isFull) fullRows.push(r);
+            }
+
+            if (fullRows.length > 0) {
+                isProcessing = true;
+                sfxClear();
+                triggerHaptic([35, 40, 35]);
+
+                // Flash cleared rows green
+                for (const r of fullRows) {
+                    for (let c = 0; c < COLS; c++) {
+                        cellElements[r][c].classList.add('clearing');
+                    }
+                }
+
+                setTimeout(() => {
+                    // Remove full rows and pull lower player blocks UPWARD toward the ceiling
+                    // Static obstacles (value 2) remain anchored at their floor coordinates
+                    const fullSet = new Set(fullRows);
+                    for (let c = 0; c < COLS; c++) {
+                        // Extract all player blocks (1) in this column outside cleared rows
+                        const survivingBlocks = [];
+                        for (let r = 0; r < ROWS; r++) {
+                            if (!fullSet.has(r) && grid[r][c] === 1) {
+                                survivingBlocks.push(1);
+                            }
+                            if (grid[r][c] === 1) {
+                                grid[r][c] = 0;
+                            }
+                        }
+                        // Pack surviving player blocks upward into available non-obstacle slots from row 0 downward
+                        let writeR = 0;
+                        for (const val of survivingBlocks) {
+                            while (writeR < ROWS && grid[writeR][c] === 2) {
+                                writeR++;
+                            }
+                            if (writeR < ROWS) {
+                                grid[writeR][c] = val;
+                                writeR++;
+                            }
+                        }
+                    }
+
+                    rowsClearedThisFloor += fullRows.length;
+                    updateFloorProgressUI();
+                    renderBoard();
+
+                    const cfg = FLOOR_CONFIGS[currentFloorIndex];
+                    if (rowsClearedThisFloor >= cfg.targetRows) {
+                        handleFloorCleared();
+                    } else {
+                        isProcessing = false;
+                        spawnPiece();
+                        renderBoard();
+                    }
+                }, 220);
+            } else {
+                spawnPiece();
+                renderBoard();
+            }
+        }
+
+        // --- MOVING OBSTACLE STEP ---
+        function stepMovingObstacles() {
+            if (isProcessing || movingObs.length === 0) return;
+            for (const obs of movingObs) {
+                const nextCol = obs.col + obs.dir;
+                if (nextCol < 0 || nextCol + obs.width > COLS) {
+                    obs.dir *= -1;
+                } else {
+                    obs.col = nextCol;
+                }
+
+                // If moving obstacle hits the rising active piece, lock the piece immediately in place
+                if (activePiece) {
+                    for (const [bx, by] of activePiece.blocks) {
+                        const pc = activePiece.x + bx;
+                        const pr = activePiece.y + by;
+                        if (pr === obs.row && pc >= obs.col && pc < obs.col + obs.width) {
+                            lockActivePiece();
+                            return;
+                        }
+                    }
+                }
+            }
+            renderBoard();
+        }
+
+        // --- RENDERING ---
+        function renderBoard() {
+            if (!cellElements.length) return;
+            const ghostY = activePiece ? getCeilingGhostY() : null;
+            const ghostSet = new Set();
+            const activeSet = new Set();
+
+            if (activePiece) {
+                for (const [bx, by] of activePiece.blocks) {
+                    ghostSet.add(`${activePiece.x + bx},${ghostY + by}`);
+                    activeSet.add(`${activePiece.x + bx},${activePiece.y + by}`);
+                }
+            }
+
+            const movingSet = new Set();
+            for (const obs of movingObs) {
+                for (let w = 0; w < obs.width; w++) {
+                    movingSet.add(`${obs.col + w},${obs.row}`);
+                }
+            }
+
+            for (let r = 0; r < ROWS; r++) {
+                for (let c = 0; c < COLS; c++) {
+                    const cell = cellElements[r][c];
+                    const key = `${c},${r}`;
+                    cell.className = 'shaft-cell';
+
+                    if (activeSet.has(key)) {
+                        cell.classList.add('active');
+                    } else if (movingSet.has(key)) {
+                        cell.classList.add('obstacle-moving');
+                    } else if (grid[r][c] === 2) {
+                        cell.classList.add('obstacle-static');
+                    } else if (grid[r][c] === 1) {
+                        cell.classList.add('locked');
+                    } else if (ghostSet.has(key)) {
+                        cell.classList.add('ghost');
+                    }
+                }
+            }
+        }
+
+        function updateFloorProgressUI() {
+            const cfg = FLOOR_CONFIGS[currentFloorIndex];
+            const clamped = Math.min(rowsClearedThisFloor, cfg.targetRows);
+            if (rowsCounterVal) rowsCounterVal.textContent = `${clamped}/${cfg.targetRows}`;
+            if (rowProgressFill) {
+                const pct = (clamped / cfg.targetRows) * 100;
+                rowProgressFill.style.width = `${pct}%`;
+                rowProgressFill.style.backgroundColor = clamped >= cfg.targetRows ? 'var(--state-success)' : 'var(--genre-silver)';
+            }
+        }
+
+        // --- FLOOR PROGRESSION & FAILURES ---
+        function loadFloor(index) {
+            stopGameLoops();
+            currentFloorIndex = index;
+            const cfg = FLOOR_CONFIGS[index];
+
+            grid = Array.from({ length: ROWS }, () => Array(COLS).fill(0));
+            for (const [oc, or] of cfg.staticObstacles) {
+                if (or >= 0 && or < ROWS && oc >= 0 && oc < COLS) {
+                    grid[or][oc] = 2;
+                }
+            }
+
+            movingObs = cfg.movingObstacles.map(o => ({ ...o }));
+            rowsClearedThisFloor = 0;
+            activePiece = null;
+            isProcessing = false;
+            showMessage('');
+
+            if (floorNumberVal) floorNumberVal.innerHTML = getOrdinalFloorHTML(index + 1);
+            if (floorRuleText) {
+                const hasObs = cfg.staticObstacles.length > 0 || cfg.movingObstacles.length > 0;
+                floorRuleText.textContent = hasObs
+                    ? `Clear ${cfg.targetRows} rows • Watch shaft obstacles!`
+                    : `Clear ${cfg.targetRows} rows • Lock to ceiling!`;
+            }
+
+            updateTowerStack(index + 1);
+            updateFloorProgressUI();
+
+            if (!spawnPiece()) return;
+            renderBoard();
+
+            riseInterval = setInterval(stepUpward, cfg.riseMs);
+            if (movingObs.length > 0) {
+                const minSpeed = Math.min(...movingObs.map(o => o.speedMs));
+                obstacleInterval = setInterval(stepMovingObstacles, minSpeed);
+            }
+        }
+
+        function handleFloorCleared() {
+            stopGameLoops();
+            isProcessing = true;
+            sfxFloorUp();
+            showMessage('FLOOR CLEARED!', true);
+
+            setTimeout(() => {
+                if (currentFloorIndex + 1 >= FLOOR_CONFIGS.length) {
+                    playLiftRide(LIFT_VICTORY_MS, () => {
+                        stopMatchTimer();
+                        recordGameResult(true, 11);
+                        showReceipt();
+                    }, { victory: true });
+                } else {
+                    playLiftRide(LIFT_RISE_MS, () => {
+                        currentFloorIndex++;
+                        loadFloor(currentFloorIndex);
+                    });
+                }
+            }, 400);
+        }
+
+        function handleFloorFailure(reason) {
+            stopGameLoops();
+            isProcessing = true;
+            sfxFall();
+            triggerHaptic([80, 50, 120]);
+            showMessage(reason, false);
+
+            const towerFloors = document.querySelectorAll('.tower-floor');
+            const activeTowerFloor = Array.from(towerFloors).find(
+                f => parseInt(f.dataset.floor, 10) === currentFloorIndex + 1
+            );
+            if (activeTowerFloor) activeTowerFloor.classList.add('failed');
+
+            if (firstFailFloor === null) {
+                firstFailFloor = currentFloorIndex + 1;
+            }
+            recordGameResult(false, currentFloorIndex + 1);
+            attemptsToday++;
+
+            setTimeout(() => {
+                rideToFloorOne();
+            }, 1500);
+        }
+
+        // --- SCREEN FLOW & LIFT TRANSITIONS ---
+        function showGameChrome() {
+            if (startScreen) startScreen.style.display = 'none';
+            if (victoryScreen) victoryScreen.style.display = 'none';
+            if (gameplayHeader) gameplayHeader.style.display = 'flex';
+            if (hudContainer) hudContainer.style.display = 'flex';
+            if (gameWorkspace) gameWorkspace.style.display = 'flex';
+            if (gameControls) gameControls.style.display = 'flex';
+            if (rulesBtn) rulesBtn.style.display = 'none';
+        }
+
+        function startGame() {
+            getAudioCtx();
+            stopMatchTimer();
+            stopGameLoops();
+            attemptsToday = 1;
+            firstFailFloor = null;
+            bag = [];
+            nextShapeKey = null;
+
+            showGameChrome();
+            rideToFloorOne();
+        }
+
+        function rideToFloorOne() {
+            isProcessing = true;
+            currentFloorIndex = 0;
+            showMessage('');
+            if (floorNumberVal) floorNumberVal.innerHTML = getOrdinalFloorHTML(1);
+            updateTowerStack(1);
+
+            const rideMs = liftFirstRideDone ? LIFT_RISE_MS : LIFT_OPENING_MS;
+            liftFirstRideDone = true;
+            playLiftRide(rideMs, () => {
+                if (!activeGameTimerInterval) startMatchTimer();
+                loadFloor(0);
+            });
+        }
+
+        function resetToStartScreen() {
+            stopMatchTimer();
+            stopGameLoops();
+            if (victoryScreen) victoryScreen.style.display = 'none';
+            if (hudContainer) hudContainer.style.display = 'none';
+            if (gameWorkspace) gameWorkspace.style.display = 'none';
+            if (gameControls) gameControls.style.display = 'none';
+            if (gameplayHeader) gameplayHeader.style.display = 'none';
+            if (activeGameTimer) activeGameTimer.style.display = 'none';
+            if (startScreen) startScreen.style.display = 'flex';
+            if (rulesBtn) rulesBtn.style.display = '';
+        }
+
+        function showReceipt() {
+            stopMatchTimer();
+            stopGameLoops();
+            triggerHaptic([50, 50, 50, 50, 100]);
+
+            const badgeDisplay = document.getElementById('receipt-badge-display');
+            const dateDisplay = document.getElementById('receipt-date-display');
+            const runSummaryDisplay = document.getElementById('victory-run-summary-display');
+
+            if (victoryTimeDisplay) victoryTimeDisplay.textContent = formatTime(totalElapsedSeconds);
+            if (dateDisplay) dateDisplay.textContent = getFormattedDateString();
+            if (badgeDisplay) badgeDisplay.textContent = `on ${ordinal(attemptsToday)} attempt`;
+
+            if (runSummaryDisplay) {
+                const left = firstFailFloor === null ? '10' : String(firstFailFloor);
+                const leftColour = firstFailFloor === null ? 'var(--state-success)' : 'var(--state-error)';
+                runSummaryDisplay.innerHTML = `<span style="color: ${leftColour};">${left}</span><span style="color: var(--text-muted);">/</span><span style="color: var(--state-success);">10</span>`;
+            }
+
+            if (hudContainer) hudContainer.style.display = 'none';
+            if (gameWorkspace) gameWorkspace.style.display = 'none';
+            if (gameControls) gameControls.style.display = 'none';
+            if (victoryScreen) victoryScreen.style.display = 'flex';
+        }
+
+        // --- LOCAL STORAGE STATS ---
+        function loadStats() {
+            try {
+                const raw = localStorage.getItem(STATS_KEY);
+                if (raw) return JSON.parse(raw);
+            } catch (e) {}
+            return { played: 0, wins: 0, bestTime: null, fallsByFloor: {} };
+        }
+
+        function recordGameResult(won, floorNum) {
+            if (debugMode) return;
+            const stats = loadStats();
+            if (won) {
+                stats.played += 1;
+                stats.wins += 1;
+                if (stats.bestTime === null || totalElapsedSeconds < stats.bestTime) {
+                    stats.bestTime = totalElapsedSeconds;
+                }
+            } else {
+                stats.played += 1;
+                const key = String(floorNum);
+                stats.fallsByFloor[key] = (stats.fallsByFloor[key] || 0) + 1;
+            }
+            try {
+                localStorage.setItem(STATS_KEY, JSON.stringify(stats));
+            } catch (e) {}
+            updateStatsDisplay();
+        }
+
+        function updateStatsDisplay() {
+            const stats = loadStats();
+            const playedEl = document.getElementById('stat-played');
+            const winsEl = document.getElementById('stat-wins');
+            const bestEl = document.getElementById('stat-best');
+            const fallsBox = document.getElementById('falls-box');
+            const fallsList = document.getElementById('falls-list');
+
+            if (playedEl) playedEl.textContent = stats.played;
+            if (winsEl) winsEl.textContent = stats.wins;
+            if (bestEl) bestEl.textContent = formatTime(stats.bestTime);
+
+            const entries = Object.entries(stats.fallsByFloor || {}).sort((a, b) => Number(a[0]) - Number(b[0]));
+            if (fallsBox && fallsList) {
+                if (entries.length === 0) {
+                    fallsBox.style.display = 'none';
+                } else {
+                    fallsBox.style.display = 'block';
+                    fallsList.innerHTML = entries.map(([f, count]) =>
+                        `<div class="falls-row"><span>${ordinal(Number(f))} Floor</span><span>${count} fall${count > 1 ? 's' : ''}</span></div>`
+                    ).join('');
+                }
+            }
+        }
+
+        // --- TOUCH SWIPES ON SHAFT + KEYBOARD CONTROLS ---
+        function bindControls() {
+            bindInteraction(startClimbBtn, () => {
+                triggerHaptic(15);
+                startGame();
+            });
+
+            bindInteraction(ctrlLeft, () => moveHorizontal(-1));
+            bindInteraction(ctrlRight, () => moveHorizontal(1));
+            bindInteraction(ctrlRotate, () => rotatePiece());
+            bindInteraction(ctrlDrop, () => hardUpDrop());
+
+            // Touch swipe / tap gestures directly on the shaft well for mobile
+            if (shaftWell) {
+                let touchStartX = 0;
+                let touchStartY = 0;
+                let moved = false;
+
+                shaftWell.addEventListener('touchstart', (e) => {
+                    if (e.touches.length !== 1) return;
+                    touchStartX = e.touches[0].clientX;
+                    touchStartY = e.touches[0].clientY;
+                    moved = false;
+                }, { passive: true });
+
+                shaftWell.addEventListener('touchmove', (e) => {
+                    if (e.touches.length !== 1 || isProcessing || !activePiece) return;
+                    const dx = e.touches[0].clientX - touchStartX;
+                    const dy = e.touches[0].clientY - touchStartY;
+                    if (Math.abs(dx) > 22) {
+                        moveHorizontal(dx > 0 ? 1 : -1);
+                        touchStartX = e.touches[0].clientX;
+                        moved = true;
+                    }
+                    if (dy < -48 && Math.abs(dy) > Math.abs(dx)) {
+                        hardUpDrop();
+                        touchStartY = e.touches[0].clientY;
+                        moved = true;
+                    }
+                }, { passive: true });
+
+                shaftWell.addEventListener('touchend', (e) => {
+                    if (!moved && !isProcessing && activePiece) {
+                        rotatePiece();
+                    }
+                });
+            }
+
+            // PC Keyboard controls
+            document.addEventListener('keydown', (e) => {
+                if (!gameWorkspace || gameWorkspace.style.display === 'none' || isProcessing) return;
+                if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') {
+                    e.preventDefault();
+                    moveHorizontal(-1);
+                } else if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') {
+                    e.preventDefault();
+                    moveHorizontal(1);
+                } else if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') {
+                    e.preventDefault();
+                    rotatePiece();
+                } else if (e.key === ' ' || e.key === 'Enter') {
+                    e.preventDefault();
+                    hardUpDrop();
+                }
+            });
+
+            if (statsBtn) {
+                bindInteraction(statsBtn, () => {
+                    updateStatsDisplay();
+                    if (statsModal) statsModal.classList.remove('hidden');
+                });
+            }
+
+            if (victoryStatsBtn) {
+                bindInteraction(victoryStatsBtn, () => {
+                    updateStatsDisplay();
+                    if (statsModal) statsModal.classList.remove('hidden');
+                });
+            }
+
+            if (closeVaultBtn) {
+                bindInteraction(closeVaultBtn, () => {
+                    if (statsModal) statsModal.classList.add('hidden');
+                    if (victoryScreen && victoryScreen.style.display !== 'none') {
+                        resetToStartScreen();
+                    }
+                });
+            }
+
+            if (rulesBtn) bindInteraction(rulesBtn, () => { if (rulesModal) rulesModal.classList.remove('hidden'); });
+            if (closeRulesBtn) bindInteraction(closeRulesBtn, () => { if (rulesModal) rulesModal.classList.add('hidden'); });
+
+            if (soundBtn) {
+                bindInteraction(soundBtn, () => {
+                    soundEnabled = !soundEnabled;
+                    soundBtn.textContent = `SOUND: ${soundEnabled ? 'ON' : 'OFF'}`;
+                });
+            }
+
+            if (shareBtn) {
+                bindInteraction(shareBtn, async () => {
+                    const text = `11th Floor Shaft Stack — Reached 11th Floor in ${formatTime(totalElapsedSeconds)} on ${ordinal(attemptsToday)} attempt! 11thfloor.games`;
+                    try {
+                        if (navigator.share) {
+                            await navigator.share({ title: '11th Floor Shaft Stack', text });
+                        } else if (navigator.clipboard) {
+                            await navigator.clipboard.writeText(text);
+                            const toast = document.getElementById('toast-msg');
+                            if (toast) {
+                                toast.style.display = 'block';
+                                setTimeout(() => { toast.style.display = 'none'; }, 2000);
+                            }
+                        }
+                    } catch (e) {}
+                });
+            }
+        }
+
+        // --- DEBUG SWITCHES (matches Parity & Cluegram) ---
+        function runDebugSwitch() {
+            let params;
+            try { params = new URLSearchParams(window.location.search); } catch (e) { return; }
+            const mode = params.get('debug');
+            if (mode !== 'win' && mode !== 'ride' && mode !== 'floor') return;
+
+            debugMode = true;
+            const attempt = parseInt(params.get('attempt'), 10);
+            const fail = parseInt(params.get('fail'), 10);
+            const time = parseInt(params.get('time'), 10);
+            const n = parseInt(params.get('n'), 10);
+
+            attemptsToday = attempt > 0 ? attempt : 1;
+            firstFailFloor = fail >= 1 && fail <= 10 ? fail : null;
+            totalElapsedSeconds = time >= 0 ? time : 92;
+
+            if (rulesBtn) rulesBtn.style.display = 'none';
+
+            if (mode === 'win') {
+                if (startScreen) startScreen.style.display = 'none';
+                showReceipt();
+            } else if (mode === 'ride') {
+                showGameChrome();
+                playLiftRide(LIFT_VICTORY_MS, () => showReceipt(), { victory: true });
+            } else {
+                showGameChrome();
+                startMatchTimer();
+                const targetFloor = (n >= 1 && n <= 10 ? n : 1) - 1;
+                loadFloor(targetFloor);
+            }
+        }
+
+        // --- INIT ---
+        buildDomGrids();
+        bindControls();
+        updateStatsDisplay();
+        runDebugSwitch();
+    });
+    </script>
+</body>
+</html>
