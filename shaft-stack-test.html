@@ -945,7 +945,7 @@
             <div class="floor-info-box">
                 <div class="floor-left-group">
                     <div class="current-floor-display" id="floor-number-val"><span style="color: var(--genre-silver);">1st</span> <span style="color: #ffffff;">Floor</span></div>
-                    <div class="floor-rule-text" id="floor-rule-text">Clear 3 rows • Don't overflow!</div>
+                    <div class="floor-rule-text" id="floor-rule-text">Clear 1 row • Don't overflow!</div>
                 </div>
                 <div id="active-game-timer" class="header-timer">0:00</div>
             </div>
@@ -972,7 +972,7 @@
                 <div class="shaft-side-panel">
                     <div class="side-stat-card">
                         <div class="side-stat-label">ROWS</div>
-                        <div class="side-stat-val" id="rows-counter-val">0/3</div>
+                        <div class="side-stat-val" id="rows-counter-val">0/1</div>
                     </div>
                     <div class="side-stat-card">
                         <div class="side-stat-label">NEXT</div>
@@ -1086,29 +1086,34 @@
         const ROWS = 16;
         const STATS_KEY = '11th_floor_shaft_stack_proto_stats';
 
+        // The landing guide (dashed ghost showing where the piece will lock) is shown up to and including this floor.
+        // Set to 10 to keep it everywhere, or 0 to remove it entirely.
+        const GHOST_UNTIL_FLOOR = 5;
+
         // Floor definitions (Floors 1 to 10 -> 11th Floor Victory)
+        // Rows needed ramps 1, 2, 3 ... 10 (one extra row per floor).
         // Adjust targetRows, riseMs, staticObstacles, and movingObstacles freely to test feel!
         const FLOOR_CONFIGS = [
             // Floor 1
-            { floor: 1, targetRows: 3, riseMs: 650, staticObstacles: [], movingObstacles: [] },
+            { floor: 1, targetRows: 1, riseMs: 650, staticObstacles: [], movingObstacles: [] },
             // Floor 2
-            { floor: 2, targetRows: 3, riseMs: 610, staticObstacles: [], movingObstacles: [] },
+            { floor: 2, targetRows: 2, riseMs: 610, staticObstacles: [], movingObstacles: [] },
             // Floor 3
-            { floor: 3, targetRows: 4, riseMs: 575, staticObstacles: [], movingObstacles: [] },
+            { floor: 3, targetRows: 3, riseMs: 575, staticObstacles: [], movingObstacles: [] },
             // Floor 4: First static shaft obstacles (anchored slightly in the way)
             { floor: 4, targetRows: 4, riseMs: 545, staticObstacles: [[0, 3], [9, 3]], movingObstacles: [] },
             // Floor 5
-            { floor: 5, targetRows: 4, riseMs: 515, staticObstacles: [[4, 4], [5, 4]], movingObstacles: [] },
+            { floor: 5, targetRows: 5, riseMs: 515, staticObstacles: [[4, 4], [5, 4]], movingObstacles: [] },
             // Floor 6
-            { floor: 6, targetRows: 5, riseMs: 490, staticObstacles: [[1, 3], [8, 3], [4, 6]], movingObstacles: [] },
+            { floor: 6, targetRows: 6, riseMs: 490, staticObstacles: [[1, 3], [8, 3], [4, 6]], movingObstacles: [] },
             // Floor 7: Moving obstacle introduced (sweeps horizontally across mid-shaft)
-            { floor: 7, targetRows: 5, riseMs: 465, staticObstacles: [[0, 2], [9, 2]], movingObstacles: [{ row: 8, col: 2, width: 2, dir: 1, speedMs: 480 }] },
+            { floor: 7, targetRows: 7, riseMs: 465, staticObstacles: [[0, 2], [9, 2]], movingObstacles: [{ row: 8, col: 2, width: 2, dir: 1, speedMs: 480 }] },
             // Floor 8
-            { floor: 8, targetRows: 5, riseMs: 440, staticObstacles: [[2, 3], [7, 3]], movingObstacles: [{ row: 7, col: 6, width: 2, dir: -1, speedMs: 420 }] },
+            { floor: 8, targetRows: 8, riseMs: 440, staticObstacles: [[2, 3], [7, 3]], movingObstacles: [{ row: 7, col: 6, width: 2, dir: -1, speedMs: 420 }] },
             // Floor 9
-            { floor: 9, targetRows: 6, riseMs: 415, staticObstacles: [[0, 2], [9, 2], [4, 5], [5, 5]], movingObstacles: [{ row: 9, col: 1, width: 2, dir: 1, speedMs: 380 }] },
+            { floor: 9, targetRows: 9, riseMs: 415, staticObstacles: [[0, 2], [9, 2], [4, 5], [5, 5]], movingObstacles: [{ row: 9, col: 1, width: 2, dir: 1, speedMs: 380 }] },
             // Floor 10: Final climb before 11th Floor
-            { floor: 10, targetRows: 6, riseMs: 390, staticObstacles: [[1, 2], [8, 2], [3, 4], [6, 4]], movingObstacles: [{ row: 8, col: 0, width: 2, dir: 1, speedMs: 340 }, { row: 11, col: 7, width: 2, dir: -1, speedMs: 400 }] }
+            { floor: 10, targetRows: 10, riseMs: 390, staticObstacles: [[1, 2], [8, 2], [3, 4], [6, 4]], movingObstacles: [{ row: 8, col: 0, width: 2, dir: 1, speedMs: 340 }, { row: 11, col: 7, width: 2, dir: -1, speedMs: 400 }] }
         ];
 
         // Standard 7 Tetrominoes
@@ -1665,13 +1670,14 @@
         // --- RENDERING ---
         function renderBoard() {
             if (!cellElements.length) return;
-            const ghostY = activePiece ? getCeilingGhostY() : null;
+            const ghostOn = FLOOR_CONFIGS[currentFloorIndex].floor <= GHOST_UNTIL_FLOOR;
+            const ghostY = (activePiece && ghostOn) ? getCeilingGhostY() : null;
             const ghostSet = new Set();
             const activeSet = new Set();
 
             if (activePiece) {
                 for (const [bx, by] of activePiece.blocks) {
-                    ghostSet.add(`${activePiece.x + bx},${ghostY + by}`);
+                    if (ghostOn) ghostSet.add(`${activePiece.x + bx},${ghostY + by}`);
                     activeSet.add(`${activePiece.x + bx},${activePiece.y + by}`);
                 }
             }
@@ -1715,6 +1721,15 @@
             }
         }
 
+        function setFloorRuleText(cfg) {
+            if (!floorRuleText) return;
+            const hasObs = cfg.staticObstacles.length > 0 || cfg.movingObstacles.length > 0;
+            const rowWord = cfg.targetRows === 1 ? 'row' : 'rows';
+            floorRuleText.textContent = hasObs
+                ? `Clear ${cfg.targetRows} ${rowWord} • Watch shaft obstacles!`
+                : `Clear ${cfg.targetRows} ${rowWord} • Lock to ceiling!`;
+        }
+
         // --- FLOOR PROGRESSION & FAILURES ---
         function loadFloor(index) {
             stopGameLoops();
@@ -1735,12 +1750,7 @@
             showMessage('');
 
             if (floorNumberVal) floorNumberVal.innerHTML = getOrdinalFloorHTML(index + 1);
-            if (floorRuleText) {
-                const hasObs = cfg.staticObstacles.length > 0 || cfg.movingObstacles.length > 0;
-                floorRuleText.textContent = hasObs
-                    ? `Clear ${cfg.targetRows} rows • Watch shaft obstacles!`
-                    : `Clear ${cfg.targetRows} rows • Lock to ceiling!`;
-            }
+            setFloorRuleText(cfg);
 
             updateTowerStack(index + 1);
             updateFloorProgressUI();
@@ -1831,6 +1841,10 @@
             showMessage('');
             if (floorNumberVal) floorNumberVal.innerHTML = getOrdinalFloorHTML(1);
             updateTowerStack(1);
+            // Header shows Ground Floor's numbers during the ride back, not the floor we fell from
+            rowsClearedThisFloor = 0;
+            setFloorRuleText(FLOOR_CONFIGS[0]);
+            updateFloorProgressUI();
 
             const rideMs = liftFirstRideDone ? LIFT_RISE_MS : LIFT_OPENING_MS;
             liftFirstRideDone = true;
