@@ -435,55 +435,75 @@ function renderStatsUI() {
 async function populateVault() {
     const vaultList = document.getElementById('vault-list');
     if (!vaultList) return;
-    
-    vaultList.innerHTML = '<div style="grid-column: 1 / -1; color: var(--text-muted); font-size: 0.75rem; padding: 10px;">Loading Archives...</div>';
-    
+
+    const msg = (text) => `<div style="grid-column: 1 / -1; color: var(--text-muted); font-size: 0.75rem; padding: 10px;">${text}</div>`;
+    vaultList.innerHTML = msg('Loading Archives...');
+
+    // TYKB keeps only the previous 7 days in its Archive. The window is measured from
+    // today's live set (ball-questions.json), not from the player's clock, so it always
+    // lines up with what you have published.
+    const ARCHIVE_DAYS = 7;
+    // How many archive file numbers to look back from today's set. Wider than 7 so a
+    // skipped day or two does not push a recent set out of range.
+    const SCAN_BACK = 14;
     const BATCH_SIZE = 5;
-    const MAX_ARCHIVES = 100;
-    const buttons = [];
-    let currentId = 1;
 
-    while (currentId <= MAX_ARCHIVES) {
-        const batchPromises = [];
-        for (let i = 0; i < BATCH_SIZE && (currentId + i) <= MAX_ARCHIVES; i++) {
-            const idNum = currentId + i;
+    const dayKey = (d) => d.toISOString().slice(0, 10);
+    const shiftDays = (dateStr, n) => {
+        const d = new Date(dateStr + 'T00:00:00Z');
+        d.setUTCDate(d.getUTCDate() + n);
+        return dayKey(d);
+    };
+
+    const today = await fetchFileWithFallbacks('ball-questions.json');
+    const todayId = today && Number(today.setId);
+    const todayDate = (today && typeof today.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(today.date))
+        ? today.date
+        : dayKey(new Date());
+    const oldestKept = shiftDays(todayDate, -ARCHIVE_DAYS);
+    const newestKept = shiftDays(todayDate, -1);
+
+    // Archive file N holds the set published the day before set N goes live (file 78 = yesterday when today is set 78).
+    // If today's set number is unknown, fall back to scanning from 100 down.
+    const topId = todayId > 0 ? todayId : 100;
+    const bottomId = todayId > 0 ? Math.max(1, topId - SCAN_BACK) : 1;
+
+    const ids = [];
+    for (let id = bottomId; id <= topId; id++) ids.push(id);
+
+    const found = [];
+    for (let i = 0; i < ids.length; i += BATCH_SIZE) {
+        const batch = ids.slice(i, i + BATCH_SIZE).map(async (idNum) => {
             const paddedId = String(idNum).padStart(2, '0');
-            
-            batchPromises.push(
-                (async () => {
-                    let data = await fetchFileWithFallbacks(`sandbox-ball.${paddedId}.json`);
-                    if (!data) {
-                        data = await fetchFileWithFallbacks(`ball.${String(idNum).padStart(3, '0')}.json`);
-                    }
-                    return { id: paddedId, idNum, data };
-                })()
-            );
-        }
-
-        const batchResults = await Promise.all(batchPromises);
-
-        for (const res of batchResults) {
-            if (res.data) {
-                const btn = document.createElement('button');
-                btn.className = 'vault-item-btn';
-                btn.innerHTML = `<strong>Archive ${res.id}</strong>`;
-                btn.onpointerdown = () => triggerHaptic(15);
-                btn.onclick = () => {
-                    loadVaultSet(res.id, res.data);
-                };
-                buttons.push(btn);
+            let data = await fetchFileWithFallbacks(`sandbox-ball.${paddedId}.json`);
+            if (!data) {
+                data = await fetchFileWithFallbacks(`ball.${String(idNum).padStart(3, '0')}.json`);
             }
+            return { id: paddedId, idNum, data };
+        });
+        const results = await Promise.all(batch);
+        for (const res of results) {
+            const d = res.data && res.data.date;
+            if (typeof d === 'string' && d >= oldestKept && d <= newestKept) found.push(res);
         }
-
-        currentId += BATCH_SIZE;
     }
 
     vaultList.innerHTML = '';
-    if (buttons.length === 0) {
-        vaultList.innerHTML = '<div style="grid-column: 1 / -1; color: var(--text-muted); font-size: 0.75rem; padding: 10px;">No archives found.</div>';
-    } else {
-        buttons.forEach(btn => vaultList.appendChild(btn));
+    if (found.length === 0) {
+        vaultList.innerHTML = msg('No archives found.');
+        return;
     }
+    found.sort((a, b) => a.idNum - b.idNum);
+    found.forEach((res) => {
+        const btn = document.createElement('button');
+        btn.className = 'vault-item-btn';
+        btn.innerHTML = `<strong>Archive ${res.id}</strong>`;
+        btn.onpointerdown = () => triggerHaptic(15);
+        btn.onclick = () => {
+            loadVaultSet(res.id, res.data);
+        };
+        vaultList.appendChild(btn);
+    });
 }
 
 // ==========================================
