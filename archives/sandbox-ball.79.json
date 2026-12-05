@@ -1,0 +1,86 @@
+{
+  "setId": 78,
+  "date": "2026-12-04",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently 3rd in the Premier League table today with 25 points, Friday, 4th December 2026?",
+      "options": ["Brighton", "Chelsea", "Liverpool"],
+      "answer": "Liverpool",
+      "clue": "This famous Merseyside club plays its home matches at Anfield.",
+      "funFact": "They sit on 25 points right inside the Champions League places as December gets underway in the 2026–27 season."
+    },
+    {
+      "id": 2,
+      "question": "Which current Nottingham Forest and Ivory Coast player celebrates his 23rd birthday today, 4th December?",
+      "options": ["Jair Cunha", "Morgan Gibbs-White", "Ousmane Diomande"],
+      "answer": "Ousmane Diomande",
+      "clue": "A commanding Ivorian defender whose initials are O.D..",
+      "funFact": "Born in Abidjan on 4 December 2003, the 6ft 3in centre-back starred for Sporting CP and won the 2023 Africa Cup of Nations with Ivory Coast before arriving in the Premier League."
+    },
+    {
+      "id": 3,
+      "question": "Spurs and Fulham played last night in the Premier League (Thursday); what was the score?",
+      "options": ["0-0", "2-2", "1-1"],
+      "answer": "1-1",
+      "clue": "A low-scoring stalemate where each team scored a single goal.",
+      "funFact": "Both London sides found the net once apiece before settling for a point each in a tightly contested derby."
+    },
+    {
+      "id": 4,
+      "question": "Lucas Bergvall scored the equaliser for Spurs last night (Thursday); what nationality is he?",
+      "options": ["Italian", "German", "Norwegian", "Swedish"],
+      "answer": "Swedish",
+      "clue": "He hails from the Scandinavian nation famous for Zlatan Ibrahimović and Alexander Isak.",
+      "funFact": "Born in Stockholm in 2006, he made his senior international debut at age 17 before joining Tottenham Hotspur from Djurgårdens IF."
+    },
+    {
+      "id": 5,
+      "question": "Who is Tottenham’s top scorer in all competitions this season?",
+      "options": ["Dominic Solanke", "James Maddison"],
+      "answer": "James Maddison",
+      "clue": "An English attacking midfielder who wears the number 10 shirt in North London.",
+      "funFact": "The creative midfielder leads Spurs' scoring charts across domestic and European competitions while pulling the strings in the final third."
+    },
+    {
+      "id": 6,
+      "question": "Who is the manager of Tottenham Hotspur?",
+      "options": ["Robert De Niro", "Thomas Frank", "Frank Lampard", "Roberto De Zerbi"],
+      "answer": "Roberto De Zerbi",
+      "clue": "A passionate Italian coach who previously managed Shakhtar Donetsk, Brighton, and Marseille.",
+      "funFact": "The Italian tactician previously won widespread acclaim in the Premier League for guiding Brighton & Hove Albion into European football for the first time in their history."
+    },
+    {
+      "id": 7,
+      "question": "What squad number does Bruno Fernandes wear for Manchester United?",
+      "options": ["11", "666", "7", "8"],
+      "answer": "8",
+      "clue": "An even single-digit midfield number sitting right between seven and nine.",
+      "funFact": "After initially wearing number 18 upon arriving in January 2020, he switched to his preferred squad number—which matches the tattoo on his right arm—in 2022."
+    },
+    {
+      "id": 8,
+      "question": "How many Premier League titles did Petr Čech win?",
+      "options": ["3", "1", "2", "4"],
+      "answer": "4",
+      "clue": "An even single-digit number equal to two multiplied by two.",
+      "funFact": "He lifted all four of his Premier League trophies during his legendary spell at Chelsea (2004–05, 2005–06, 2009–10, and 2014–15) and holds the competition's all-time clean sheet record with 202."
+    },
+    {
+      "id": 9,
+      "question": "Jason Wilcox, the Manchester United Director of Football, was sacked this week; at which former Premier League team did Wilcox spend most of his playing career?",
+      "options": ["Newcastle United", "Manchester United", "Manchester City", "Blackburn Rovers"],
+      "answer": "Blackburn Rovers",
+      "clue": "A Lancashire club based at Ewood Park that won the Premier League title in 1995.",
+      "funFact": "He made over 300 appearances for the club between 1989 and 1999, playing a starring role on the left wing in their famous 1994–95 Premier League title triumph."
+    },
+    {
+      "id": 10,
+      "question": "How many different managers have won the Premier League?",
+      "options": ["9", "10", "8", "13"],
+      "answer": "13",
+      "clue": "An unlucky-for-some two-digit number sitting right between twelve and fourteen.",
+      "funFact": "Sir Alex Ferguson accounts for exactly 13 titles on his own—the same number as all other winning managers combined—while Arne Slot became the 13th distinct manager to lift the trophy in 2024–25."
+    }
+  ]
+}
