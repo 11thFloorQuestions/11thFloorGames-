@@ -1,86 +1,86 @@
 {
-  "setId": 78,
-  "date": "2026-12-04",
+  "setId": 79,
+  "date": "2026-12-05",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently 3rd in the Premier League table today with 25 points, Friday, 4th December 2026?",
-      "options": ["Brighton", "Chelsea", "Liverpool"],
-      "answer": "Liverpool",
-      "clue": "This famous Merseyside club plays its home matches at Anfield.",
-      "funFact": "They sit on 25 points right inside the Champions League places as December gets underway in the 2026–27 season."
+      "question": "Who is currently top of the Premier League table today, Saturday, 5th December 2026?",
+      "options": ["Brighton", "Liverpool", "Manchester City", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "They sit clear at the summit of the Premier League table on 30 points heading into the first weekend of December in the 2026–27 season."
     },
     {
       "id": 2,
-      "question": "Which current Nottingham Forest and Ivory Coast player celebrates his 23rd birthday today, 4th December?",
-      "options": ["Jair Cunha", "Morgan Gibbs-White", "Ousmane Diomande"],
-      "answer": "Ousmane Diomande",
-      "clue": "A commanding Ivorian defender whose initials are O.D..",
-      "funFact": "Born in Abidjan on 4 December 2003, the 6ft 3in centre-back starred for Sporting CP and won the 2023 Africa Cup of Nations with Ivory Coast before arriving in the Premier League."
+      "question": "Which English player (born 1993) with over 300 Premier League appearances across Everton, Chelsea, Luton Town, and Aston Villa celebrates his birthday today, 5th December?",
+      "options": ["Tyrone Mings", "Tammy Abraham", "Ross Barkley"],
+      "answer": "Ross Barkley",
+      "clue": "A box-to-box English midfielder who came through Everton's youth academy before starring at Stamford Bridge and Villa Park.",
+      "funFact": "Born in Liverpool on 5 December 1993, he earned 33 senior caps for England and represented the Three Lions at the 2014 FIFA World Cup."
     },
     {
       "id": 3,
-      "question": "Spurs and Fulham played last night in the Premier League (Thursday); what was the score?",
-      "options": ["0-0", "2-2", "1-1"],
-      "answer": "1-1",
-      "clue": "A low-scoring stalemate where each team scored a single goal.",
-      "funFact": "Both London sides found the net once apiece before settling for a point each in a tightly contested derby."
+      "question": "Sheffield United played and drew 1-1 last night (Friday) in the Championship against which relegated Premier League team?",
+      "options": ["Burnley", "Wolverhampton Wanderers", "West Ham"],
+      "answer": "West Ham",
+      "clue": "Known as \"The Hammers,\" this East London club plays its home matches at the London Stadium.",
+      "funFact": "The two sides shared the spoils under the Friday night floodlights at Bramall Lane."
     },
     {
       "id": 4,
-      "question": "Lucas Bergvall scored the equaliser for Spurs last night (Thursday); what nationality is he?",
-      "options": ["Italian", "German", "Norwegian", "Swedish"],
-      "answer": "Swedish",
-      "clue": "He hails from the Scandinavian nation famous for Zlatan Ibrahimović and Alexander Isak.",
-      "funFact": "Born in Stockholm in 2006, he made his senior international debut at age 17 before joining Tottenham Hotspur from Djurgårdens IF."
+      "question": "Tomáš Souček scored for West Ham last night; what country is he from?",
+      "options": ["Sweden", "Germany", "Norway", "Czech Republic"],
+      "answer": "Czech Republic",
+      "clue": "A Central European nation famous for its capital city, Prague.",
+      "funFact": "Appointed captain of his national team, he twice won the Czech Footballer of the Year award after rising through Slavia Prague."
     },
     {
       "id": 5,
-      "question": "Who is Tottenham’s top scorer in all competitions this season?",
-      "options": ["Dominic Solanke", "James Maddison"],
-      "answer": "James Maddison",
-      "clue": "An English attacking midfielder who wears the number 10 shirt in North London.",
-      "funFact": "The creative midfielder leads Spurs' scoring charts across domestic and European competitions while pulling the strings in the final third."
+      "question": "Who is Aston Villa’s top scorer in all competitions this season?",
+      "options": ["Ross Barkley", "João Gomes", "Nicolas Jackson"],
+      "answer": "Nicolas Jackson",
+      "clue": "A Senegalese international striker who wears the number 11 shirt at Villa Park.",
+      "funFact": "His pace in behind defences and clinical finishing have spearheaded Villa's attack across domestic and European action this term."
     },
     {
       "id": 6,
-      "question": "Who is the manager of Tottenham Hotspur?",
-      "options": ["Robert De Niro", "Thomas Frank", "Frank Lampard", "Roberto De Zerbi"],
-      "answer": "Roberto De Zerbi",
-      "clue": "A passionate Italian coach who previously managed Shakhtar Donetsk, Brighton, and Marseille.",
-      "funFact": "The Italian tactician previously won widespread acclaim in the Premier League for guiding Brighton & Hove Albion into European football for the first time in their history."
+      "question": "Who is the manager of Aston Villa?",
+      "options": ["Thomas Frank", "Frank Lampard", "Roberto De Zerbi", "Unai Emery"],
+      "answer": "Unai Emery",
+      "clue": "A Spanish coach who previously managed Sevilla, Paris Saint-Germain, Arsenal, and Villarreal.",
+      "funFact": "The Basque tactician is a four-time UEFA Europa League winner who guided Aston Villa back into the UEFA Champions League after arriving in 2022."
     },
     {
       "id": 7,
-      "question": "What squad number does Bruno Fernandes wear for Manchester United?",
-      "options": ["11", "666", "7", "8"],
-      "answer": "8",
-      "clue": "An even single-digit midfield number sitting right between seven and nine.",
-      "funFact": "After initially wearing number 18 upon arriving in January 2020, he switched to his preferred squad number—which matches the tattoo on his right arm—in 2022."
+      "question": "What squad number does birthday boy Ross Barkley wear for Aston Villa?",
+      "options": ["8", "11", "5", "6"],
+      "answer": "6",
+      "clue": "An even single-digit number sitting right between five and seven.",
+      "funFact": "He took this squad number upon returning to Villa Park on a permanent deal in July 2024."
     },
     {
       "id": 8,
-      "question": "How many Premier League titles did Petr Čech win?",
-      "options": ["3", "1", "2", "4"],
-      "answer": "4",
-      "clue": "An even single-digit number equal to two multiplied by two.",
-      "funFact": "He lifted all four of his Premier League trophies during his legendary spell at Chelsea (2004–05, 2005–06, 2009–10, and 2014–15) and holds the competition's all-time clean sheet record with 202."
+      "question": "How many Premier League titles did Tony Adams win?",
+      "options": ["3", "5", "4", "2"],
+      "answer": "2",
+      "clue": "An even single-digit number representing a pair of Premier League championship medals.",
+      "funFact": "\"Mr. Arsenal\" captained the Gunners to Premier League crowns in 1997–98 and 2001–02, adding to two earlier First Division titles won before the Premier League era."
     },
     {
       "id": 9,
-      "question": "Jason Wilcox, the Manchester United Director of Football, was sacked this week; at which former Premier League team did Wilcox spend most of his playing career?",
-      "options": ["Newcastle United", "Manchester United", "Manchester City", "Blackburn Rovers"],
-      "answer": "Blackburn Rovers",
-      "clue": "A Lancashire club based at Ewood Park that won the Premier League title in 1995.",
-      "funFact": "He made over 300 appearances for the club between 1989 and 1999, playing a starring role on the left wing in their famous 1994–95 Premier League title triumph."
+      "question": "Mauricio Pochettino's Manchester United take on Coventry City in the Premier League today; how many games has he been in charge for?",
+      "options": ["2", "3", "5", "4"],
+      "answer": "4",
+      "clue": "An even single-digit number equal to two plus two.",
+      "funFact": "He took over the Old Trafford dugout ahead of November's clash at Anfield and has overseen two Premier League fixtures and a Champions League tie so far."
     },
     {
       "id": 10,
-      "question": "How many different managers have won the Premier League?",
-      "options": ["9", "10", "8", "13"],
-      "answer": "13",
-      "clue": "An unlucky-for-some two-digit number sitting right between twelve and fourteen.",
-      "funFact": "Sir Alex Ferguson accounts for exactly 13 titles on his own—the same number as all other winning managers combined—while Arne Slot became the 13th distinct manager to lift the trophy in 2024–25."
+      "question": "Who is the oldest manager to have ever won the Premier League?",
+      "options": ["Claudio Ranieri", "Manuel Pellegrini", "Sir Alex Ferguson"],
+      "answer": "Sir Alex Ferguson",
+      "clue": "The legendary Scottish manager who spent 26 years in charge of Manchester United.",
+      "funFact": "He was 71 years and 139 days old when he lifted his 13th and final Premier League trophy in May 2013—surpassing his own record set two years earlier."
     }
   ]
 }
