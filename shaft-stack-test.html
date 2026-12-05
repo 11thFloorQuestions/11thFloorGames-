@@ -1088,7 +1088,7 @@
 
         // The landing guide (dashed ghost showing where the piece will lock) is shown up to and including this floor.
         // Set to 10 to keep it everywhere, or 0 to remove it entirely.
-        const GHOST_UNTIL_FLOOR = 5;
+        const GHOST_UNTIL_FLOOR = 6;
 
         // Floor definitions (Floors 1 to 10 -> 11th Floor Victory)
         // Rows needed ramps 1, 2, 3 ... 10 (one extra row per floor).
@@ -1100,10 +1100,10 @@
             { floor: 2, targetRows: 2, riseMs: 610, staticObstacles: [], movingObstacles: [] },
             // Floor 3
             { floor: 3, targetRows: 3, riseMs: 575, staticObstacles: [], movingObstacles: [] },
-            // Floor 4: First static shaft obstacles (anchored slightly in the way)
-            { floor: 4, targetRows: 4, riseMs: 545, staticObstacles: [[0, 3], [9, 3]], movingObstacles: [] },
+            // Floor 4: First static shaft obstacles, 1 row below the ceiling (obstacle gap above them grows 1, 2, 3 across floors 4 to 6)
+            { floor: 4, targetRows: 4, riseMs: 545, staticObstacles: [[0, 1], [9, 1]], movingObstacles: [] },
             // Floor 5
-            { floor: 5, targetRows: 5, riseMs: 515, staticObstacles: [[4, 4], [5, 4]], movingObstacles: [] },
+            { floor: 5, targetRows: 5, riseMs: 515, staticObstacles: [[4, 2], [5, 2]], movingObstacles: [] },
             // Floor 6
             { floor: 6, targetRows: 6, riseMs: 490, staticObstacles: [[1, 3], [8, 3], [4, 6]], movingObstacles: [] },
             // Floor 7: Moving obstacle introduced (sweeps horizontally across mid-shaft)
