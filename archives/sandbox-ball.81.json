@@ -1,0 +1,86 @@
+{
+  "setId": 80,
+  "date": "2026-12-06",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently 5th in the Premier League table, Sunday, 6th December 2026?",
+      "options": ["Brighton", "Liverpool", "Manchester City", "Chelsea", "Leeds United"],
+      "answer": "Leeds United",
+      "clue": "Known as \"The Whites,\" they play their home matches at Elland Road.",
+      "funFact": "Their impressive run of form has propelled the newly promoted Yorkshire club straight into the European places this season."
+    },
+    {
+      "id": 2,
+      "question": "Which former Everton and Millwall player (born 1979) celebrates his birthday today, 6th December?",
+      "options": ["Duncan Ferguson", "Tim Cahill"],
+      "answer": "Tim Cahill",
+      "clue": "An iconic Australian attacking midfielder famous for his incredible heading ability and boxing the corner flag after scoring.",
+      "funFact": "Born in Sydney on 6 December 1979, he scored 50 goals in 108 caps for Australia and was the first Australian ever to score at a FIFA World Cup."
+    },
+    {
+      "id": 3,
+      "question": "Manchester United’s game yesterday (Saturday) was delayed because of fan protests; whom were they playing?",
+      "options": ["Manchester City", "Hull City", "Coventry City"],
+      "answer": "Coventry City",
+      "clue": "A Midlands club managed by Frank Lampard, famously nicknamed \"The Sky Blues.\"",
+      "funFact": "Kickoff at Old Trafford was pushed back after supporters staged demonstrations outside the stadium prior to the match."
+    },
+    {
+      "id": 4,
+      "question": "Manchester United managed a rare league win in that game; what was the score?",
+      "options": ["1-0", "2-0", "3-0", "3-1"],
+      "answer": "3-1",
+      "clue": "A four-goal match in which the hosts won by a two-goal margin while conceding once.",
+      "funFact": "The victory gave manager Mauricio Pochettino a much-needed boost and lifted the Red Devils out of the bottom two."
+    },
+    {
+      "id": 5,
+      "question": "Chelsea beat 10-man Liverpool yesterday 3-0; who was sent off for Liverpool?",
+      "options": ["Virgil van Dijk", "Florian Wirtz", "Bradley Barcola"],
+      "answer": "Bradley Barcola",
+      "clue": "A rapid French international winger signed by Liverpool from Paris Saint-Germain.",
+      "funFact": "His dismissal left the Reds a man down at Stamford Bridge as Chelsea capitalized with three unanswered goals."
+    },
+    {
+      "id": 6,
+      "question": "Leeds United continued their impressive run this season by winning 2-1 at home; whom did they beat?",
+      "options": ["Hull City", "Bournemouth", "Ipswich Town"],
+      "answer": "Ipswich Town",
+      "clue": "A Suffolk-based club nicknamed \"The Tractor Boys\" that plays at Portman Road.",
+      "funFact": "All three points at Elland Road kept Leeds' momentum rolling in the upper reaches of the Premier League table."
+    },
+    {
+      "id": 7,
+      "question": "What squad number did birthday boy Tim Cahill wear for Everton?",
+      "options": ["27", "17"],
+      "answer": "17",
+      "clue": "A prime double-digit number sitting right between sixteen and eighteen.",
+      "funFact": "He wore this squad number across his entire eight-year spell at Goodison Park between 2004 and 2012, scoring 68 goals in all competitions."
+    },
+    {
+      "id": 8,
+      "question": "How many Premier League titles did John Terry win?",
+      "options": ["0", "2", "1", "5"],
+      "answer": "5",
+      "clue": "The odd single-digit number equal to the fingers on one hand.",
+      "funFact": "He captained Chelsea to all five of their Premier League triumphs (2004–05, 2005–06, 2009–10, 2014–15, and 2016–17), the most by any captain in the competition's history."
+    },
+    {
+      "id": 9,
+      "question": "Manchester United's team bus was trapped at its training ground by naughty fans yesterday; what is their training ground called?",
+      "options": ["Chessington", "Thorpe Park", "Carrington"],
+      "answer": "Carrington",
+      "clue": "Located in Greater Manchester, this famous training complex starts with the letter C.",
+      "funFact": "Officially known as the Trafford Training Centre, the facility opened in 2000 to replace United's historic former training base at The Cliff."
+    },
+    {
+      "id": 10,
+      "question": "Who is the youngest manager in the Premier League this season (33)?",
+      "options": ["Matthias Jaissle", "Álvaro Arbeloa", "Fabian Hürzeler"],
+      "answer": "Fabian Hürzeler",
+      "clue": "The German tactician in charge of Brighton & Hove Albion at the Amex Stadium.",
+      "funFact": "When appointed by Brighton & Hove Albion in June 2024 at age 31, he became the youngest permanent head coach in Premier League history."
+    }
+  ]
+}
