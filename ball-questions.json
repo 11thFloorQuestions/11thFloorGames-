@@ -1,86 +1,86 @@
 {
-  "setId": 80,
-  "date": "2026-12-06",
+  "setId": 81,
+  "date": "2026-12-07",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently 5th in the Premier League table, Sunday, 6th December 2026?",
-      "options": ["Brighton", "Chelsea", "Leeds United"],
-      "answer": "Leeds United",
-      "clue": "Known as \"The Whites,\" they play their home matches at Elland Road.",
-      "funFact": "Their impressive run of form has propelled the newly promoted Yorkshire club straight into the European places this season."
+      "question": "Who is currently top of the Premier League table, Monday, 7th December 2026?",
+      "options": ["Liverpool", "Manchester City", "Chelsea", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "They sit clear at the summit on 31 points from 14 matches, holding a four-point lead over second-placed Manchester City."
     },
     {
       "id": 2,
-      "question": "Which former Everton and Millwall player (born 1979) celebrates his birthday today, 6th December?",
-      "options": ["Duncan Ferguson", "Tim Cahill"],
-      "answer": "Tim Cahill",
-      "clue": "An iconic Australian attacking midfielder famous for his incredible heading ability and boxing the corner flag after scoring.",
-      "funFact": "Born in Sydney on 6 December 1979, he scored 50 goals in 108 caps for Australia and was the first Australian ever to score at a FIFA World Cup."
+      "question": "Which former Chelsea legend (born 1980) who played 717 times over 19 years celebrates his birthday today, 7th December?",
+      "options": ["Eden Hazard", "Frank Lampard", "Joe Cole", "John Terry"],
+      "answer": "John Terry",
+      "clue": "An iconic English centre-back nicknamed \"Captain, Leader, Legend\" at Stamford Bridge.",
+      "funFact": "Born in Barking, London, on 7 December 1980, he lifted 17 major trophies with Chelsea—making him the most decorated captain in the club's history."
     },
     {
       "id": 3,
-      "question": "Manchester United’s game yesterday (Saturday) was delayed because of fan protests; who were they playing against?",
-      "options": ["Manchester City", "Hull City", "Coventry City"],
-      "answer": "Coventry City",
-      "clue": "A Midlands club managed by Frank Lampard, famously nicknamed \"The Sky Blues.\"",
-      "funFact": "Kickoff at Old Trafford was pushed back after supporters staged demonstrations outside the stadium prior to the match."
+      "question": "Newcastle played Sunderland yesterday (Sunday) at home; what was the final score?",
+      "options": ["1-0", "1-1", "0-1"],
+      "answer": "0-1",
+      "clue": "A narrow one-goal victory for the visitors in which the hosts failed to score.",
+      "funFact": "The Black Cats claimed massive Tyne–Wear derby bragging rights on enemy turf with a disciplined away performance."
     },
     {
       "id": 4,
-      "question": "Manchester United managed a rare league win in that game; what was the score?",
-      "options": ["1-0", "2-0", "3-0", "3-1"],
-      "answer": "3-1",
-      "clue": "A four-goal match in which the hosts won by a two-goal margin while conceding once.",
-      "funFact": "The victory gave manager Mauricio Pochettino a much-needed boost and lifted the Red Devils out of the bottom two."
+      "question": "The other derby match yesterday (Sunday) was the North London clash between which clubs?",
+      "options": ["Tottenham Hotspur v Brentford", "Chelsea v Arsenal", "Tottenham Hotspur v Arsenal"],
+      "answer": "Tottenham Hotspur v Arsenal",
+      "clue": "A clash between the two biggest clubs in North London, based at the Tottenham Hotspur Stadium and the Emirates Stadium.",
+      "funFact": "First contested in 1887, this fierce rivalry has produced more than 200 competitive meetings across all competitions."
     },
     {
       "id": 5,
-      "question": "Chelsea beat 10-man Liverpool yesterday 3-0; who was sent off for Liverpool?",
-      "options": ["Virgil van Dijk", "Florian Wirtz", "Bradley Barcola"],
-      "answer": "Bradley Barcola",
-      "clue": "A rapid French international winger signed by Liverpool from Paris Saint-Germain.",
-      "funFact": "His dismissal left the Reds a man down at Stamford Bridge as Chelsea capitalized with three unanswered goals."
+      "question": "What was the final score in that match?",
+      "options": ["0-0", "2-2", "1-1"],
+      "answer": "1-1",
+      "clue": "A low-scoring stalemate in which each side scored a single goal.",
+      "funFact": "Both North London rivals found the net once apiece before settling for a point each in a hard-fought derby."
     },
     {
       "id": 6,
-      "question": "Leeds United continued their impressive run this season by winning 2-1 at home; whom did they beat?",
-      "options": ["Hull City", "Bournemouth", "Ipswich Town"],
-      "answer": "Ipswich Town",
-      "clue": "A Suffolk-based club nicknamed \"The Tractor Boys\" that plays at Portman Road.",
-      "funFact": "All three points at Elland Road kept Leeds' momentum rolling in the upper reaches of the Premier League table."
+      "question": "The other Sunday match was also a draw (2-2); Everton were at home against which team?",
+      "options": ["Hull City", "Bournemouth", "Ipswich Town", "Fulham"],
+      "answer": "Fulham",
+      "clue": "London's oldest professional football club, based beside the River Thames at Craven Cottage.",
+      "funFact": "Both sides shared the spoils in an entertaining four-goal draw on Merseyside."
     },
     {
       "id": 7,
-      "question": "What squad number did birthday boy Tim Cahill wear for Everton?",
-      "options": ["27", "17"],
-      "answer": "17",
-      "clue": "A prime double-digit number sitting right between sixteen and eighteen.",
-      "funFact": "He wore this squad number across his entire eight-year spell at Goodison Park between 2004 and 2012, scoring 68 goals in all competitions."
+      "question": "What squad number did birthday boy John Terry wear for Chelsea?",
+      "options": ["2", "3", "4", "26"],
+      "answer": "26",
+      "clue": "An even double-digit number sitting right between twenty-five and twenty-seven.",
+      "funFact": "He originally chose this number upon breaking into Chelsea's first team because legendary striker Gianfranco Zola was already wearing number 25, and he kept it for the rest of his Stamford Bridge career."
     },
     {
       "id": 8,
-      "question": "How many Premier League titles did John Terry win?",
-      "options": ["0", "2", "1", "5"],
-      "answer": "5",
-      "clue": "The odd single-digit number equal to the fingers on one hand.",
-      "funFact": "He captained Chelsea to all five of their Premier League triumphs (2004–05, 2005–06, 2009–10, 2014–15, and 2016–17), the most by any captain in the competition's history."
+      "question": "How many FA Cups did Pep Guardiola win?",
+      "options": ["0", "5", "3"],
+      "answer": "3",
+      "clue": "An odd single-digit number equal to one plus two.",
+      "funFact": "He lifted the famous trophy with Manchester City in 2019, 2023, and 2026."
     },
     {
       "id": 9,
-      "question": "Manchester United's team bus was trapped at its training ground by naughty fans yesterday; what is their training ground called?",
-      "options": ["Chessington", "Thorpe Park", "Carrington"],
-      "answer": "Carrington",
-      "clue": "Located in Greater Manchester, this famous training complex starts with the letter C.",
-      "funFact": "Officially known as the Trafford Training Centre, the facility opened in 2000 to replace United's historic former training base at The Cliff."
+      "question": "What year did Newcastle United start playing at St James' Park?",
+      "options": ["1862", "1922", "1892"],
+      "answer": "1892",
+      "clue": "A late Victorian year in the early 1890s.",
+      "funFact": "The club moved into the iconic city-centre ground in the exact same year Newcastle United was officially formed from the merger of Newcastle East End and Newcastle West End."
     },
     {
       "id": 10,
-      "question": "Who is the youngest manager in the Premier League this season (33)?",
-      "options": ["Matthias Jaissle", "Álvaro Arbeloa", "Fabian Hürzeler"],
-      "answer": "Fabian Hürzeler",
-      "clue": "The German tactician in charge of Brighton & Hove Albion at the Amex Stadium.",
-      "funFact": "When appointed by Brighton & Hove Albion in June 2024 at age 31, he became the youngest permanent head coach in Premier League history."
+      "question": "Who is the oldest manager in the Premier League this season (63)?",
+      "options": ["Unai Emery", "Régis Le Bris", "David Moyes"],
+      "answer": "David Moyes",
+      "clue": "The veteran Scottish manager in charge of Everton.",
+      "funFact": "Born on 25 April 1963 in Bearsden, Scotland, he has managed more than 700 Premier League matches across his spells with Everton, Manchester United, Sunderland, and West Ham United."
     }
   ]
 }
