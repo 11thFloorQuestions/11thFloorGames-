@@ -1178,17 +1178,19 @@
             },
             // Floor 2 (5 letters): Rotate 2x2 boxes to align SMART
             {
-                floor: 2,
-                clue: 'Clever, sharp, or well-dressed',
-                answer: 'SMART',
-                pattern: [5],
-                staticObstacles: [],
-                pieces: [
-                    { type: '2x2', letters: ['M', 'S', 'A', 'E'] }, // Turn 1x -> A M / E S -> or Turn 3x -> S E / M A -> Turn 2x -> E A / S M
-                    { type: '2x2', letters: ['T', 'R', 'L', 'O'] }, // Turn 2x -> O L / R T
-                    { type: '2x2', letters: ['A', 'N', 'P', 'D'] }
-                ]
-            },
+   // Floor 2 (5 letters): Rotate 2x2 boxes to align SMART
+{
+    floor: 2,
+    clue: 'Clever, sharp, or well-dressed',
+    answer: 'SMART',
+    pattern: [5],
+    staticObstacles: [],
+    pieces: [
+        { type: '2x2', letters: ['M', 'P', 'S', 'L'] }, // Turn 1x clockwise -> top row becomes S | M
+        { type: '2x2', letters: ['A', 'R', 'E', 'O'] }, // Top row A | R (or turn to align A | R)
+        { type: '2x2', letters: ['T', 'K', 'N', 'I'] }  // Top row T | K -> S-M-A-R-T!
+    ]
+}
             // Floor 3 (5 letters): Introduces the 3x1 rotating letter bar (3 wide horizontal -> 1 wide vertical)
             {
                 floor: 3,
