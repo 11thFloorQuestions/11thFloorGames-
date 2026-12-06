@@ -1104,14 +1104,14 @@
             { floor: 4, targetRows: 4, riseMs: 545, staticObstacles: [[0, 1], [9, 1]], movingObstacles: [] },
             // Floor 5
             { floor: 5, targetRows: 5, riseMs: 515, staticObstacles: [[4, 2], [5, 2]], movingObstacles: [] },
-            // Floor 6
-            { floor: 6, targetRows: 6, riseMs: 490, staticObstacles: [[1, 3], [8, 3], [4, 6]], movingObstacles: [] },
+            // Floor 6 (changed 6 Dec 2026: side blocks moved to the walls and up one row. Was [[1, 3], [8, 3], [4, 6]].)
+            { floor: 6, targetRows: 6, riseMs: 490, staticObstacles: [[0, 2], [9, 2], [4, 6]], movingObstacles: [] },
             // Floor 7: Moving obstacle introduced (sweeps horizontally across mid-shaft)
             { floor: 7, targetRows: 7, riseMs: 465, staticObstacles: [[0, 2], [9, 2]], movingObstacles: [{ row: 8, col: 2, width: 2, dir: 1, speedMs: 480 }] },
             // Floor 8
             { floor: 8, targetRows: 8, riseMs: 440, staticObstacles: [[2, 3], [7, 3]], movingObstacles: [{ row: 7, col: 6, width: 2, dir: -1, speedMs: 420 }] },
-            // Floor 9
-            { floor: 9, targetRows: 9, riseMs: 415, staticObstacles: [[0, 2], [9, 2], [4, 5], [5, 5]], movingObstacles: [{ row: 9, col: 1, width: 2, dir: 1, speedMs: 380 }] },
+            // Floor 9 (changed 6 Dec 2026: middle pair moved from row 5 to row 7. Was [4, 5], [5, 5].)
+            { floor: 9, targetRows: 9, riseMs: 415, staticObstacles: [[0, 2], [9, 2], [4, 7], [5, 7]], movingObstacles: [{ row: 9, col: 1, width: 2, dir: 1, speedMs: 380 }] },
             // Floor 10: Final climb before 11th Floor
             { floor: 10, targetRows: 10, riseMs: 390, staticObstacles: [[1, 2], [8, 2], [3, 4], [6, 4]], movingObstacles: [{ row: 8, col: 0, width: 2, dir: 1, speedMs: 340 }, { row: 11, col: 7, width: 2, dir: -1, speedMs: 400 }] }
         ];
