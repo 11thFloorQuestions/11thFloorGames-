@@ -5,7 +5,7 @@
     {
       "id": 1,
       "question": "Who is currently 5th in the Premier League table, Sunday, 6th December 2026?",
-      "options": ["Brighton", "Liverpool", "Manchester City", "Chelsea", "Leeds United"],
+      "options": ["Brighton", "Chelsea", "Leeds United"],
       "answer": "Leeds United",
       "clue": "Known as \"The Whites,\" they play their home matches at Elland Road.",
       "funFact": "Their impressive run of form has propelled the newly promoted Yorkshire club straight into the European places this season."
