@@ -455,6 +455,12 @@
             box-shadow: 0 0 6px var(--state-error-glow);
         }
 
+        .shaft-cell.obstacle-vanish {
+            background: rgba(168, 85, 247, 0.38);
+            border: 1px dashed #c084fc;
+            box-shadow: 0 0 6px rgba(168, 85, 247, 0.55);
+        }
+
         .shaft-cell.clearing {
             background: var(--state-success) !important;
             border-color: #86efac !important;
@@ -1033,7 +1039,7 @@
             <div class="rules-body">
                 <p><strong>1. Ceiling Gravity:</strong> Pieces rise from the bottom of the shaft and lock onto the ceiling.</p>
                 <p><strong>2. Complete Rows:</strong> Fill horizontal rows across the shaft to clear them and hit each floor's target.</p>
-                <p><strong>3. Higher Floors:</strong> Higher floors need more rows and add static and moving shaft obstacles.</p>
+                <p><strong>3. Higher Floors:</strong> Higher floors need more rows and add static and moving shaft obstacles. A purple dashed blocker makes any piece it touches vanish (no penalty); a red blocker freezes the piece where it is.</p>
                 <p><strong>4. Don't Overflow:</strong> If blocks stack down to the bottom entry line, you fall back to Ground Floor.</p>
                 <p><strong>Controls:</strong> Arrow keys / A-D to move, Up / W to rotate, Space / Enter to slam upward — or use the on-screen buttons / swipe.</p>
             </div>
@@ -1096,17 +1102,17 @@
         const FLOOR_CONFIGS = [
             // Floor 1
             { floor: 1, targetRows: 1, riseMs: 650, staticObstacles: [], movingObstacles: [] },
-            // Floor 2
-            { floor: 2, targetRows: 2, riseMs: 610, staticObstacles: [], movingObstacles: [] },
-            // Floor 3
-            { floor: 3, targetRows: 3, riseMs: 575, staticObstacles: [], movingObstacles: [] },
-            // Floor 4: First static shaft obstacles, 1 row below the ceiling (obstacle gap above them grows 1, 2, 3 across floors 4 to 6)
-            { floor: 4, targetRows: 4, riseMs: 545, staticObstacles: [[0, 1], [9, 1]], movingObstacles: [] },
-            // Floor 5
-            { floor: 5, targetRows: 5, riseMs: 515, staticObstacles: [[4, 2], [5, 2]], movingObstacles: [] },
-            // Floor 6 (changed 6 Dec 2026: side blocks moved to the walls and up one row. Was [[1, 3], [8, 3], [4, 6]].)
-            { floor: 6, targetRows: 6, riseMs: 490, staticObstacles: [[0, 2], [9, 2], [4, 6]], movingObstacles: [] },
-            // Floor 7: Moving obstacle introduced (sweeps horizontally across mid-shaft)
+            // Floor 2 (6 Dec 2026): first moving blocker, vanish type, slow sweep
+            { floor: 2, targetRows: 2, riseMs: 610, staticObstacles: [], movingObstacles: [{ row: 10, col: 0, width: 2, dir: 1, speedMs: 600, mode: 'vanish' }] },
+            // Floor 3 (6 Dec 2026): vanish blocker
+            { floor: 3, targetRows: 3, riseMs: 575, staticObstacles: [], movingObstacles: [{ row: 9, col: 8, width: 2, dir: -1, speedMs: 560, mode: 'vanish' }] },
+            // Floor 4 (6 Dec 2026): first static wall blocks plus a vanish blocker
+            { floor: 4, targetRows: 4, riseMs: 545, staticObstacles: [[0, 1], [9, 1]], movingObstacles: [{ row: 9, col: 0, width: 2, dir: 1, speedMs: 540, mode: 'vanish' }] },
+            // Floor 5 (6 Dec 2026): vanish blocker
+            { floor: 5, targetRows: 5, riseMs: 515, staticObstacles: [[4, 2], [5, 2]], movingObstacles: [{ row: 8, col: 8, width: 2, dir: -1, speedMs: 520, mode: 'vanish' }] },
+            // Floor 6 (6 Dec 2026): first FREEZE blocker. Middle static block removed. Was [[1, 3], [8, 3], [4, 6]] originally, then [[0, 2], [9, 2], [4, 6]].
+            { floor: 6, targetRows: 6, riseMs: 490, staticObstacles: [[0, 2], [9, 2]], movingObstacles: [{ row: 9, col: 3, width: 2, dir: 1, speedMs: 500, mode: 'freeze' }] },
+            // Floor 7: freeze blocker (sweeps horizontally across mid-shaft)
             { floor: 7, targetRows: 7, riseMs: 465, staticObstacles: [[0, 2], [9, 2]], movingObstacles: [{ row: 8, col: 2, width: 2, dir: 1, speedMs: 480 }] },
             // Floor 8
             { floor: 8, targetRows: 8, riseMs: 440, staticObstacles: [[2, 3], [7, 3]], movingObstacles: [{ row: 7, col: 6, width: 2, dir: -1, speedMs: 420 }] },
@@ -1227,6 +1233,10 @@
         function sfxMove() { playTone(260, 'triangle', 0.04, 0.06); }
         function sfxRotate() { playTone(380, 'sine', 0.06, 0.08); }
         function sfxLock() { playTone(140, 'square', 0.09, 0.12); }
+        function sfxVanish() {
+            playTone(440, 'sine', 0.08, 0.10);
+            setTimeout(() => playTone(250, 'sine', 0.14, 0.10), 70);
+        }
         function sfxClear() {
             playTone(523.25, 'sine', 0.14, 0.14);
             setTimeout(() => playTone(659.25, 'sine', 0.18, 0.14), 65);
@@ -1429,9 +1439,10 @@
             return blocks.map(([x, y]) => [x, y]);
         }
 
-        function isCellBlocked(col, row) {
+        function isCellBlocked(col, row, ignoreMoving = false) {
             if (col < 0 || col >= COLS || row < 0 || row >= ROWS) return true;
             if (grid[row][col] !== 0) return true;
+            if (ignoreMoving) return false;
             for (const obs of movingObs) {
                 if (obs.row === row && col >= obs.col && col < obs.col + obs.width) {
                     return true;
@@ -1440,14 +1451,39 @@
             return false;
         }
 
-        function isValidPosition(piece, offsetX = 0, offsetY = 0, testBlocks = null) {
+        function isValidPosition(piece, offsetX = 0, offsetY = 0, testBlocks = null, ignoreMoving = false) {
             const blocks = testBlocks || piece.blocks;
             for (const [bx, by] of blocks) {
                 const c = piece.x + bx + offsetX;
                 const r = piece.y + by + offsetY;
-                if (isCellBlocked(c, r)) return false;
+                if (isCellBlocked(c, r, ignoreMoving)) return false;
             }
             return true;
+        }
+
+        // True if the piece, shifted by the offset, overlaps a moving blocker of the "vanish" kind
+        function hitsVanishObstacle(piece, offsetX = 0, offsetY = 0) {
+            for (const [bx, by] of piece.blocks) {
+                const c = piece.x + bx + offsetX;
+                const r = piece.y + by + offsetY;
+                for (const obs of movingObs) {
+                    if (obs.mode === 'vanish' && obs.row === r && c >= obs.col && c < obs.col + obs.width) {
+                        return true;
+                    }
+                }
+            }
+            return false;
+        }
+
+        // A vanish blocker deletes the piece it touches. No penalty: the next piece simply spawns.
+        function vanishActivePiece() {
+            if (!activePiece || isProcessing) return;
+            activePiece = null;
+            sfxVanish();
+            triggerHaptic([15, 30, 15]);
+            renderBoard();
+            spawnPiece();
+            renderBoard();
         }
 
         function renderNextPreview() {
@@ -1529,7 +1565,7 @@
         function getCeilingGhostY() {
             if (!activePiece) return 0;
             let dy = 0;
-            while (isValidPosition(activePiece, 0, dy - 1)) {
+            while (isValidPosition(activePiece, 0, dy - 1, null, true)) {
                 dy--;
             }
             return activePiece.y + dy;
@@ -1540,6 +1576,10 @@
             while (isValidPosition(activePiece, 0, -1)) {
                 activePiece.y--;
             }
+            if (hitsVanishObstacle(activePiece, 0, -1)) {
+                vanishActivePiece();
+                return;
+            }
             triggerHaptic(20);
             lockActivePiece();
         }
@@ -1549,6 +1589,8 @@
             if (isValidPosition(activePiece, 0, -1)) {
                 activePiece.y--;
                 renderBoard();
+            } else if (hitsVanishObstacle(activePiece, 0, -1)) {
+                vanishActivePiece();
             } else {
                 lockActivePiece();
             }
@@ -1656,13 +1698,14 @@
                     obs.col = nextCol;
                 }
 
-                // If moving obstacle hits the rising active piece, lock the piece immediately in place
+                // If moving obstacle hits the rising active piece: a vanish blocker deletes it, a freeze blocker locks it in place
                 if (activePiece) {
                     for (const [bx, by] of activePiece.blocks) {
                         const pc = activePiece.x + bx;
                         const pr = activePiece.y + by;
                         if (pr === obs.row && pc >= obs.col && pc < obs.col + obs.width) {
-                            lockActivePiece();
+                            if (obs.mode === 'vanish') vanishActivePiece();
+                            else lockActivePiece();
                             return;
                         }
                     }
@@ -1686,10 +1729,10 @@
                 }
             }
 
-            const movingSet = new Set();
+            const movingSet = new Map();
             for (const obs of movingObs) {
                 for (let w = 0; w < obs.width; w++) {
-                    movingSet.add(`${obs.col + w},${obs.row}`);
+                    movingSet.set(`${obs.col + w},${obs.row}`, obs.mode);
                 }
             }
 
@@ -1702,7 +1745,7 @@
                     if (activeSet.has(key)) {
                         cell.classList.add('active');
                     } else if (movingSet.has(key)) {
-                        cell.classList.add('obstacle-moving');
+                        cell.classList.add(movingSet.get(key) === 'vanish' ? 'obstacle-vanish' : 'obstacle-moving');
                     } else if (grid[r][c] === 2) {
                         cell.classList.add('obstacle-static');
                     } else if (grid[r][c] === 1) {
@@ -1747,7 +1790,7 @@
                 }
             }
 
-            movingObs = cfg.movingObstacles.map(o => ({ ...o }));
+            movingObs = cfg.movingObstacles.map(o => ({ mode: 'freeze', ...o }));
             rowsClearedThisFloor = 0;
             activePiece = null;
             isProcessing = false;
