@@ -461,6 +461,16 @@
             box-shadow: 0 0 6px rgba(168, 85, 247, 0.55);
         }
 
+        .shaft-cell.obstacle-warn {
+            background: rgba(168, 85, 247, 0.22);
+            border: 1px dashed #c084fc;
+        }
+
+        .shaft-cell.obstacle-blink-off {
+            background: rgba(168, 85, 247, 0.05);
+            border: 1px dotted rgba(192, 132, 252, 0.4);
+        }
+
         .shaft-cell.clearing {
             background: var(--state-success) !important;
             border-color: #86efac !important;
@@ -1039,7 +1049,7 @@
             <div class="rules-body">
                 <p><strong>1. Ceiling Gravity:</strong> Pieces rise from the bottom of the shaft and lock onto the ceiling.</p>
                 <p><strong>2. Complete Rows:</strong> Fill horizontal rows across the shaft to clear them and hit each floor's target.</p>
-                <p><strong>3. Higher Floors:</strong> Higher floors need more rows and add static and moving shaft obstacles. A purple dashed blocker makes any piece it touches vanish (no penalty); a red blocker freezes the piece where it is.</p>
+                <p><strong>3. Higher Floors:</strong> Higher floors need more rows and add static and moving shaft obstacles. A purple dashed blocker makes any piece it touches vanish (no penalty); a red blocker freezes the piece where it is. Some blockers blink: they flicker first, then appear for a few seconds. Moving blockers that leave one wall come back in at the other.</p>
                 <p><strong>4. Don't Overflow:</strong> If blocks stack down to the bottom entry line, you fall back to Ground Floor.</p>
                 <p><strong>Controls:</strong> Arrow keys / A-D to move, Up / W to rotate, Space / Enter to rise fast — or use the on-screen buttons / swipe.</p>
             </div>
@@ -1097,29 +1107,32 @@
         const GHOST_UNTIL_FLOOR = 6;
 
         // Floor definitions (Floors 1 to 10 -> 11th Floor Victory)
-        // Rows needed ramps 1, 2, 3 ... 10 (one extra row per floor).
+        // New ramp (6 Dec 2026): rows needed go 1, 2, 2, 3, 3, 4, 4, 5, 5, 5. Top floor is 5 rows, not 10.
+        // Vanish blockers delete a piece (no penalty). The single FREEZE blocker is on floor 10 only.
+        // Blocker kinds: 'move' sweeps across and wraps round the walls; 'blink' stays put, flickers, then appears for onMs.
+        // For 'blink': it is hidden for offMs (flickering during the last warnMs), then visible for onMs, and repeats.
         // Adjust targetRows, riseMs, staticObstacles, and movingObstacles freely to test feel!
         const FLOOR_CONFIGS = [
             // Floor 1
             { floor: 1, targetRows: 1, riseMs: 650, staticObstacles: [], movingObstacles: [] },
-            // Floor 2 (6 Dec 2026): first moving blocker, vanish type, 1 cell wide, high up the shaft
-            { floor: 2, targetRows: 2, riseMs: 610, staticObstacles: [], movingObstacles: [{ row: 5, col: 0, width: 1, dir: 1, speedMs: 600, mode: 'vanish' }] },
-            // Floor 3 (6 Dec 2026): vanish blocker, 1 cell wide
-            { floor: 3, targetRows: 3, riseMs: 575, staticObstacles: [], movingObstacles: [{ row: 6, col: 9, width: 1, dir: -1, speedMs: 560, mode: 'vanish' }] },
-            // Floor 4 (6 Dec 2026): first static wall blocks plus a vanish blocker, 1 cell wide
-            { floor: 4, targetRows: 4, riseMs: 545, staticObstacles: [[0, 1], [9, 1]], movingObstacles: [{ row: 6, col: 0, width: 1, dir: 1, speedMs: 540, mode: 'vanish' }] },
-            // Floor 5 (6 Dec 2026): vanish blocker, now 2 cells wide
-            { floor: 5, targetRows: 5, riseMs: 515, staticObstacles: [[4, 2], [5, 2]], movingObstacles: [{ row: 7, col: 8, width: 2, dir: -1, speedMs: 520, mode: 'vanish' }] },
-            // Floor 6 (6 Dec 2026): first FREEZE blocker, 2 cells wide. Middle static block removed. Was [[1, 3], [8, 3], [4, 6]] originally, then [[0, 2], [9, 2], [4, 6]].
-            { floor: 6, targetRows: 6, riseMs: 490, staticObstacles: [[0, 2], [9, 2]], movingObstacles: [{ row: 8, col: 3, width: 2, dir: 1, speedMs: 500, mode: 'freeze' }] },
-            // Floor 7: freeze blocker (sweeps horizontally across mid-shaft)
-            { floor: 7, targetRows: 7, riseMs: 465, staticObstacles: [[0, 2], [9, 2]], movingObstacles: [{ row: 8, col: 2, width: 2, dir: 1, speedMs: 480 }] },
-            // Floor 8
-            { floor: 8, targetRows: 8, riseMs: 440, staticObstacles: [[2, 3], [7, 3]], movingObstacles: [{ row: 7, col: 6, width: 2, dir: -1, speedMs: 420 }] },
-            // Floor 9 (changed 6 Dec 2026: middle pair moved from row 5 to row 7. Was [4, 5], [5, 5].)
-            { floor: 9, targetRows: 9, riseMs: 415, staticObstacles: [[0, 2], [9, 2], [4, 7], [5, 7]], movingObstacles: [{ row: 9, col: 1, width: 2, dir: 1, speedMs: 380 }] },
-            // Floor 10: Final climb before 11th Floor
-            { floor: 10, targetRows: 10, riseMs: 390, staticObstacles: [[1, 2], [8, 2], [3, 4], [6, 4]], movingObstacles: [{ row: 8, col: 0, width: 2, dir: 1, speedMs: 340 }, { row: 11, col: 7, width: 2, dir: -1, speedMs: 400 }] }
+            // Floor 2: two fixed blocks near the top, one each side
+            { floor: 2, targetRows: 2, riseMs: 610, staticObstacles: [[0, 1], [9, 1]], movingObstacles: [] },
+            // Floor 3: first blinking vanish blocker, no fixed blocks
+            { floor: 3, targetRows: 2, riseMs: 575, staticObstacles: [], movingObstacles: [{ kind: 'blink', mode: 'vanish', row: 7, col: 4, width: 2, onMs: 2500, offMs: 3000, warnMs: 800 }] },
+            // Floor 4: the same blinking blocker plus the two fixed blocks
+            { floor: 4, targetRows: 3, riseMs: 545, staticObstacles: [[0, 1], [9, 1]], movingObstacles: [{ kind: 'blink', mode: 'vanish', row: 7, col: 4, width: 2, onMs: 2500, offMs: 3000, warnMs: 800 }] },
+            // Floor 5: first moving blocker, 1 cell wide, vanish, no fixed blocks
+            { floor: 5, targetRows: 3, riseMs: 515, staticObstacles: [], movingObstacles: [{ kind: 'move', mode: 'vanish', row: 7, col: 0, width: 1, dir: 1, speedMs: 560 }] },
+            // Floor 6: fixed blocks at the walls, a little lower, plus a 1-wide moving vanish blocker
+            { floor: 6, targetRows: 4, riseMs: 490, staticObstacles: [[0, 2], [9, 2]], movingObstacles: [{ kind: 'move', mode: 'vanish', row: 8, col: 3, width: 1, dir: -1, speedMs: 520 }] },
+            // Floor 7: fixed pair in the middle near the top, plus a 2-wide moving vanish blocker
+            { floor: 7, targetRows: 4, riseMs: 465, staticObstacles: [[4, 2], [5, 2]], movingObstacles: [{ kind: 'move', mode: 'vanish', row: 8, col: 0, width: 2, dir: 1, speedMs: 500 }] },
+            // Floor 8: fixed blocks one in from each wall, a 1-wide moving blocker and a blinking blocker
+            { floor: 8, targetRows: 5, riseMs: 440, staticObstacles: [[1, 2], [8, 2]], movingObstacles: [{ kind: 'move', mode: 'vanish', row: 9, col: 9, width: 1, dir: -1, speedMs: 480 }, { kind: 'blink', mode: 'vanish', row: 7, col: 4, width: 2, onMs: 2500, offMs: 3000, warnMs: 800 }] },
+            // Floor 9: two inset fixed blocks, a 2-wide moving blocker and a faster blinking blocker
+            { floor: 9, targetRows: 5, riseMs: 415, staticObstacles: [[2, 3], [7, 3]], movingObstacles: [{ kind: 'move', mode: 'vanish', row: 9, col: 0, width: 2, dir: 1, speedMs: 440 }, { kind: 'blink', mode: 'vanish', row: 7, col: 3, width: 2, onMs: 2500, offMs: 2800, warnMs: 800 }] },
+            // Floor 10: fixed blocks at the walls, a 2-wide vanish blocker and the one FREEZE blocker (1 wide, low in the shaft)
+            { floor: 10, targetRows: 5, riseMs: 390, staticObstacles: [[0, 2], [9, 2]], movingObstacles: [{ kind: 'move', mode: 'vanish', row: 7, col: 0, width: 2, dir: 1, speedMs: 420 }, { kind: 'move', mode: 'freeze', row: 9, col: 9, width: 1, dir: -1, speedMs: 440 }] }
         ];
 
         // Standard 7 Tetrominoes
@@ -1147,7 +1160,7 @@
         let debugMode = false;
 
         let riseInterval = null;
-        let obstacleInterval = null;
+        let obstacleTimers = []; // one timer per moving or blinking blocker
         let fastRiseTimer = null; // set while the RISE button / Space / swipe is rushing the active piece upward
         const FAST_RISE_MS = 45;  // time per row while rushing (normal rise is 390 to 650 ms per row)
 
@@ -1395,7 +1408,8 @@
         function stopGameLoops() {
             stopFastRise();
             if (riseInterval) { clearInterval(riseInterval); riseInterval = null; }
-            if (obstacleInterval) { clearInterval(obstacleInterval); obstacleInterval = null; }
+            for (const t of obstacleTimers) clearInterval(t);
+            obstacleTimers = [];
         }
 
         // --- BUILD DOM GRIDS ONCE ---
@@ -1446,14 +1460,20 @@
             return blocks.map(([x, y]) => [x, y]);
         }
 
+        // True if this blocker is solid at (col, row). Moving blockers wrap round the walls, so their
+        // columns are counted modulo COLS. A blinking blocker only counts while it is visible.
+        function obsCoversCell(obs, col, row) {
+            if (obs.row !== row) return false;
+            if (obs.kind === 'blink' && obs.look !== 'on') return false;
+            return ((col - obs.col + COLS) % COLS) < obs.width;
+        }
+
         function isCellBlocked(col, row, ignoreMoving = false) {
             if (col < 0 || col >= COLS || row < 0 || row >= ROWS) return true;
             if (grid[row][col] !== 0) return true;
             if (ignoreMoving) return false;
             for (const obs of movingObs) {
-                if (obs.row === row && col >= obs.col && col < obs.col + obs.width) {
-                    return true;
-                }
+                if (obsCoversCell(obs, col, row)) return true;
             }
             return false;
         }
@@ -1468,15 +1488,14 @@
             return true;
         }
 
-        // True if the piece, shifted by the offset, overlaps a moving blocker of the "vanish" kind
+        // True if the piece, shifted by the offset, overlaps a blocker of the "vanish" kind
         function hitsVanishObstacle(piece, offsetX = 0, offsetY = 0) {
             for (const [bx, by] of piece.blocks) {
                 const c = piece.x + bx + offsetX;
                 const r = piece.y + by + offsetY;
+                if (c < 0 || c >= COLS) continue;
                 for (const obs of movingObs) {
-                    if (obs.mode === 'vanish' && obs.row === r && c >= obs.col && c < obs.col + obs.width) {
-                        return true;
-                    }
+                    if (obs.mode === 'vanish' && obsCoversCell(obs, c, r)) return true;
                 }
             }
             return false;
@@ -1695,30 +1714,42 @@
             }
         }
 
-        // --- MOVING OBSTACLE STEP ---
-        function stepMovingObstacles() {
-            if (isProcessing || movingObs.length === 0) return;
-            for (const obs of movingObs) {
-                const nextCol = obs.col + obs.dir;
-                if (nextCol < 0 || nextCol + obs.width > COLS) {
-                    obs.dir *= -1;
-                } else {
-                    obs.col = nextCol;
-                }
-
-                // If moving obstacle hits the rising active piece: a vanish blocker deletes it, a freeze blocker locks it in place
-                if (activePiece) {
-                    for (const [bx, by] of activePiece.blocks) {
-                        const pc = activePiece.x + bx;
-                        const pr = activePiece.y + by;
-                        if (pr === obs.row && pc >= obs.col && pc < obs.col + obs.width) {
-                            if (obs.mode === 'vanish') vanishActivePiece();
-                            else lockActivePiece();
-                            return;
-                        }
-                    }
+        // --- MOVING / BLINKING OBSTACLES ---
+        // If a blocker overlaps the active piece: a vanish blocker deletes it, a freeze blocker locks it in place.
+        // Returns true if the piece was dealt with.
+        function checkObstacleHit(obs) {
+            if (!activePiece) return false;
+            for (const [bx, by] of activePiece.blocks) {
+                const pc = activePiece.x + bx;
+                const pr = activePiece.y + by;
+                if (obsCoversCell(obs, pc, pr)) {
+                    if (obs.mode === 'vanish') vanishActivePiece();
+                    else lockActivePiece();
+                    return true;
                 }
             }
+            return false;
+        }
+
+        // A moving blocker steps one column and wraps: leaving one wall, it comes back in at the other.
+        function stepMovingObstacle(obs) {
+            if (isProcessing) return;
+            obs.col = (obs.col + obs.dir + COLS) % COLS;
+            if (checkObstacleHit(obs)) return;
+            renderBoard();
+        }
+
+        // A blinking blocker cycles: hidden (offMs, flickering for the last warnMs), then visible (onMs).
+        function updateBlinker(obs) {
+            if (isProcessing) return;
+            const t = (performance.now() - obs.t0) % (obs.offMs + obs.onMs);
+            let look;
+            if (t >= obs.offMs) look = 'on';
+            else if (t >= obs.offMs - obs.warnMs) look = (Math.floor(t / 150) % 2 === 0) ? 'warn' : 'dim';
+            else look = 'off';
+            if (look === obs.look) return;
+            obs.look = look;
+            if (look === 'on' && checkObstacleHit(obs)) return;
             renderBoard();
         }
 
@@ -1739,8 +1770,16 @@
 
             const movingSet = new Map();
             for (const obs of movingObs) {
+                let cls;
+                if (obs.kind === 'blink') {
+                    cls = obs.look === 'on' ? 'obstacle-vanish'
+                        : obs.look === 'warn' ? 'obstacle-warn'
+                        : 'obstacle-blink-off';
+                } else {
+                    cls = obs.mode === 'vanish' ? 'obstacle-vanish' : 'obstacle-moving';
+                }
                 for (let w = 0; w < obs.width; w++) {
-                    movingSet.set(`${obs.col + w},${obs.row}`, obs.mode);
+                    movingSet.set(`${(obs.col + w) % COLS},${obs.row}`, cls);
                 }
             }
 
@@ -1752,8 +1791,8 @@
 
                     if (activeSet.has(key)) {
                         cell.classList.add('active');
-                    } else if (movingSet.has(key)) {
-                        cell.classList.add(movingSet.get(key) === 'vanish' ? 'obstacle-vanish' : 'obstacle-moving');
+                    } else if (movingSet.has(key) && (movingSet.get(key) !== 'obstacle-blink-off' || grid[r][c] === 0)) {
+                        cell.classList.add(movingSet.get(key));
                     } else if (grid[r][c] === 2) {
                         cell.classList.add('obstacle-static');
                     } else if (grid[r][c] === 1) {
@@ -1798,7 +1837,7 @@
                 }
             }
 
-            movingObs = cfg.movingObstacles.map(o => ({ mode: 'freeze', ...o }));
+            movingObs = cfg.movingObstacles.map(o => ({ kind: 'move', mode: 'freeze', look: 'off', t0: performance.now(), ...o }));
             rowsClearedThisFloor = 0;
             activePiece = null;
             isProcessing = false;
@@ -1814,9 +1853,13 @@
             renderBoard();
 
             riseInterval = setInterval(stepUpward, cfg.riseMs);
-            if (movingObs.length > 0) {
-                const minSpeed = Math.min(...movingObs.map(o => o.speedMs));
-                obstacleInterval = setInterval(stepMovingObstacles, minSpeed);
+            for (const obs of movingObs) {
+                if (obs.kind === 'blink') {
+                    obs.t0 = performance.now();
+                    obstacleTimers.push(setInterval(() => updateBlinker(obs), 80));
+                } else {
+                    obstacleTimers.push(setInterval(() => stepMovingObstacle(obs), obs.speedMs));
+                }
             }
         }
 
