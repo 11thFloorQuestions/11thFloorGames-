@@ -335,16 +335,29 @@
         .current-floor-display { font-family: 'Montserrat', sans-serif; font-size: 0.98rem; font-weight: 800; letter-spacing: 1px; }
         .floor-clue-text {
             font-family: 'Montserrat', sans-serif;
-            font-size: 0.68rem;
-            font-weight: 700;
-            color: #e5e5e5;
-            line-height: 1.25;
+            font-size: 0.82rem;
+            font-weight: 800;
+            color: #ffffff;
+            line-height: 1.3;
+            letter-spacing: 0.2px;
         }
         .floor-clue-tag {
             color: var(--genre-turn);
-            font-weight: 800;
+            font-weight: 900;
             text-transform: uppercase;
-            letter-spacing: 0.6px;
+            letter-spacing: 0.8px;
+        }
+        .typewriter-cursor {
+            display: inline-block;
+            width: 2px;
+            height: 0.9em;
+            background: var(--genre-turn);
+            margin-left: 2px;
+            vertical-align: -1px;
+            animation: clueCursorBlink 0.7s steps(1) infinite;
+        }
+        @keyframes clueCursorBlink {
+            50% { opacity: 0; }
         }
 
         .play-card {
@@ -463,17 +476,42 @@
             transition: background-color 0.06s ease, border-color 0.06s ease;
         }
 
+        .shaft-cell.answer-zone {
+            background: rgba(250, 204, 21, 0.08);
+            border: 1px dashed rgba(250, 204, 21, 0.55);
+            box-shadow: inset 0 0 8px rgba(250, 204, 21, 0.12);
+        }
+
+        .shaft-cell.answer-zone-gap {
+            background: rgba(255, 255, 255, 0.02);
+            border-color: #1f1f1f;
+        }
+
         .shaft-cell.ghost {
-            background: rgba(168, 85, 247, 0.14);
-            border: 1px dashed rgba(168, 85, 247, 0.6);
-            color: rgba(216, 180, 254, 0.55);
+            background: rgba(168, 85, 247, 0.22);
+            border: 1px dashed rgba(216, 180, 254, 0.85);
+            color: #f3e8ff;
+        }
+
+        .shaft-cell.ghost-bottom {
+            background: rgba(168, 85, 247, 0.06);
+            border: 1px dashed rgba(168, 85, 247, 0.32);
+            color: transparent;
+        }
+
+        .shaft-cell.staged-block {
+            background: rgba(168, 85, 247, 0.24);
+            border: 1px solid rgba(168, 85, 247, 0.75);
+            color: #e9d5ff;
+            cursor: pointer;
         }
 
         .shaft-cell.active {
             background: var(--state-active);
             border-color: #fef08a;
             color: #000000;
-            box-shadow: 0 0 6px var(--state-active-glow);
+            box-shadow: 0 0 8px var(--state-active-glow);
+            cursor: pointer;
         }
 
         .shaft-cell.locked {
@@ -1047,7 +1085,7 @@
                         <div class="side-stat-val" id="word-length-val">4</div>
                     </div>
                     <div class="side-stat-card">
-                        <div class="side-stat-label">NEXT</div>
+                        <div class="side-stat-label">ACTIVE</div>
                         <div class="next-mini-grid" id="next-piece-grid"></div>
                     </div>
                     <button class="btn-undo-mini" id="btn-undo-lock" disabled>↺ UNDO</button>
@@ -1164,7 +1202,7 @@
         //  - '2x2': letters [TL, TR, BL, BR] -> rotates clockwise (TL -> TR -> BR -> BL -> TL)
         //  - '3x1': letters [L, M, R] -> toggles between 3-wide horizontal row and 1-wide vertical column
         const FLOOR_CONFIGS = [
-            // Floor 1 (4 letters): ST/EE + FA/RI -> FAST (no rotation needed, or ARTS if rotated!)
+            // Floor 1 (4 letters): FA + ST -> FAST
             {
                 floor: 1,
                 clue: 'Quick or rapid; refrain from eating',
@@ -1172,24 +1210,24 @@
                 pattern: [4],
                 staticObstacles: [],
                 pieces: [
-                    { type: '2x2', letters: ['S', 'T', 'E', 'E'] },
-                    { type: '2x2', letters: ['F', 'A', 'R', 'I'] }
+                    { type: '2x2', letters: ['F', 'A', 'R', 'I'] },
+                    { type: '2x2', letters: ['T', 'E', 'S', 'E'] } // Turn 1x -> top S T
                 ]
             },
-           // Floor 2 (5 letters): Rotate 2x2 boxes to align SMART
-{
-    floor: 2,
-    clue: 'Clever, sharp, or well-dressed',
-    answer: 'SMART',
-    pattern: [5],
-    staticObstacles: [],
-    pieces: [
-        { type: '2x2', letters: ['M', 'P', 'S', 'L'] }, // Turn 1x clockwise -> top row becomes S | M
-        { type: '2x2', letters: ['A', 'R', 'E', 'O'] }, // Top row A | R (or turn to align A | R)
-        { type: '2x2', letters: ['T', 'K', 'N', 'I'] }  // Top row T | K -> S-M-A-R-T!
-    ]
-},
-            // Floor 3 (5 letters): Introduces the 3x1 rotating letter bar (3 wide horizontal -> 1 wide vertical)
+            // Floor 2 (5 letters): SM + AR + T -> SMART
+            {
+                floor: 2,
+                clue: 'Clever, sharp, or well-dressed',
+                answer: 'SMART',
+                pattern: [5],
+                staticObstacles: [],
+                pieces: [
+                    { type: '2x2', letters: ['M', 'P', 'S', 'L'] }, // Turn 1x -> top S M
+                    { type: '2x2', letters: ['A', 'R', 'E', 'O'] }, // Turn 0x -> top A R
+                    { type: '2x2', letters: ['T', 'K', 'N', 'I'] }  // Turn 0x -> top T K
+                ]
+            },
+            // Floor 3 (5 letters): PL + AT + E -> PLATE
             {
                 floor: 3,
                 clue: 'A flat dish, or a satellite receiver',
@@ -1197,11 +1235,12 @@
                 pattern: [5],
                 staticObstacles: [],
                 pieces: [
-                    { type: '3x1', letters: ['P', 'L', 'A'] },
-                    { type: '2x2', letters: ['E', 'T', 'S', 'O'] } // Turn 2x -> O S / T E
+                    { type: '2x2', letters: ['L', 'O', 'P', 'S'] }, // Turn 1x -> top P L
+                    { type: '2x2', letters: ['T', 'I', 'A', 'N'] }, // Turn 1x -> top A T
+                    { type: '2x2', letters: ['E', 'R', 'D', 'C'] }  // Turn 0x -> top E R
                 ]
             },
-            // Floor 4 (5 letters): Ceiling corner pillars + 2x2 + 3x1
+            // Floor 4 (5 letters): FR + OS + T -> FROST
             {
                 floor: 4,
                 clue: 'Frozen water, or a crisp winter covering',
@@ -1209,11 +1248,12 @@
                 pattern: [5],
                 staticObstacles: [[0, 0], [11, 0]],
                 pieces: [
-                    { type: '2x2', letters: ['O', 'F', 'R', 'N'] }, // Turn 1x -> R O / N F -> Turn 3x -> F N / O R -> wait: let's make it crisp:
-                    { type: '3x1', letters: ['S', 'T', 'E'] }
+                    { type: '2x2', letters: ['R', 'O', 'F', 'N'] }, // Turn 1x -> top F R
+                    { type: '2x2', letters: ['S', 'E', 'O', 'L'] }, // Turn 1x -> top O S
+                    { type: '2x2', letters: ['T', 'A', 'P', 'M'] }  // Turn 0x -> top T A
                 ]
             },
-            // Floor 5 (6 letters): Three 2x2 boxes across the 12-wide ceiling
+            // Floor 5 (6 letters): TO + WE + RS -> TOWERS
             {
                 floor: 5,
                 clue: 'A tall structure with many floors',
@@ -1221,12 +1261,12 @@
                 pattern: [6],
                 staticObstacles: [[0, 0], [11, 0]],
                 pieces: [
-                    { type: '2x2', letters: ['O', 'T', 'I', 'N'] }, // Turn 1x -> I O / N T -> Turn 3x -> T N / O I -> let's use exact clockwise math below!
-                    { type: '2x2', letters: ['E', 'W', 'A', 'L'] },
-                    { type: '2x2', letters: ['S', 'R', 'D', 'K'] }
+                    { type: '2x2', letters: ['O', 'N', 'T', 'I'] }, // Turn 1x -> top T O
+                    { type: '2x2', letters: ['E', 'A', 'W', 'L'] }, // Turn 1x -> top W E
+                    { type: '2x2', letters: ['S', 'D', 'R', 'K'] }  // Turn 1x -> top R S
                 ]
             },
-            // Floor 6 (6 letters): Two-word phrase (3, 3) across the ceiling
+            // Floor 6 (6 letters): Two-word phrase (3, 3) -> ICE AGE
             {
                 floor: 6,
                 clue: 'Prehistoric frozen era',
@@ -1234,11 +1274,12 @@
                 pattern: [3, 3],
                 staticObstacles: [[0, 0], [11, 0]],
                 pieces: [
-                    { type: '3x1', letters: ['I', 'C', 'E'] },
-                    { type: '3x1', letters: ['E', 'G', 'A'] }
+                    { type: '2x2', letters: ['C', 'L', 'I', 'N'] }, // Turn 1x -> top I C
+                    { type: '2x2', letters: ['A', 'O', 'E', 'T'] }, // Turn 1x -> top E A
+                    { type: '2x2', letters: ['E', 'R', 'G', 'S'] }  // Turn 1x -> top G E
                 ]
             },
-            // Floor 7 (6 letters): Staggered ceiling blocker + mixed 2x2 & 3x1
+            // Floor 7 (6 letters): CI + PH + ER -> CIPHER
             {
                 floor: 7,
                 clue: 'Silent signal or secret code',
@@ -1246,12 +1287,12 @@
                 pattern: [6],
                 staticObstacles: [[0, 0], [1, 0], [10, 0], [11, 0]],
                 pieces: [
-                    { type: '2x2', letters: ['I', 'P', 'C', 'A'] }, // Turn 1x -> C I / A P
-                    { type: '2x2', letters: ['E', 'R', 'H', 'O'] }, // Turn 1x -> H E / O R
-                    { type: '3x1', letters: ['L', 'N', 'T'] }
+                    { type: '2x2', letters: ['I', 'A', 'C', 'N'] }, // Turn 1x -> top C I
+                    { type: '2x2', letters: ['H', 'O', 'P', 'T'] }, // Turn 1x -> top P H
+                    { type: '2x2', letters: ['R', 'L', 'E', 'S'] }  // Turn 1x -> top E R
                 ]
             },
-            // Floor 8 (7 letters): Two-word phrase (4, 3)
+            // Floor 8 (7 letters): Two-word phrase (3, 4) -> HOT DOGS
             {
                 floor: 8,
                 clue: 'Sausage in a split bun',
@@ -1259,12 +1300,13 @@
                 pattern: [3, 4],
                 staticObstacles: [[0, 0], [11, 0]],
                 pieces: [
-                    { type: '3x1', letters: ['H', 'O', 'T'] },
-                    { type: '2x2', letters: ['O', 'G', 'D', 'A'] }, // Turn 1x -> D O / A G
-                    { type: '2x2', letters: ['S', 'E', 'N', 'L'] }
+                    { type: '2x2', letters: ['O', 'A', 'H', 'L'] }, // Turn 1x -> top H O
+                    { type: '2x2', letters: ['D', 'E', 'T', 'N'] }, // Turn 1x -> top T D
+                    { type: '2x2', letters: ['G', 'R', 'O', 'P'] }, // Turn 1x -> top O G
+                    { type: '2x2', letters: ['S', 'I', 'C', 'M'] }  // Turn 0x -> top S I
                 ]
             },
-            // Floor 9 (7 letters): Tighter ceiling space + rotation timing
+            // Floor 9 (7 letters): TU + MB + LE + R -> TUMBLER
             {
                 floor: 9,
                 clue: 'Rotating mechanism inside a safe',
@@ -1272,12 +1314,13 @@
                 pattern: [7],
                 staticObstacles: [[0, 0], [1, 0], [10, 0], [11, 0]],
                 pieces: [
-                    { type: '3x1', letters: ['T', 'U', 'M'] },
-                    { type: '2x2', letters: ['L', 'E', 'B', 'O'] }, // Turn 1x -> B L / O E
-                    { type: '2x2', letters: ['R', 'A', 'S', 'I'] }
+                    { type: '2x2', letters: ['U', 'O', 'T', 'N'] }, // Turn 1x -> top T U
+                    { type: '2x2', letters: ['B', 'A', 'M', 'S'] }, // Turn 1x -> top M B
+                    { type: '2x2', letters: ['E', 'I', 'L', 'P'] }, // Turn 1x -> top L E
+                    { type: '2x2', letters: ['R', 'D', 'K', 'C'] }  // Turn 0x -> top R D
                 ]
             },
-            // Floor 10 (8 letters): Final climb to the 11th Floor!
+            // Floor 10 (8 letters): EL + EV + EN + TH -> ELEVENTH
             {
                 floor: 10,
                 clue: 'Top destination in this building',
@@ -1285,9 +1328,10 @@
                 pattern: [8],
                 staticObstacles: [[0, 0], [1, 0], [10, 0], [11, 0]],
                 pieces: [
-                    { type: '2x2', letters: ['L', 'E', 'E', 'A'] }, // Turn 1x -> E L / A E
-                    { type: '3x1', letters: ['E', 'V', 'E'] },
-                    { type: '3x1', letters: ['H', 'T', 'N'] }       // Turn 2x -> N T H
+                    { type: '2x2', letters: ['L', 'A', 'E', 'S'] }, // Turn 1x -> top E L
+                    { type: '2x2', letters: ['V', 'O', 'E', 'R'] }, // Turn 1x -> top E V
+                    { type: '2x2', letters: ['N', 'I', 'E', 'C'] }, // Turn 1x -> top E N
+                    { type: '2x2', letters: ['H', 'P', 'T', 'M'] }  // Turn 1x -> top T H
                 ]
             }
         ];
@@ -1296,14 +1340,13 @@
         let currentFloorIndex = 0;
         // grid[r][c]: null = empty, { type: 'letter', char: 'A' }, or { type: 'static' }
         let grid = [];
-        let activePiece = null;
-        let nextPieceDef = null;
-        let pieceQueue = [];
-        let queueCursor = 0;
+        let stagedBlocks = []; // All 4-letter 2x2 blocks staged along the bottom rows
+        let selectedBlockIdx = 0;
         let historyStack = []; // snapshots for Undo
         let isProcessing = false;
         let soundEnabled = true;
         let debugMode = false;
+        let clueTypewriterTimer = null;
 
         // Session tracking (same rules as Shaft Stack, Cluegram & Parity)
         let attemptsToday = 1;
@@ -1455,6 +1498,33 @@
             messageBox.style.color = isSuccess ? 'var(--state-success)' : 'var(--state-error)';
         }
 
+        function renderClueTypewriter(cfg, animate = true) {
+            if (!floorClueText) return;
+            if (clueTypewriterTimer) {
+                clearInterval(clueTypewriterTimer);
+                clueTypewriterTimer = null;
+            }
+            const patternLabel = cfg.pattern.join(',');
+            const fullText = `${cfg.clue} (${patternLabel})`;
+            if (!animate) {
+                floorClueText.innerHTML = `<span class="floor-clue-tag">CLUE:</span> ${fullText}`;
+                return;
+            }
+            let idx = 0;
+            floorClueText.innerHTML = `<span class="floor-clue-tag">CLUE:</span> <span class="typewriter-cursor"></span>`;
+            clueTypewriterTimer = setInterval(() => {
+                idx++;
+                const slice = fullText.slice(0, idx);
+                if (idx >= fullText.length) {
+                    clearInterval(clueTypewriterTimer);
+                    clueTypewriterTimer = null;
+                    floorClueText.innerHTML = `<span class="floor-clue-tag">CLUE:</span> ${fullText}`;
+                } else {
+                    floorClueText.innerHTML = `<span class="floor-clue-tag">CLUE:</span> ${slice}<span class="typewriter-cursor"></span>`;
+                }
+            }, 24);
+        }
+
         function updateTowerStack(activeFloorNum) {
             const floors = document.querySelectorAll('.tower-floor');
             floors.forEach(el => {
@@ -1546,6 +1616,8 @@
                     for (let c = 0; c < COLS; c++) {
                         const cell = document.createElement('div');
                         cell.className = 'shaft-cell';
+                        cell.dataset.r = r;
+                        cell.dataset.c = c;
                         shaftWell.appendChild(cell);
                         rowArr.push(cell);
                     }
@@ -1569,68 +1641,54 @@
         }
 
         // --- PIECE CONSTRUCTION & ROTATION ---
-        // Builds { type, letters, orientation, cells: [{dx, dy, char}], x, y }
+        // Builds 4-letter 2x2 cells: [{dx, dy, char}]
         function buildCellsForPiece(type, letters, orientation) {
-            if (type === '2x2') {
-                // letters = [TL, TR, BL, BR]
-                // Each clockwise turn shifts: TL -> TR -> BR -> BL -> TL
-                let [tl, tr, bl, br] = letters;
-                const turns = ((orientation % 4) + 4) % 4;
-                for (let i = 0; i < turns; i++) {
-                    const prevTl = tl;
-                    tl = bl;
-                    bl = br;
-                    br = tr;
-                    tr = prevTl;
-                }
-                return [
-                    { dx: 0, dy: 0, char: tl },
-                    { dx: 1, dy: 0, char: tr },
-                    { dx: 0, dy: 1, char: bl },
-                    { dx: 1, dy: 1, char: br }
-                ];
-            } else {
-                // '3x1' bar:
-                // orientation 0: 3 wide horizontal [L0, L1, L2]
-                // orientation 1: 1 wide vertical   [L0 above L1 above L2]
-                // orientation 2: 3 wide reversed   [L2, L1, L0]
-                // orientation 3: 1 wide reversed   [L2 above L1 above L0]
-                const turns = ((orientation % 4) + 4) % 4;
-                const seq = (turns >= 2) ? [...letters].reverse() : [...letters];
-                if (turns % 2 === 0) {
-                    return [
-                        { dx: 0, dy: 0, char: seq[0] },
-                        { dx: 1, dy: 0, char: seq[1] },
-                        { dx: 2, dy: 0, char: seq[2] }
-                    ];
-                } else {
-                    return [
-                        { dx: 0, dy: 0, char: seq[0] },
-                        { dx: 0, dy: 1, char: seq[1] },
-                        { dx: 0, dy: 2, char: seq[2] }
-                    ];
-                }
+            let [tl, tr, bl, br] = letters;
+            const turns = ((orientation % 4) + 4) % 4;
+            for (let i = 0; i < turns; i++) {
+                const prevTl = tl;
+                tl = bl;
+                bl = br;
+                br = tr;
+                tr = prevTl;
             }
+            return [
+                { dx: 0, dy: 0, char: tl },
+                { dx: 1, dy: 0, char: tr },
+                { dx: 0, dy: 1, char: bl },
+                { dx: 1, dy: 1, char: br }
+            ];
         }
 
-        function createPieceInstance(def) {
-            const orientation = 0;
-            const cells = buildCellsForPiece(def.type, def.letters, orientation);
-            const maxDx = Math.max(...cells.map(c => c.dx));
-            const maxDy = Math.max(...cells.map(c => c.dy));
-            const spawnX = Math.floor((COLS - (maxDx + 1)) / 2);
-            const spawnY = ROWS - 1 - maxDy;
-            return {
-                type: def.type,
-                letters: [...def.letters],
-                orientation,
-                cells,
-                x: spawnX,
-                y: spawnY
-            };
+        // Places all 4-letter blocks evenly across the bottom 2 rows (ROWS - 2 and ROWS - 1)
+        function initBottomStagedBlocks(pieceDefs) {
+            const count = pieceDefs.length;
+            const spanWidth = count * 2 + Math.max(0, count - 1);
+            const startX = Math.max(0, Math.floor((COLS - spanWidth) / 2));
+            stagedBlocks = pieceDefs.map((def, idx) => {
+                const x = Math.min(COLS - 2, startX + idx * 3);
+                return {
+                    id: idx,
+                    type: '2x2',
+                    letters: [...def.letters],
+                    orientation: 0,
+                    cells: buildCellsForPiece('2x2', def.letters, 0),
+                    x,
+                    y: ROWS - 2
+                };
+            });
+            selectedBlockIdx = 0;
         }
 
-        function isCellBlocked(col, row) {
+        function getActivePiece() {
+            if (!stagedBlocks.length) return null;
+            if (selectedBlockIdx < 0 || selectedBlockIdx >= stagedBlocks.length) {
+                selectedBlockIdx = 0;
+            }
+            return stagedBlocks[selectedBlockIdx];
+        }
+
+        function isCellBlockedByGrid(col, row) {
             if (col < 0 || col >= COLS || row < 0 || row >= ROWS) return true;
             return grid[row][col] !== null;
         }
@@ -1640,17 +1698,42 @@
             for (const cell of cells) {
                 const c = piece.x + cell.dx + offsetX;
                 const r = piece.y + cell.dy + offsetY;
-                if (isCellBlocked(c, r)) return false;
+                if (isCellBlockedByGrid(c, r)) return false;
             }
             return true;
         }
 
-        function pullNextDef() {
-            const def = pieceQueue[queueCursor % pieceQueue.length];
-            queueCursor++;
-            return { type: def.type, letters: [...def.letters] };
+        // Computes the highlighted target answer zone columns on row 0 (and row 1 for 2x2 block height)
+        function getAnswerZoneCells(cfg) {
+            const zoneMap = new Map();
+            const groups = cfg.pattern || [cfg.answer.length];
+            const totalAnswerCols = cfg.answer.length;
+
+            // Find open ceiling columns on row 0 (excluding static obstacles)
+            let openCols = [];
+            for (let c = 0; c < COLS; c++) {
+                if (!grid[0][c] || grid[0][c].type !== 'static') {
+                    openCols.push(c);
+                }
+            }
+            const startOffset = Math.max(0, Math.floor((openCols.length - totalAnswerCols) / 2));
+            const targetCols = openCols.slice(startOffset, startOffset + totalAnswerCols);
+
+            // Mark which indices correspond to word boundaries if multi-word
+            let charIdx = 0;
+            groups.forEach((gLen) => {
+                for (let i = 0; i < gLen; i++) {
+                    const col = targetCols[charIdx];
+                    if (col !== undefined) {
+                        zoneMap.set(`${col},0`, 'word-top');
+                    }
+                    charIdx++;
+                }
+            });
+            return zoneMap;
         }
 
+        // Shows the currently selected block's full 4 letters in the side preview card
         function renderNextPreview() {
             for (let r = 0; r < 3; r++) {
                 for (let c = 0; c < 3; c++) {
@@ -1659,11 +1742,10 @@
                     el.textContent = '';
                 }
             }
-            if (!nextPieceDef) return;
-            const cells = buildCellsForPiece(nextPieceDef.type, nextPieceDef.letters, 0);
-            const offsetY = nextPieceDef.type === '3x1' ? 1 : 0;
-            for (const cell of cells) {
-                const r = cell.dy + offsetY;
+            const active = getActivePiece();
+            if (!active) return;
+            for (const cell of active.cells) {
+                const r = cell.dy;
                 const c = cell.dx;
                 if (miniCellElements[r] && miniCellElements[r][c]) {
                     miniCellElements[r][c].classList.add('filled');
@@ -1672,81 +1754,81 @@
             }
         }
 
-        function spawnPiece() {
-            if (!nextPieceDef) nextPieceDef = pullNextDef();
-            const def = nextPieceDef;
-            nextPieceDef = pullNextDef();
-            renderNextPreview();
-
-            activePiece = createPieceInstance(def);
-
-            // If bottom staging area is blocked, shaft has overflowed -> Fall!
-            if (!isValidPosition(activePiece, 0, 0)) {
-                handleFloorFailure('SHAFT OVERFLOW — DROPPED TO GROUND FLOOR');
-                return false;
-            }
-            return true;
-        }
-
-        // --- PLAYER ACTIONS (STATIC STAGING + TURN + LOCK) ---
-        function moveHorizontal(dx) {
-            if (isProcessing || !activePiece) return;
-            if (isValidPosition(activePiece, dx, 0)) {
-                activePiece.x += dx;
+        // --- PLAYER ACTIONS (BOTTOM DOCK SELECTION, MOVE, TURN, LOCK) ---
+        function selectStagedBlock(idx) {
+            if (isProcessing || idx < 0 || idx >= stagedBlocks.length) return;
+            if (selectedBlockIdx !== idx) {
+                selectedBlockIdx = idx;
                 sfxMove();
-                triggerHaptic(10);
+                triggerHaptic(8);
+                renderNextPreview();
                 renderBoard();
             }
         }
 
-        function rotatePiece() {
-            if (isProcessing || !activePiece) return;
-            const nextOrientation = (activePiece.orientation + 1) % 4;
-            const rotatedCells = buildCellsForPiece(activePiece.type, activePiece.letters, nextOrientation);
+        function moveHorizontal(dx) {
+            const active = getActivePiece();
+            if (isProcessing || !active) return;
+            const nextX = active.x + dx;
+            if (nextX < 0 || nextX + 1 >= COLS) return;
+            if (!isValidPosition(active, dx, 0)) return;
 
-            // Keep piece anchored at the bottom of the staging area and wall-kick inward if needed
-            const maxDy = Math.max(...rotatedCells.map(c => c.dy));
-            const targetY = ROWS - 1 - maxDy;
-            const dy = targetY - activePiece.y;
-
-            const kicks = [0, -1, 1, -2, 2];
-            for (const kx of kicks) {
-                if (isValidPosition(activePiece, kx, dy, rotatedCells)) {
-                    activePiece.x += kx;
-                    activePiece.y += dy;
-                    activePiece.orientation = nextOrientation;
-                    activePiece.cells = rotatedCells;
-                    sfxRotate();
-                    triggerHaptic(12);
-                    renderBoard();
+            // If sliding into another staged 2x2 block on the bottom row, nudge/swap cleanly so blocks don't overlap
+            const colliding = stagedBlocks.find((b, idx) =>
+                idx !== selectedBlockIdx && !(nextX + 1 < b.x || nextX > b.x + 1)
+            );
+            if (colliding) {
+                const pushX = colliding.x - dx * 2;
+                if (pushX >= 0 && pushX + 1 < COLS) {
+                    colliding.x = pushX;
+                } else {
                     return;
                 }
             }
+
+            active.x = nextX;
+            sfxMove();
+            triggerHaptic(10);
+            renderBoard();
+        }
+
+        function rotatePiece() {
+            const active = getActivePiece();
+            if (isProcessing || !active) return;
+            const nextOrientation = (active.orientation + 1) % 4;
+            active.orientation = nextOrientation;
+            active.cells = buildCellsForPiece(active.type, active.letters, nextOrientation);
+            sfxRotate();
+            triggerHaptic(12);
+            renderNextPreview();
+            renderBoard();
         }
 
         function getCeilingGhostY() {
-            if (!activePiece) return 0;
+            const active = getActivePiece();
+            if (!active) return 0;
             let dy = 0;
-            while (isValidPosition(activePiece, 0, dy - 1)) {
+            while (isValidPosition(active, 0, dy - 1)) {
                 dy--;
             }
-            return activePiece.y + dy;
+            return active.y + dy;
         }
 
         function saveUndoSnapshot() {
             const gridCopy = grid.map(row => row.map(cell => cell ? { ...cell } : null));
+            const stagedCopy = stagedBlocks.map(b => ({
+                id: b.id,
+                type: b.type,
+                letters: [...b.letters],
+                orientation: b.orientation,
+                cells: b.cells.map(c => ({ ...c })),
+                x: b.x,
+                y: b.y
+            }));
             historyStack.push({
                 grid: gridCopy,
-                activePiece: activePiece ? {
-                    type: activePiece.type,
-                    letters: [...activePiece.letters],
-                    orientation: activePiece.orientation,
-                    cells: activePiece.cells.map(c => ({ ...c })),
-                    x: activePiece.x,
-                    y: activePiece.y
-                } : null,
-                nextPieceDef: nextPieceDef ? { type: nextPieceDef.type, letters: [...nextPieceDef.letters] } : null,
-                queueCursor
+                stagedBlocks: stagedCopy,
+                selectedBlockIdx
             });
             updateUndoButton();
         }
@@ -1755,14 +1837,13 @@
             if (isProcessing || historyStack.length === 0) return;
             const snap = historyStack.pop();
             grid = snap.grid;
-            activePiece = snap.activePiece;
-            nextPieceDef = snap.nextPieceDef;
-            queueCursor = snap.queueCursor;
+            stagedBlocks = snap.stagedBlocks;
+            selectedBlockIdx = snap.selectedBlockIdx;
             showMessage('');
             sfxUndo();
             triggerHaptic(15);
             renderNextPreview();
-            updatePatternBar();
+            updatePatternBar(getBestPartialMatchCount());
             renderBoard();
             updateUndoButton();
         }
@@ -1772,24 +1853,39 @@
             btnUndoLock.disabled = isProcessing || historyStack.length === 0;
         }
 
-        // Sends the staged block straight up to the ceiling (or onto locked ceiling blocks) and locks it in
+        // Sends the selected 4-letter block straight up to the ceiling and locks it in
         function lockPieceToCeiling() {
-            if (isProcessing || !activePiece) return;
-            saveUndoSnapshot();
+            const active = getActivePiece();
+            if (isProcessing || !active) return;
 
             const targetY = getCeilingGhostY();
-            activePiece.y = targetY;
+            if (targetY < 0 || !isValidPosition(active, 0, targetY - active.y)) {
+                handleFloorFailure('SHAFT OVERFLOW — DROPPED TO GROUND FLOOR');
+                return;
+            }
+
+            saveUndoSnapshot();
             sfxLock();
             triggerHaptic(20);
 
-            for (const cell of activePiece.cells) {
-                const c = activePiece.x + cell.dx;
-                const r = activePiece.y + cell.dy;
+            for (const cell of active.cells) {
+                const c = active.x + cell.dx;
+                const r = targetY + cell.dy;
                 if (r >= 0 && r < ROWS && c >= 0 && c < COLS) {
                     grid[r][c] = { type: 'letter', char: cell.char };
                 }
             }
-            activePiece = null;
+
+            // Remove the locked block from the bottom dock (or respawn a fresh cycle if all blocks were used)
+            stagedBlocks.splice(selectedBlockIdx, 1);
+            if (stagedBlocks.length === 0) {
+                const cfg = FLOOR_CONFIGS[currentFloorIndex];
+                initBottomStagedBlocks(cfg.pieces);
+            } else {
+                selectedBlockIdx = Math.min(selectedBlockIdx, stagedBlocks.length - 1);
+            }
+
+            renderNextPreview();
             renderBoard();
 
             const match = findAnswerMatch();
@@ -1798,21 +1894,22 @@
             if (match && match.solved) {
                 handleFloorSolved(match.coords);
             } else {
-                spawnPiece();
-                renderBoard();
+                // Check if remaining staged blocks still have room on the ceiling
+                const nextActive = getActivePiece();
+                if (nextActive && getCeilingGhostY() >= ROWS - 2) {
+                    handleFloorFailure('SHAFT OVERFLOW — DROPPED TO GROUND FLOOR');
+                }
                 updateUndoButton();
             }
         }
 
         // --- WORD / PHRASE DETECTION ON LOCKED CEILING TILES ---
-        // Scans every horizontal row left-to-right for the target letters in sequence (allowing optional gaps for multi-word phrases)
         function findAnswerMatch() {
             const cfg = FLOOR_CONFIGS[currentFloorIndex];
             const target = cfg.answer.toUpperCase();
             const len = target.length;
 
             for (let r = 0; r < ROWS; r++) {
-                // Check contiguous match starting at column startC
                 for (let startC = 0; startC <= COLS - len; startC++) {
                     const coords = [];
                     let ok = true;
@@ -1891,14 +1988,37 @@
         // --- RENDERING ---
         function renderBoard() {
             if (!cellElements.length) return;
-            const ghostY = activePiece ? getCeilingGhostY() : null;
-            const ghostMap = new Map();
-            const activeMap = new Map();
+            const cfg = FLOOR_CONFIGS[currentFloorIndex];
+            const answerZoneMap = getAnswerZoneCells(cfg);
+            const active = getActivePiece();
+            const ghostY = active ? getCeilingGhostY() : null;
 
-            if (activePiece) {
-                for (const cell of activePiece.cells) {
-                    ghostMap.set(`${activePiece.x + cell.dx},${ghostY + cell.dy}`, cell.char);
-                    activeMap.set(`${activePiece.x + cell.dx},${activePiece.y + cell.dy}`, cell.char);
+            const ghostTopMap = new Map();
+            const ghostBottomSet = new Set();
+            const activeMap = new Map();
+            const stagedMap = new Map();
+
+            // Map all bottom-staged 4-letter blocks
+            stagedBlocks.forEach((block, idx) => {
+                for (const cell of block.cells) {
+                    const key = `${block.x + cell.dx},${block.y + cell.dy}`;
+                    if (idx === selectedBlockIdx) {
+                        activeMap.set(key, cell.char);
+                    } else {
+                        stagedMap.set(key, { char: cell.char, blockIdx: idx });
+                    }
+                }
+            });
+
+            // Ghost preview at ceiling ONLY shows top two letters (dy === 0); bottom two are dashed outlines
+            if (active && ghostY !== null && ghostY < active.y) {
+                for (const cell of active.cells) {
+                    const key = `${active.x + cell.dx},${ghostY + cell.dy}`;
+                    if (cell.dy === 0) {
+                        ghostTopMap.set(key, cell.char);
+                    } else {
+                        ghostBottomSet.add(key);
+                    }
                 }
             }
 
@@ -1908,18 +2028,29 @@
                     const key = `${c},${r}`;
                     el.className = 'shaft-cell';
                     el.textContent = '';
+                    delete el.dataset.blockIdx;
 
                     if (activeMap.has(key)) {
                         el.classList.add('active');
                         el.textContent = activeMap.get(key);
+                        el.dataset.blockIdx = selectedBlockIdx;
+                    } else if (stagedMap.has(key)) {
+                        const info = stagedMap.get(key);
+                        el.classList.add('staged-block');
+                        el.textContent = info.char;
+                        el.dataset.blockIdx = info.blockIdx;
                     } else if (grid[r][c] && grid[r][c].type === 'static') {
                         el.classList.add('obstacle-static');
                     } else if (grid[r][c] && grid[r][c].type === 'letter') {
                         el.classList.add('locked');
                         el.textContent = grid[r][c].char;
-                    } else if (ghostMap.has(key)) {
+                    } else if (ghostTopMap.has(key)) {
                         el.classList.add('ghost');
-                        el.textContent = ghostMap.get(key);
+                        el.textContent = ghostTopMap.get(key);
+                    } else if (ghostBottomSet.has(key)) {
+                        el.classList.add('ghost-bottom');
+                    } else if (answerZoneMap.has(key)) {
+                        el.classList.add('answer-zone');
                     }
                 }
             }
@@ -1937,19 +2068,13 @@
                 }
             }
 
-            pieceQueue = cfg.pieces.map(p => ({ type: p.type, letters: [...p.letters] }));
-            queueCursor = 0;
-            nextPieceDef = null;
-            activePiece = null;
+            initBottomStagedBlocks(cfg.pieces);
             historyStack = [];
             isProcessing = false;
             showMessage('');
 
             if (floorNumberVal) floorNumberVal.innerHTML = getOrdinalFloorHTML(index + 1);
-            if (floorClueText) {
-                const patternLabel = cfg.pattern.join(',');
-                floorClueText.innerHTML = `<span class="floor-clue-tag">CLUE:</span> ${cfg.clue} (${patternLabel})`;
-            }
+            renderClueTypewriter(cfg, true);
             if (wordLengthVal) {
                 wordLengthVal.textContent = cfg.pattern.join('+');
             }
@@ -1958,8 +2083,7 @@
             updatePatternBar(0);
             updateTowerStack(index + 1);
             updateUndoButton();
-
-            if (!spawnPiece()) return;
+            renderNextPreview();
             renderBoard();
         }
 
@@ -2046,9 +2170,7 @@
             if (floorNumberVal) floorNumberVal.innerHTML = getOrdinalFloorHTML(1);
             updateTowerStack(1);
             const cfg = FLOOR_CONFIGS[0];
-            if (floorClueText) {
-                floorClueText.innerHTML = `<span class="floor-clue-tag">CLUE:</span> ${cfg.clue} (${cfg.pattern.join(',')})`;
-            }
+            renderClueTypewriter(cfg, false);
             if (wordLengthVal) wordLengthVal.textContent = cfg.pattern.join('+');
             buildPatternBar(cfg);
             updatePatternBar(0);
@@ -2169,15 +2291,37 @@
                 let touchStartY = 0;
                 let moved = false;
 
+                // Click/tap any staged 4-letter block on the bottom row to select it (or rotate if already active)
+                shaftWell.addEventListener('click', (e) => {
+                    if (isProcessing) return;
+                    const cellEl = e.target.closest('.shaft-cell');
+                    if (!cellEl || cellEl.dataset.blockIdx === undefined) return;
+                    const idx = parseInt(cellEl.dataset.blockIdx, 10);
+                    if (idx !== selectedBlockIdx) {
+                        selectStagedBlock(idx);
+                    } else {
+                        rotatePiece();
+                    }
+                });
+
                 shaftWell.addEventListener('touchstart', (e) => {
                     if (e.touches.length !== 1) return;
                     touchStartX = e.touches[0].clientX;
                     touchStartY = e.touches[0].clientY;
                     moved = false;
+
+                    const cellEl = e.target.closest('.shaft-cell');
+                    if (cellEl && cellEl.dataset.blockIdx !== undefined) {
+                        const idx = parseInt(cellEl.dataset.blockIdx, 10);
+                        if (idx !== selectedBlockIdx) {
+                            selectStagedBlock(idx);
+                            moved = true;
+                        }
+                    }
                 }, { passive: true });
 
                 shaftWell.addEventListener('touchmove', (e) => {
-                    if (e.touches.length !== 1 || isProcessing || !activePiece) return;
+                    if (e.touches.length !== 1 || isProcessing || !getActivePiece()) return;
                     const dx = e.touches[0].clientX - touchStartX;
                     const dy = e.touches[0].clientY - touchStartY;
                     if (Math.abs(dx) > 20) {
@@ -2193,7 +2337,7 @@
                 }, { passive: true });
 
                 shaftWell.addEventListener('touchend', () => {
-                    if (!moved && !isProcessing && activePiece) {
+                    if (!moved && !isProcessing && getActivePiece()) {
                         rotatePiece();
                     }
                 });
@@ -2210,6 +2354,11 @@
                 } else if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') {
                     e.preventDefault();
                     rotatePiece();
+                } else if (e.key === 'Tab') {
+                    e.preventDefault();
+                    if (stagedBlocks.length > 0) {
+                        selectStagedBlock((selectedBlockIdx + 1) % stagedBlocks.length);
+                    }
                 } else if (e.key === ' ' || e.key === 'Enter') {
                     e.preventDefault();
                     lockPieceToCeiling();
