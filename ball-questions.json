@@ -1,86 +1,86 @@
 {
-  "setId": 82,
-  "date": "2026-12-08",
+  "setId": 83,
+  "date": "2026-12-09",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently 4th from the top of the Premier League table, Tuesday, 8th December 2026?",
-      "options": ["Liverpool", "Leeds United", "Brentford", "Chelsea", "Brighton & Hove Albion"],
-      "answer": "Brighton & Hove Albion",
-      "clue": "Nicknamed \"The Seagulls,\" this South Coast club plays its home matches at the Amex Stadium.",
-      "funFact": "Managed by Fabian Hürzeler, the Seagulls occupy the final automatic UEFA Champions League qualification spot heading into mid-December."
+      "question": "Who is currently 5th from the top of the Premier League table, Wednesday, 9th December 2026?",
+      "options": ["Liverpool", "Brighton & Hove Albion", "Brentford", "Chelsea", "Leeds United"],
+      "answer": "Leeds United",
+      "clue": "Known as \"The Whites,\" this Yorkshire club plays its home matches at Elland Road.",
+      "funFact": "They sit firmly inside the European qualification places in the upper reaches of the table during an impressive top-flight campaign."
     },
     {
       "id": 2,
-      "question": "Which Chelsea and England defender (born 1999) celebrates his birthday today, 8th December?",
-      "options": ["Morgan Rogers", "Jordan Henderson", "Reece James"],
-      "answer": "Reece James",
-      "clue": "An English right-back who wears the number 24 shirt at Stamford Bridge.",
-      "funFact": "Born in Redbridge, London, on 8 December 1999, he joined Chelsea's youth academy at age six and was appointed club captain in August 2023."
+      "question": "Barcelona sit at the top of the Champions League table after beating which English team last night (Tuesday)?",
+      "options": ["Manchester United", "Liverpool", "Manchester City"],
+      "answer": "Manchester City",
+      "clue": "The reigning English powerhouse that plays its home matches at the Etihad Stadium.",
+      "funFact": "The Catalan giants claimed all three points against the Premier League heavyweights to move clear at the summit of the league-phase standings."
     },
     {
       "id": 3,
-      "question": "In the news a lot! How many pages does the independent commission's report on Manchester City’s financial breaches have?",
-      "options": ["258", "358", "958"],
-      "answer": "958",
-      "clue": "A three-digit number sitting just 42 pages short of a thousand.",
-      "funFact": "The massive three-figure document details the findings from the hearing into the club's 115 alleged Premier League financial rule breaches."
+      "question": "Which former Premier League player scored the winner for Barcelona last night (Tuesday)?",
+      "options": ["Anthony Gordon", "Raphinha"],
+      "answer": "Raphinha",
+      "clue": "A left-footed Brazilian winger who previously wore the number 10 shirt for Leeds United.",
+      "funFact": "Before moving to Camp Nou in 2022, the Brazilian winger starred for two seasons at Leeds United, scoring 17 Premier League goals."
     },
     {
       "id": 4,
-      "question": "After 14 games, who is the Premier League's top scorer so far this season?",
-      "options": ["Dominic Calvert-Lewin", "Alexander Isak", "Erling Haaland"],
-      "answer": "Erling Haaland",
-      "clue": "Manchester City's towering Scandinavian striker who wears the number 9 shirt.",
-      "funFact": "The prolific Norwegian has consistently set scoring records since arriving in England, including netting 36 league goals in his debut 2022–23 campaign."
+      "question": "Mason Mount scored for Manchester United last night (Tuesday) in their 1-1 draw with which German team?",
+      "options": ["Bayern Munich", "Stuttgart", "Dortmund", "Leipzig"],
+      "answer": "Leipzig",
+      "clue": "A German Bundesliga club based in Saxony, commonly known as RB Leipzig.",
+      "funFact": "Founded in 2009, the Bundesliga side earned promotion four times in seven seasons to reach the German top flight in 2016."
     },
     {
       "id": 5,
-      "question": "Who are the American owners of Manchester United that are at the centre of the latest fan protests?",
-      "options": ["Roofers", "Tilers", "Gardeners", "Glazers"],
-      "answer": "Glazers",
-      "clue": "An American family surname that sounds like the trade for someone who fits glass into windows.",
-      "funFact": "The family completed their controversial leveraged buyout of Manchester United in May 2005 and have faced sustained supporter protests over club debt ever since."
+      "question": "Newcastle United’s top scorer this season celebrates his birthday today, 9th December; who is he?",
+      "options": ["Joe Willock", "Yoane Wissa", "Jacob Ramsey", "Harvey Barnes"],
+      "answer": "Harvey Barnes",
+      "clue": "An English left winger whose initials are H.B..",
+      "funFact": "Born in Burnley on 9 December 1997, he progressed through Leicester City's academy before joining Newcastle United in 2023."
     },
     {
       "id": 6,
-      "question": "Who is the manager of Brentford?",
-      "options": ["Thomas Frank", "Frank Lampard", "Kevin Adams", "Keith Andrews"],
-      "answer": "Keith Andrews",
-      "clue": "A former Ireland international midfielder whose first name is Keith.",
-      "funFact": "Promoted from set-piece coach to head coach in June 2025, the former Republic of Ireland midfielder guided the Bees to a ninth-place finish in his debut season."
+      "question": "The Champions League holders PSG were held to a draw last night (1-1) by whom?",
+      "options": ["Napoli", "Roma", "Aston Villa"],
+      "answer": "Aston Villa",
+      "clue": "A West Midlands Premier League club that plays its home matches at Villa Park.",
+      "funFact": "Managed by Unai Emery—a former PSG head coach himself—the Villans earned a gritty point against the European champions."
     },
     {
       "id": 7,
-      "question": "What shirt number did Eric Cantona wear for Manchester United?",
-      "options": ["10", "11", "9", "7"],
-      "answer": "7",
-      "clue": "The legendary single-digit Old Trafford shirt number also worn by George Best, Bryan Robson, David Beckham, and Cristiano Ronaldo.",
-      "funFact": "When permanent squad numbers were introduced in the Premier League in 1993–94, he claimed this iconic jersey and wore it with his trademark upturned collar until retiring in 1997."
+      "question": "What shirt number does birthday boy Harvey Barnes wear for Newcastle United?",
+      "options": ["10", "9", "7", "11"],
+      "answer": "11",
+      "clue": "An odd double-digit number sitting right after ten.",
+      "funFact": "He has worn this classic winger's squad number at St James' Park since arriving from Leicester City."
     },
     {
       "id": 8,
-      "question": "How many FA Cups did Jürgen Klopp win?",
-      "options": ["2", "4", "3", "1"],
+      "question": "How many FA Cups did Gary Lineker win?",
+      "options": ["2", "0", "3", "1"],
       "answer": "1",
       "clue": "The single-digit number representing one solitary cup triumph.",
-      "funFact": "His sole FA Cup triumph came in May 2022 when Liverpool defeated Chelsea 6–5 on penalties after a goalless draw at Wembley."
+      "funFact": "He lifted his sole FA Cup—and his only major domestic trophy in English football—with Tottenham Hotspur in 1991."
     },
     {
       "id": 9,
-      "question": "What season did Manchester United last get relegated from the top-flight division?",
-      "options": ["1971/72", "1959/60", "1960/61", "1973/74"],
-      "answer": "1973/74",
-      "clue": "The campaign that ended in the spring of 1974.",
-      "funFact": "Their relegation was famously sealed in April 1974 following a 1–0 derby defeat to Manchester City, in which former United legend Denis Law back-heeled the winning goal."
+      "question": "What year did Manchester United last win the Champions League?",
+      "options": ["2010", "2012", "2008"],
+      "answer": "2008",
+      "clue": "The year the Summer Olympic Games were held in Beijing.",
+      "funFact": "They defeated Chelsea 6–5 on penalties in Moscow after a 1–1 draw in extra time to claim their third European Cup."
     },
     {
       "id": 10,
-      "question": "What is the seating capacity of Villa Park?",
-      "options": ["53,205", "63,205", "33,205", "43,205"],
-      "answer": "43,205",
-      "clue": "A five-digit number sitting exactly 10,000 above 33,205 and 10,000 below 53,205.",
-      "funFact": "Located in Aston, Birmingham, the historic ground has been Aston Villa's home since 1897 and has hosted more FA Cup semi-finals than any other stadium."
+      "question": "What is the seating capacity of St James' Park (Newcastle)?",
+      "options": ["62,719", "42,719", "32,719", "52,719"],
+      "answer": "52,719",
+      "clue": "A five-digit number sitting exactly 10,000 above 42,719 and 10,000 below 62,719.",
+      "funFact": "Towering above Newcastle's city centre, it is the oldest and largest football stadium in North East England."
     }
   ]
 }
