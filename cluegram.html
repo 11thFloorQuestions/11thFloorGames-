@@ -261,32 +261,6 @@
             line-height: 1.4;
         }
 
-        /* v0.6.3: typed intro on the landing screen, first-time players only */
-        .landing-typed { display: block; white-space: pre-line; }
-        .typed-caret { display: inline-block; width: 0; position: relative; }
-        .typed-caret::after {
-            content: '';
-            position: absolute;
-            left: 1px;
-            top: 0.15em;
-            width: 0.5em;
-            height: 1em;
-            background: var(--genre-magenta);
-            animation: typedBlink 0.9s steps(1) infinite;
-        }
-        @keyframes typedBlink { 50% { opacity: 0; } }
-        .sr-only {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            margin: -1px;
-            padding: 0;
-            overflow: hidden;
-            clip: rect(0, 0, 0, 0);
-            white-space: nowrap;
-            border: 0;
-        }
-
         .btn-start {
             background-color: var(--surface);
             border: 1px solid var(--genre-magenta);
@@ -358,6 +332,20 @@
         .floor-left-group { display: flex; flex-direction: column; gap: 2px; }
         .current-floor-display { font-family: 'Montserrat', sans-serif; font-size: 1rem; font-weight: 800; letter-spacing: 1px; }
         .floor-rule-text { font-family: 'Montserrat', sans-serif; font-size: 0.62rem; font-weight: 700; color: var(--genre-magenta); letter-spacing: 0.8px; text-transform: uppercase; }
+
+        /* v0.6.3: typed first-floor message, first-time players only (sits in the floor-rule line) */
+        .floor-rule-text.typing { white-space: nowrap; cursor: pointer; min-height: 1.2em; }
+        .floor-rule-text.typing::after {
+            content: '';
+            display: inline-block;
+            width: 0.45em;
+            height: 0.9em;
+            margin-left: 2px;
+            vertical-align: -1px;
+            background: var(--genre-magenta);
+            animation: typedBlink 0.9s steps(1) infinite;
+        }
+        @keyframes typedBlink { 50% { opacity: 0; } }
 
         .play-card {
             width: 100%;
@@ -701,8 +689,7 @@
 
                 <div class="landing-challenge-text">
                     <strong>CAN YOU REACH THE 11TH FLOOR?</strong><br><br>
-                    <span id="landing-intro-static">Solve the anagrams using the clues on every floor. One mistake and you return to Ground Floor.</span>
-                    <span id="landing-intro-typed" class="landing-typed" aria-hidden="true" style="display: none;"></span>
+                    Solve the anagrams using the clues on every floor. One mistake and you return to Ground Floor.
                 </div>
                 
                 <div style="display: flex; gap: 8px; margin-top: 4px;">
