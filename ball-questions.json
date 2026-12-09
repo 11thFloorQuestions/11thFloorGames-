@@ -5,7 +5,7 @@
     {
       "id": 1,
       "question": "Who is currently 3rd from the top of the Premier League table, Thursday, 10th December 2026?",
-      "options": ["Manchester City", "Brighton & Hove Albion", "Brentford", "Chelsea", "Liverpool"],
+      "options": ["Manchester City","Liverpool"],
       "answer": "Liverpool",
       "clue": "This famous Merseyside club plays its home matches at Anfield.",
       "funFact": "They sit firmly inside the UEFA Champions League qualification spots on 25 points heading into the busy December schedule."
