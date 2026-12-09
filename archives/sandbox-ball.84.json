@@ -1,0 +1,86 @@
+{
+  "setId": 83,
+  "date": "2026-12-09",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently 5th from the top of the Premier League table, Wednesday, 9th December 2026?",
+      "options": ["Liverpool", "Brighton & Hove Albion", "Brentford", "Chelsea", "Leeds United"],
+      "answer": "Leeds United",
+      "clue": "Known as \"The Whites,\" this Yorkshire club plays its home matches at Elland Road.",
+      "funFact": "They sit firmly inside the European qualification places in the upper reaches of the table during an impressive top-flight campaign."
+    },
+    {
+      "id": 2,
+      "question": "Barcelona sit at the top of the Champions League table after beating which English team last night (Tuesday)?",
+      "options": ["Manchester United", "Liverpool", "Manchester City"],
+      "answer": "Manchester City",
+      "clue": "The reigning English powerhouse that plays its home matches at the Etihad Stadium.",
+      "funFact": "The Catalan giants claimed all three points against the Premier League heavyweights to move clear at the summit of the league-phase standings."
+    },
+    {
+      "id": 3,
+      "question": "Which former Premier League player scored the winner for Barcelona last night (Tuesday)?",
+      "options": ["Anthony Gordon", "Raphinha"],
+      "answer": "Raphinha",
+      "clue": "A left-footed Brazilian winger who previously wore the number 10 shirt for Leeds United.",
+      "funFact": "Before moving to Camp Nou in 2022, the Brazilian winger starred for two seasons at Leeds United, scoring 17 Premier League goals."
+    },
+    {
+      "id": 4,
+      "question": "Mason Mount scored for Manchester United last night (Tuesday) in their 1-1 draw with which German team?",
+      "options": ["Bayern Munich", "Stuttgart", "Dortmund", "Leipzig"],
+      "answer": "Leipzig",
+      "clue": "A German Bundesliga club based in Saxony, commonly known as RB Leipzig.",
+      "funFact": "Founded in 2009, the Bundesliga side earned promotion four times in seven seasons to reach the German top flight in 2016."
+    },
+    {
+      "id": 5,
+      "question": "Newcastle United’s top scorer this season celebrates his birthday today, 9th December; who is he?",
+      "options": ["Joe Willock", "Yoane Wissa", "Jacob Ramsey", "Harvey Barnes"],
+      "answer": "Harvey Barnes",
+      "clue": "An English left winger whose initials are H.B..",
+      "funFact": "Born in Burnley on 9 December 1997, he progressed through Leicester City's academy before joining Newcastle United in 2023."
+    },
+    {
+      "id": 6,
+      "question": "The Champions League holders PSG were held to a draw last night (1-1) by whom?",
+      "options": ["Napoli", "Roma", "Aston Villa"],
+      "answer": "Aston Villa",
+      "clue": "A West Midlands Premier League club that plays its home matches at Villa Park.",
+      "funFact": "Managed by Unai Emery—a former PSG head coach himself—the Villans earned a gritty point against the European champions."
+    },
+    {
+      "id": 7,
+      "question": "What shirt number does birthday boy Harvey Barnes wear for Newcastle United?",
+      "options": ["10", "9", "7", "11"],
+      "answer": "11",
+      "clue": "An odd double-digit number sitting right after ten.",
+      "funFact": "He has worn this classic winger's squad number at St James' Park since arriving from Leicester City."
+    },
+    {
+      "id": 8,
+      "question": "How many FA Cups did Gary Lineker win?",
+      "options": ["2", "0", "3", "1"],
+      "answer": "1",
+      "clue": "The single-digit number representing one solitary cup triumph.",
+      "funFact": "He lifted his sole FA Cup—and his only major domestic trophy in English football—with Tottenham Hotspur in 1991."
+    },
+    {
+      "id": 9,
+      "question": "What year did Manchester United last win the Champions League?",
+      "options": ["2010", "2012", "2008"],
+      "answer": "2008",
+      "clue": "The year the Summer Olympic Games were held in Beijing.",
+      "funFact": "They defeated Chelsea 6–5 on penalties in Moscow after a 1–1 draw in extra time to claim their third European Cup."
+    },
+    {
+      "id": 10,
+      "question": "What is the seating capacity of St James' Park (Newcastle)?",
+      "options": ["62,719", "42,719", "32,719", "52,719"],
+      "answer": "52,719",
+      "clue": "A five-digit number sitting exactly 10,000 above 42,719 and 10,000 below 62,719.",
+      "funFact": "Towering above Newcastle's city centre, it is the oldest and largest football stadium in North East England."
+    }
+  ]
+}
