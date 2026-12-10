@@ -1,86 +1,86 @@
 {
-  "setId": 83,
-  "date": "2026-12-09",
+  "setId": 84,
+  "date": "2026-12-10",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently 5th from the top of the Premier League table, Wednesday, 9th December 2026?",
-      "options": ["Liverpool", "Brighton & Hove Albion", "Brentford", "Chelsea", "Leeds United"],
-      "answer": "Leeds United",
-      "clue": "Known as \"The Whites,\" this Yorkshire club plays its home matches at Elland Road.",
-      "funFact": "They sit firmly inside the European qualification places in the upper reaches of the table during an impressive top-flight campaign."
+      "question": "Who is currently 3rd from the top of the Premier League table, Thursday, 10th December 2026?",
+      "options": ["Manchester City", "Brighton & Hove Albion", "Brentford", "Chelsea", "Liverpool"],
+      "answer": "Liverpool",
+      "clue": "This famous Merseyside club plays its home matches at Anfield.",
+      "funFact": "They sit firmly inside the UEFA Champions League qualification spots on 25 points heading into the busy December schedule."
     },
     {
       "id": 2,
-      "question": "Barcelona sit at the top of the Champions League table after beating which English team last night (Tuesday)?",
-      "options": ["Manchester United", "Liverpool", "Manchester City"],
-      "answer": "Manchester City",
-      "clue": "The reigning English powerhouse that plays its home matches at the Etihad Stadium.",
-      "funFact": "The Catalan giants claimed all three points against the Premier League heavyweights to move clear at the summit of the league-phase standings."
+      "question": "Real Madrid sit at the top of the Champions League table after beating which English team last night (Wednesday)?",
+      "options": ["Aston Villa", "Liverpool", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "The Premier League leaders who play their home matches at the Emirates Stadium.",
+      "funFact": "The Spanish giants claimed a 4–2 away win against the North London hosts to stay unbeaten and climb to the summit of the Champions League table."
     },
     {
       "id": 3,
-      "question": "Which former Premier League player scored the winner for Barcelona last night (Tuesday)?",
-      "options": ["Anthony Gordon", "Raphinha"],
-      "answer": "Raphinha",
-      "clue": "A left-footed Brazilian winger who previously wore the number 10 shirt for Leeds United.",
-      "funFact": "Before moving to Camp Nou in 2022, the Brazilian winger starred for two seasons at Leeds United, scoring 17 Premier League goals."
+      "question": "Who was the opening scorer in that match for Real Madrid?",
+      "options": ["Diomande", "Bellingham", "Mbappé"],
+      "answer": "Mbappé",
+      "clue": "A World Cup-winning French forward whose first name is Kylian.",
+      "funFact": "The French superstar struck inside the opening two minutes at the Emirates Stadium on his way to a brace."
     },
     {
       "id": 4,
-      "question": "Mason Mount scored for Manchester United last night (Tuesday) in their 1-1 draw with which German team?",
-      "options": ["Bayern Munich", "Stuttgart", "Dortmund", "Leipzig"],
-      "answer": "Leipzig",
-      "clue": "A German Bundesliga club based in Saxony, commonly known as RB Leipzig.",
-      "funFact": "Founded in 2009, the Bundesliga side earned promotion four times in seven seasons to reach the German top flight in 2016."
+      "question": "Liverpool were also beaten at home last night (Wednesday) by Porto; what was the score in that match?",
+      "options": ["0-1", "0-2", "0-3", "1-3", "1-2"],
+      "answer": "1-2",
+      "clue": "A three-goal match in which the visitors won by a single-goal margin.",
+      "funFact": "After a goalless first half at Anfield, all three goals arrived in the second period as the Portuguese visitors edged a narrow victory."
     },
     {
       "id": 5,
-      "question": "Newcastle United’s top scorer this season celebrates his birthday today, 9th December; who is he?",
-      "options": ["Joe Willock", "Yoane Wissa", "Jacob Ramsey", "Harvey Barnes"],
-      "answer": "Harvey Barnes",
-      "clue": "An English left winger whose initials are H.B..",
-      "funFact": "Born in Burnley on 9 December 1997, he progressed through Leicester City's academy before joining Newcastle United in 2023."
+      "question": "Which current Liverpool and Netherlands defender celebrates his birthday today, 10th December (26)?",
+      "options": ["Virgil van Dijk", "Ronald Araújo", "Jeremie Frimpong"],
+      "answer": "Jeremie Frimpong",
+      "clue": "A rapid Dutch right-back and wing-back whose initials are J.F..",
+      "funFact": "Born in Amsterdam on 10 December 2000, he starred for Celtic and Bayer Leverkusen—winning a domestic unbeaten double in Germany—before joining Liverpool in 2025."
     },
     {
       "id": 6,
-      "question": "The Champions League holders PSG were held to a draw last night (1-1) by whom?",
-      "options": ["Napoli", "Roma", "Aston Villa"],
-      "answer": "Aston Villa",
-      "clue": "A West Midlands Premier League club that plays its home matches at Villa Park.",
-      "funFact": "Managed by Unai Emery—a former PSG head coach himself—the Villans earned a gritty point against the European champions."
+      "question": "Who is Liverpool’s manager?",
+      "options": ["Arne Slot", "Thomas Frank", "Andoni Iraola"],
+      "answer": "Andoni Iraola",
+      "clue": "A Spanish coach and former Athletic Bilbao right-back who previously managed Rayo Vallecano and Bournemouth.",
+      "funFact": "The Basque tactician earned widespread acclaim in the Premier League for his high-pressing, aggressive style of play with Bournemouth before taking the Anfield hot seat."
     },
     {
       "id": 7,
-      "question": "What shirt number does birthday boy Harvey Barnes wear for Newcastle United?",
-      "options": ["10", "9", "7", "11"],
-      "answer": "11",
-      "clue": "An odd double-digit number sitting right after ten.",
-      "funFact": "He has worn this classic winger's squad number at St James' Park since arriving from Leicester City."
+      "question": "What squad number does birthday boy Jeremie Frimpong wear for Liverpool?",
+      "options": ["4", "3", "30"],
+      "answer": "30",
+      "clue": "An even double-digit number equal to three multiplied by ten.",
+      "funFact": "He took this squad number upon joining Liverpool in 2025, keeping the same number he previously wore at both Celtic and Bayer Leverkusen."
     },
     {
       "id": 8,
-      "question": "How many FA Cups did Gary Lineker win?",
-      "options": ["2", "0", "3", "1"],
+      "question": "How many FA Cups did Wayne Rooney win?",
+      "options": ["5", "4", "3", "1"],
       "answer": "1",
       "clue": "The single-digit number representing one solitary cup triumph.",
-      "funFact": "He lifted his sole FA Cup—and his only major domestic trophy in English football—with Tottenham Hotspur in 1991."
+      "funFact": "After losing FA Cup finals in 2005 and 2007, he finally lifted his lone FA Cup trophy in May 2016 when Manchester United beat Crystal Palace 2–1 after extra time."
     },
     {
       "id": 9,
-      "question": "What year did Manchester United last win the Champions League?",
-      "options": ["2010", "2012", "2008"],
-      "answer": "2008",
-      "clue": "The year the Summer Olympic Games were held in Beijing.",
-      "funFact": "They defeated Chelsea 6–5 on penalties in Moscow after a 1–1 draw in extra time to claim their third European Cup."
+      "question": "What year did Liverpool last win the Champions League?",
+      "options": ["2015", "2022", "2012", "2019"],
+      "answer": "2019",
+      "clue": "The final year before the 2020s decade began.",
+      "funFact": "Goals from Mohamed Salah and Divock Origi sealed a 2–0 victory over Tottenham Hotspur in Madrid, delivering Liverpool's sixth European Cup."
     },
     {
       "id": 10,
-      "question": "What is the seating capacity of St James' Park (Newcastle)?",
-      "options": ["62,719", "42,719", "32,719", "52,719"],
-      "answer": "52,719",
-      "clue": "A five-digit number sitting exactly 10,000 above 42,719 and 10,000 below 62,719.",
-      "funFact": "Towering above Newcastle's city centre, it is the oldest and largest football stadium in North East England."
+      "question": "Which Premier League team has the most recent founding date (1919)?",
+      "options": ["Chelsea", "Brighton & Hove Albion", "Leeds United"],
+      "answer": "Leeds United",
+      "clue": "Known as \"The Whites,\" this Yorkshire club plays its home matches at Elland Road.",
+      "funFact": "Founded on 17 October 1919 as the successor to the forcibly disbanded Leeds City, they were elected to the Football League the following year."
     }
   ]
 }
