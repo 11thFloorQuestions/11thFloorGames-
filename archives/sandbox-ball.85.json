@@ -1,0 +1,86 @@
+{
+  "setId": 84,
+  "date": "2026-12-10",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently 3rd from the top of the Premier League table, Thursday, 10th December 2026?",
+      "options": ["Manchester City", "Brighton & Hove Albion", "Brentford", "Chelsea", "Liverpool"],
+      "answer": "Liverpool",
+      "clue": "This famous Merseyside club plays its home matches at Anfield.",
+      "funFact": "They sit firmly inside the UEFA Champions League qualification spots on 25 points heading into the busy December schedule."
+    },
+    {
+      "id": 2,
+      "question": "Real Madrid sit at the top of the Champions League table after beating which English team last night (Wednesday)?",
+      "options": ["Aston Villa", "Liverpool", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "The Premier League leaders who play their home matches at the Emirates Stadium.",
+      "funFact": "The Spanish giants claimed a 4–2 away win against the North London hosts to stay unbeaten and climb to the summit of the Champions League table."
+    },
+    {
+      "id": 3,
+      "question": "Who was the opening scorer in that match for Real Madrid?",
+      "options": ["Diomande", "Bellingham", "Mbappé"],
+      "answer": "Mbappé",
+      "clue": "A World Cup-winning French forward whose first name is Kylian.",
+      "funFact": "The French superstar struck inside the opening two minutes at the Emirates Stadium on his way to a brace."
+    },
+    {
+      "id": 4,
+      "question": "Liverpool were also beaten at home last night (Wednesday) by Porto; what was the score in that match?",
+      "options": ["0-1", "0-2", "0-3", "1-3", "1-2"],
+      "answer": "1-2",
+      "clue": "A three-goal match in which the visitors won by a single-goal margin.",
+      "funFact": "After a goalless first half at Anfield, all three goals arrived in the second period as the Portuguese visitors edged a narrow victory."
+    },
+    {
+      "id": 5,
+      "question": "Which current Liverpool and Netherlands defender celebrates his birthday today, 10th December (26)?",
+      "options": ["Virgil van Dijk", "Ronald Araújo", "Jeremie Frimpong"],
+      "answer": "Jeremie Frimpong",
+      "clue": "A rapid Dutch right-back and wing-back whose initials are J.F..",
+      "funFact": "Born in Amsterdam on 10 December 2000, he starred for Celtic and Bayer Leverkusen—winning a domestic unbeaten double in Germany—before joining Liverpool in 2025."
+    },
+    {
+      "id": 6,
+      "question": "Who is Liverpool’s manager?",
+      "options": ["Arne Slot", "Thomas Frank", "Andoni Iraola"],
+      "answer": "Andoni Iraola",
+      "clue": "A Spanish coach and former Athletic Bilbao right-back who previously managed Rayo Vallecano and Bournemouth.",
+      "funFact": "The Basque tactician earned widespread acclaim in the Premier League for his high-pressing, aggressive style of play with Bournemouth before taking the Anfield hot seat."
+    },
+    {
+      "id": 7,
+      "question": "What squad number does birthday boy Jeremie Frimpong wear for Liverpool?",
+      "options": ["4", "3", "30"],
+      "answer": "30",
+      "clue": "An even double-digit number equal to three multiplied by ten.",
+      "funFact": "He took this squad number upon joining Liverpool in 2025, keeping the same number he previously wore at both Celtic and Bayer Leverkusen."
+    },
+    {
+      "id": 8,
+      "question": "How many FA Cups did Wayne Rooney win?",
+      "options": ["5", "4", "3", "1"],
+      "answer": "1",
+      "clue": "The single-digit number representing one solitary cup triumph.",
+      "funFact": "After losing FA Cup finals in 2005 and 2007, he finally lifted his lone FA Cup trophy in May 2016 when Manchester United beat Crystal Palace 2–1 after extra time."
+    },
+    {
+      "id": 9,
+      "question": "What year did Liverpool last win the Champions League?",
+      "options": ["2015", "2022", "2012", "2019"],
+      "answer": "2019",
+      "clue": "The final year before the 2020s decade began.",
+      "funFact": "Goals from Mohamed Salah and Divock Origi sealed a 2–0 victory over Tottenham Hotspur in Madrid, delivering Liverpool's sixth European Cup."
+    },
+    {
+      "id": 10,
+      "question": "Which Premier League team has the most recent founding date (1919)?",
+      "options": ["Chelsea", "Brighton & Hove Albion", "Leeds United"],
+      "answer": "Leeds United",
+      "clue": "Known as \"The Whites,\" this Yorkshire club plays its home matches at Elland Road.",
+      "funFact": "Founded on 17 October 1919 as the successor to the forcibly disbanded Leeds City, they were elected to the Football League the following year."
+    }
+  ]
+}
