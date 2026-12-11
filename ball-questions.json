@@ -44,4 +44,43 @@
     },
     {
       "id": 6,
-      "question": "Which Premier League team plays its home
+      "question": "Which Premier League team plays its home games at the Vitality Stadium (Dean Court)?",
+      "options": ["Brentford", "Coventry City", "Bournemouth"],
+      "answer": "Bournemouth",
+      "clue": "Nicknamed \"The Cherries,\" this Dorset club plays in red and black stripes.",
+      "funFact": "Located in Kings Park, Boscombe, the ground has been the club's home since 1910 and holds just over 11,300 spectators—making it the smallest stadium in the Premier League."
+    },
+    {
+      "id": 7,
+      "question": "What squad number does birthday boy Michael Olise wear for Bayern Munich?",
+      "options": ["2", "11", "17"],
+      "answer": "17",
+      "clue": "A prime double-digit number sitting right between sixteen and eighteen.",
+      "funFact": "He took this squad number upon joining Bayern Munich in the summer of 2024 as manager Vincent Kompany's first signing."
+    },
+    {
+      "id": 8,
+      "question": "How many Premier League titles have Chelsea won?",
+      "options": ["4", "8", "5"],
+      "answer": "5",
+      "clue": "The odd single-digit number equal to the fingers on one hand.",
+      "funFact": "They lifted all five of their Premier League trophies in the 21st century (2004–05, 2005–06, 2009–10, 2014–15, and 2016–17), adding to one earlier First Division title won in 1954–55."
+    },
+    {
+      "id": 9,
+      "question": "How many Premier League managers have been sacked so far this season?",
+      "options": ["1", "3", "0", "2"],
+      "answer": "2",
+      "clue": "The even single-digit number representing a pair of dismissals.",
+      "funFact": "Despite intense pressure near the foot of the table, top-flight chairmen have shown rare restraint compared to recent seasons."
+    },
+    {
+      "id": 10,
+      "question": "Peter Crouch started or featured for how many different Premier League clubs during his career?",
+      "options": ["5", "6", "8", "7"],
+      "answer": "7",
+      "clue": "A prime single-digit number sitting right between six and eight.",
+      "funFact": "He played top-flight football for Aston Villa, Southampton, Liverpool, Portsmouth, Tottenham Hotspur, Stoke City, and Burnley—scoring 108 Premier League goals in total, including a record 53 headers."
+    }
+  ]
+}
