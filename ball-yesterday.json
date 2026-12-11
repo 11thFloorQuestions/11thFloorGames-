@@ -1,86 +1,86 @@
 {
-  "setId": 84,
-  "date": "2026-12-10",
+  "setId": 85,
+  "date": "2026-12-11",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently 3rd from the top of the Premier League table, Thursday, 10th December 2026?",
-      "options": ["Manchester City", "Brighton & Hove Albion", "Brentford", "Chelsea", "Liverpool"],
-      "answer": "Liverpool",
-      "clue": "This famous Merseyside club plays its home matches at Anfield.",
-      "funFact": "They sit firmly inside the UEFA Champions League qualification spots on 25 points heading into the busy December schedule."
+      "question": "Who is currently bottom of the Premier League table, Friday, 11th December 2026?",
+      "options": ["Manchester United", "Sunderland", "Chelsea", "Crystal Palace"],
+      "answer": "Crystal Palace",
+      "clue": "Known as \"The Eagles,\" this South London club plays its home matches at Selhurst Park.",
+      "funFact": "They sit at the foot of the table heading into the mid-December Premier League fixtures."
     },
     {
       "id": 2,
-      "question": "Real Madrid sit at the top of the Champions League table after beating which English team last night (Wednesday)?",
-      "options": ["Aston Villa", "Liverpool", "Arsenal"],
-      "answer": "Arsenal",
-      "clue": "The Premier League leaders who play their home matches at the Emirates Stadium.",
-      "funFact": "The Spanish giants claimed a 4–2 away win against the North London hosts to stay unbeaten and climb to the summit of the Champions League table."
+      "question": "Sunderland were soundly beaten last night (Thursday) in the Europa League by which Italian club?",
+      "options": ["Juventus", "Inter Milan", "AC Milan"],
+      "answer": "AC Milan",
+      "clue": "A famous Italian club that plays in red and black stripes at the San Siro.",
+      "funFact": "Seven-time European champions, the Rossoneri delivered a dominant display to sweep aside the English visitors."
     },
     {
       "id": 3,
-      "question": "Who was the opening scorer in that match for Real Madrid?",
-      "options": ["Diomande", "Bellingham", "Mbappé"],
-      "answer": "Mbappé",
-      "clue": "A World Cup-winning French forward whose first name is Kylian.",
-      "funFact": "The French superstar struck inside the opening two minutes at the Emirates Stadium on his way to a brace."
+      "question": "Crystal Palace were held to a draw (away) by Jagiellonia Białystok 2-2; which country are they from?",
+      "options": ["Croatia", "Germany", "Poland"],
+      "answer": "Poland",
+      "clue": "A Central European nation whose capital city is Warsaw.",
+      "funFact": "Founded in 1920 in Białystok, the club won its first-ever Ekstraklasa league championship in 2024."
     },
     {
       "id": 4,
-      "question": "Liverpool were also beaten at home last night (Wednesday) by Porto; what was the score in that match?",
-      "options": ["0-1", "0-2", "0-3", "1-3", "1-2"],
-      "answer": "1-2",
-      "clue": "A three-goal match in which the visitors won by a single-goal margin.",
-      "funFact": "After a goalless first half at Anfield, all three goals arrived in the second period as the Portuguese visitors edged a narrow victory."
+      "question": "In the UEFA Conference League last night (Thursday), Monaco were held 2-2 by which English team?",
+      "options": ["Bournemouth", "Brighton & Hove Albion"],
+      "answer": "Brighton & Hove Albion",
+      "clue": "Nicknamed \"The Seagulls,\" this South Coast club plays its home matches at the Amex Stadium.",
+      "funFact": "Managed by Fabian Hürzeler, the Seagulls battled back to earn a hard-fought European point against the French side."
     },
     {
       "id": 5,
-      "question": "Which current Liverpool and Netherlands defender celebrates his birthday today, 10th December (26)?",
-      "options": ["Virgil van Dijk", "Ronald Araújo", "Jeremie Frimpong"],
-      "answer": "Jeremie Frimpong",
-      "clue": "A rapid Dutch right-back and wing-back whose initials are J.F..",
-      "funFact": "Born in Amsterdam on 10 December 2000, he starred for Celtic and Bayer Leverkusen—winning a domestic unbeaten double in Germany—before joining Liverpool in 2025."
+      "question": "Who is the manager of Bournemouth?",
+      "options": ["Danny Rose", "Justin Rose", "Marco Rose"],
+      "answer": "Marco Rose",
+      "clue": "A German coach whose surname is the same as England's national flower.",
+      "funFact": "Born in Leipzig, the German tactician previously managed Red Bull Salzburg, Borussia Mönchengladbach, Borussia Dortmund, and RB Leipzig."
     },
     {
       "id": 6,
-      "question": "Who is Liverpool’s manager?",
-      "options": ["Arne Slot", "Thomas Frank", "Andoni Iraola"],
-      "answer": "Andoni Iraola",
-      "clue": "A Spanish coach and former Athletic Bilbao right-back who previously managed Rayo Vallecano and Bournemouth.",
-      "funFact": "The Basque tactician earned widespread acclaim in the Premier League for his high-pressing, aggressive style of play with Bournemouth before taking the Anfield hot seat."
+      "question": "Which grey-haired former Middlesbrough and Juventus player celebrates his birthday today, 11th December?",
+      "options": ["Gareth Southgate", "Juninho", "Fabrizio Ravanelli"],
+      "answer": "Fabrizio Ravanelli",
+      "clue": "An Italian striker nicknamed \"The White Feather\" who famously celebrated goals by pulling his shirt over his head.",
+      "funFact": "Born in Perugia on 11 December 1968, he scored a debut Premier League hat-trick against Liverpool in August 1996 and netted 31 goals in all competitions during his sole full season on Teesside."
     },
     {
       "id": 7,
-      "question": "What squad number does birthday boy Jeremie Frimpong wear for Liverpool?",
-      "options": ["4", "3", "30"],
-      "answer": "30",
-      "clue": "An even double-digit number equal to three multiplied by ten.",
-      "funFact": "He took this squad number upon joining Liverpool in 2025, keeping the same number he previously wore at both Celtic and Bayer Leverkusen."
+      "question": "What squad number did birthday boy Fabrizio Ravanelli wear for Middlesbrough?",
+      "options": ["6", "5", "7", "11"],
+      "answer": "11",
+      "clue": "An odd double-digit number sitting right after ten.",
+      "funFact": "He wore this classic forward's squad number during his memorable 1996–97 campaign at the Riverside Stadium."
     },
     {
       "id": 8,
-      "question": "How many FA Cups did Wayne Rooney win?",
-      "options": ["5", "4", "3", "1"],
-      "answer": "1",
-      "clue": "The single-digit number representing one solitary cup triumph.",
-      "funFact": "After losing FA Cup finals in 2005 and 2007, he finally lifted his lone FA Cup trophy in May 2016 when Manchester United beat Crystal Palace 2–1 after extra time."
+      "question": "How many Premier League titles have Manchester City won?",
+      "options": ["5", "4", "6", "8"],
+      "answer": "8",
+      "clue": "An even single-digit number equal to four multiplied by two.",
+      "funFact": "They lifted all eight of their Premier League trophies between 2012 and 2024, adding to two earlier First Division titles won in 1936–37 and 1967–68."
     },
     {
       "id": 9,
-      "question": "What year did Liverpool last win the Champions League?",
-      "options": ["2015", "2022", "2012", "2019"],
-      "answer": "2019",
-      "clue": "The final year before the 2020s decade began.",
-      "funFact": "Goals from Mohamed Salah and Divock Origi sealed a 2–0 victory over Tottenham Hotspur in Madrid, delivering Liverpool's sixth European Cup."
+      "question": "What year did Chelsea last win the Champions League?",
+      "options": ["2015", "2012", "2021"],
+      "answer": "2021",
+      "clue": "The year the delayed Euro 2020 tournament took place.",
+      "funFact": "A first-half Kai Havertz goal sealed a 1–0 victory over Manchester City in Porto, handing Chelsea their second European Cup under Thomas Tuchel."
     },
     {
       "id": 10,
-      "question": "Which Premier League team has the most recent founding date (1919)?",
-      "options": ["Chelsea", "Brighton & Hove Albion", "Leeds United"],
-      "answer": "Leeds United",
-      "clue": "Known as \"The Whites,\" this Yorkshire club plays its home matches at Elland Road.",
-      "funFact": "Founded on 17 October 1919 as the successor to the forcibly disbanded Leeds City, they were elected to the Football League the following year."
+      "question": "Which Premier League team has the youngest squad when averaged out (24.1)?",
+      "options": ["Coventry City", "Brighton & Hove Albion", "Chelsea"],
+      "answer": "Chelsea",
+      "clue": "Known as \"The Blues,\" this West London club plays its home matches at Stamford Bridge.",
+      "funFact": "Built around a long-term youth recruitment strategy, their first-team squad boasts the lowest average age in the English top flight."
     }
   ]
 }
