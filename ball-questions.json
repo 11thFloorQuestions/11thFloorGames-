@@ -1,86 +1,47 @@
 {
-  "setId": 85,
-  "date": "2026-12-11",
+  "setId": 86,
+  "date": "2026-12-12",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently bottom of the Premier League table, Friday, 11th December 2026?",
-      "options": ["Manchester United", "Sunderland", "Chelsea", "Crystal Palace"],
-      "answer": "Crystal Palace",
-      "clue": "Known as \"The Eagles,\" this South London club plays its home matches at Selhurst Park.",
-      "funFact": "They sit at the foot of the table heading into the mid-December Premier League fixtures."
+      "question": "Who is currently top of the Scottish Premiership table, Saturday, 12th December 2026?",
+      "options": ["Celtic", "Hearts", "Rangers"],
+      "answer": "Rangers",
+      "clue": "A Glasgow powerhouse that plays its home matches at Ibrox Stadium and wears royal blue.",
+      "funFact": "Known as \"The Gers,\" they hold over 50 Scottish top-flight league titles and are one of the most decorated clubs in world football."
     },
     {
       "id": 2,
-      "question": "Sunderland were soundly beaten last night (Thursday) in the Europa League by which Italian club?",
-      "options": ["Juventus", "Inter Milan", "AC Milan"],
-      "answer": "AC Milan",
-      "clue": "A famous Italian club that plays in red and black stripes at the San Siro.",
-      "funFact": "Seven-time European champions, the Rossoneri delivered a dominant display to sweep aside the English visitors."
+      "question": "Which French winger, currently at Bayern Munich and formerly at Crystal Palace, celebrates his birthday today, 12th December (25)?",
+      "options": ["Sacha Boey", "Corentin Tolisso", "Michael Olise"],
+      "answer": "Michael Olise",
+      "clue": "A left-footed French international attacker whose initials are M.O..",
+      "funFact": "Born in Hammersmith, London, on 12 December 2001, he won an Olympic silver medal with France at the 2024 Paris Games after scoring 10 goals in 19 Premier League games in his final season at Selhurst Park."
     },
     {
       "id": 3,
-      "question": "Crystal Palace were held to a draw (away) by Jagiellonia Białystok 2-2; which country are they from?",
-      "options": ["Croatia", "Germany", "Poland"],
-      "answer": "Poland",
-      "clue": "A Central European nation whose capital city is Warsaw.",
-      "funFact": "Founded in 1920 in Białystok, the club won its first-ever Ekstraklasa league championship in 2024."
+      "question": "Which English club has scored the most goals in all competitions so far this season?",
+      "options": ["Arsenal", "Liverpool", "Chelsea", "Manchester City"],
+      "answer": "Manchester City",
+      "clue": "The reigning English powerhouse that plays its home matches at the Etihad Stadium.",
+      "funFact": "Spearheaded by Erling Haaland's prolific finishing, Pep Guardiola's side has consistently set the benchmark for attacking output across domestic and European fronts."
     },
     {
       "id": 4,
-      "question": "In the UEFA Conference League last night (Thursday), Monaco were held 2-2 by which English team?",
-      "options": ["Bournemouth", "Brighton & Hove Albion"],
-      "answer": "Brighton & Hove Albion",
-      "clue": "Nicknamed \"The Seagulls,\" this South Coast club plays its home matches at the Amex Stadium.",
-      "funFact": "Managed by Fabian Hürzeler, the Seagulls battled back to earn a hard-fought European point against the French side."
+      "question": "Which English club has conceded the most goals so far this season in all competitions?",
+      "options": ["Crystal Palace", "Coventry City", "Sunderland", "Manchester United"],
+      "answer": "Manchester United",
+      "clue": "The 20-time English champions who play their home matches at Old Trafford.",
+      "funFact": "Defensive frailties across both Premier League and European fixtures have seen them ship more goals than any other English top-flight side this campaign."
     },
     {
       "id": 5,
-      "question": "Who is the manager of Bournemouth?",
-      "options": ["Danny Rose", "Justin Rose", "Marco Rose"],
-      "answer": "Marco Rose",
-      "clue": "A German coach whose surname is the same as England's national flower.",
-      "funFact": "Born in Leipzig, the German tactician previously managed Red Bull Salzburg, Borussia Mönchengladbach, Borussia Dortmund, and RB Leipzig."
+      "question": "Who is the manager of Scottish Premiership leaders Rangers?",
+      "options": ["Danny Röhl", "Derek McInnes"],
+      "answer": "Derek McInnes",
+      "clue": "A Scottish manager and former Ibrox player whose initials are D.M..",
+      "funFact": "A former Rangers midfielder himself as a player, he previously enjoyed highly successful managerial spells in Scotland with St Johnstone, Aberdeen, and Kilmarnock."
     },
     {
       "id": 6,
-      "question": "Which grey-haired former Middlesbrough and Juventus player celebrates his birthday today, 11th December?",
-      "options": ["Gareth Southgate", "Juninho", "Fabrizio Ravanelli"],
-      "answer": "Fabrizio Ravanelli",
-      "clue": "An Italian striker nicknamed \"The White Feather\" who famously celebrated goals by pulling his shirt over his head.",
-      "funFact": "Born in Perugia on 11 December 1968, he scored a debut Premier League hat-trick against Liverpool in August 1996 and netted 31 goals in all competitions during his sole full season on Teesside."
-    },
-    {
-      "id": 7,
-      "question": "What squad number did birthday boy Fabrizio Ravanelli wear for Middlesbrough?",
-      "options": ["6", "5", "7", "11"],
-      "answer": "11",
-      "clue": "An odd double-digit number sitting right after ten.",
-      "funFact": "He wore this classic forward's squad number during his memorable 1996–97 campaign at the Riverside Stadium."
-    },
-    {
-      "id": 8,
-      "question": "How many Premier League titles have Manchester City won?",
-      "options": ["5", "4", "6", "8"],
-      "answer": "8",
-      "clue": "An even single-digit number equal to four multiplied by two.",
-      "funFact": "They lifted all eight of their Premier League trophies between 2012 and 2024, adding to two earlier First Division titles won in 1936–37 and 1967–68."
-    },
-    {
-      "id": 9,
-      "question": "What year did Chelsea last win the Champions League?",
-      "options": ["2015", "2012", "2021"],
-      "answer": "2021",
-      "clue": "The year the delayed Euro 2020 tournament took place.",
-      "funFact": "A first-half Kai Havertz goal sealed a 1–0 victory over Manchester City in Porto, handing Chelsea their second European Cup under Thomas Tuchel."
-    },
-    {
-      "id": 10,
-      "question": "Which Premier League team has the youngest squad when averaged out (24.1)?",
-      "options": ["Coventry City", "Brighton & Hove Albion", "Chelsea"],
-      "answer": "Chelsea",
-      "clue": "Known as \"The Blues,\" this West London club plays its home matches at Stamford Bridge.",
-      "funFact": "Built around a long-term youth recruitment strategy, their first-team squad boasts the lowest average age in the English top flight."
-    }
-  ]
-}
+      "question": "Which Premier League team plays its home
