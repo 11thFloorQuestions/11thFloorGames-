@@ -1,0 +1,86 @@
+{
+  "setId": 87,
+  "date": "2026-12-13",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently top of the Premier League table, Sunday, 13th December 2026?",
+      "options": ["Manchester City", "Liverpool", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "They sit clear at the summit of the Premier League table heading into the mid-December fixtures."
+    },
+    {
+      "id": 2,
+      "question": "Manchester City drew at home yesterday (Saturday) with Chelsea; what was the score?",
+      "options": ["0-0", "3-3"],
+      "answer": "3-3",
+      "clue": "A high-scoring stalemate in which both teams found the back of the net three times.",
+      "funFact": "Both heavyweight contenders traded six goals between them in an end-to-end thriller at the Etihad Stadium."
+    },
+    {
+      "id": 3,
+      "question": "Which Chelsea player scored for both teams yesterday?",
+      "options": ["Morgan Rogers", "Cole Palmer", "Levi Colwill"],
+      "answer": "Levi Colwill",
+      "clue": "An English centre-back who graduated from Chelsea's Cobham academy and wears the number 6 shirt.",
+      "funFact": "He suffered the rare footballing misfortune of netting at both ends of the pitch during the six-goal thriller."
+    },
+    {
+      "id": 4,
+      "question": "Brentford continued to impress yesterday (Saturday) with an away win against which club?",
+      "options": ["Crystal Palace", "Coventry City", "Sunderland", "Fulham"],
+      "answer": "Fulham",
+      "clue": "London's oldest professional football club, playing beside the River Thames.",
+      "funFact": "The Bees claimed local West London derby bragging rights with an impressive victory on the road at Craven Cottage."
+    },
+    {
+      "id": 5,
+      "question": "Which team held Liverpool to a draw yesterday (Saturday) at Anfield?",
+      "options": ["Brighton & Hove Albion", "Bournemouth", "Leeds United"],
+      "answer": "Leeds United",
+      "clue": "Known as \"The Whites,\" they play their home matches at Elland Road.",
+      "funFact": "The Yorkshire visitors produced a resilient performance on Merseyside to leave Anfield with a valuable point."
+    },
+    {
+      "id": 6,
+      "question": "Which former Spain and Arsenal midfielder (famously sidelined for 636 days with injury) celebrates his birthday today, 13th December?",
+      "options": ["Cesc Fàbregas", "Mikel Arteta", "Santi Cazorla"],
+      "answer": "Santi Cazorla",
+      "clue": "A beloved, two-footed Spanish playmaker who made 180 appearances for Arsenal between 2012 and 2018.",
+      "funFact": "Born in Llanera, Spain, on 13 December 1984, he won back-to-back UEFA European Championships with Spain in 2008 and 2012 and remarkably returned to top-flight football after severe Achilles injuries nearly cost him his foot."
+    },
+    {
+      "id": 7,
+      "question": "What squad number did birthday boy Santi Cazorla wear for Arsenal?",
+      "options": ["5", "19"],
+      "answer": "19",
+      "clue": "A prime double-digit number sitting right before twenty.",
+      "funFact": "He wore this squad number throughout his entire six-year spell in North London after arriving from Málaga in 2012."
+    },
+    {
+      "id": 8,
+      "question": "How many FA Cups did Santi Cazorla win for Arsenal?",
+      "options": ["0", "4", "2"],
+      "answer": "2",
+      "clue": "The even single-digit number representing a pair of Wembley triumphs.",
+      "funFact": "He lifted the FA Cup in 2014 and 2015—scoring a stunning long-range free-kick to spark Arsenal's comeback against Hull City in the 2014 final before winning Man of the Match against Aston Villa a year later."
+    },
+    {
+      "id": 9,
+      "question": "Who is Manchester City’s manager?",
+      "options": ["Pep Guardiola", "Thomas Frank", "Enzo Maresca"],
+      "answer": "Enzo Maresca",
+      "clue": "An Italian tactician who previously led Leicester City to the 2023–24 Championship title and managed Chelsea.",
+      "funFact": "Appointed Manchester City manager in June 2026 to succeed Pep Guardiola, he previously served two spells on City's coaching staff (as Elite Development Squad coach and first-team assistant) before managing Leicester City and Chelsea."
+    },
+    {
+      "id": 10,
+      "question": "Alan Shearer started or featured for how many different Premier League clubs during his career?",
+      "options": ["1", "3", "2"],
+      "answer": "2",
+      "clue": "The even single-digit number representing a pair of clubs—one in Lancashire and one in the North East.",
+      "funFact": "Although he began his senior career at Southampton before the Premier League was formed in 1992, he played exclusively for Blackburn Rovers and Newcastle United in the Premier League era, scoring a record 260 goals."
+    }
+  ]
+}
