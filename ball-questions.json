@@ -1,86 +1,86 @@
 {
-  "setId": 86,
-  "date": "2026-12-12",
+  "setId": 87,
+  "date": "2026-12-13",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently top of the Scottish Premiership table, Saturday, 12th December 2026?",
-      "options": ["Celtic", "Hearts", "Rangers"],
-      "answer": "Rangers",
-      "clue": "A Glasgow powerhouse that plays its home matches at Ibrox Stadium and wears royal blue.",
-      "funFact": "Known as \"The Gers,\" they hold over 50 Scottish top-flight league titles and are one of the most decorated clubs in world football."
+      "question": "Who is currently top of the Premier League table, Sunday, 13th December 2026?",
+      "options": ["Manchester City", "Liverpool", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "They sit clear at the summit of the Premier League table heading into the mid-December fixtures."
     },
     {
       "id": 2,
-      "question": "Which French winger, currently at Bayern Munich and formerly at Crystal Palace, celebrates his birthday today, 12th December (25)?",
-      "options": ["Sacha Boey", "Corentin Tolisso", "Michael Olise"],
-      "answer": "Michael Olise",
-      "clue": "A left-footed French international attacker whose initials are M.O..",
-      "funFact": "Born in Hammersmith, London, on 12 December 2001, he won an Olympic silver medal with France at the 2024 Paris Games after scoring 10 goals in 19 Premier League games in his final season at Selhurst Park."
+      "question": "Manchester City drew at home yesterday (Saturday) with Chelsea; what was the score?",
+      "options": ["0-0", "3-3"],
+      "answer": "3-3",
+      "clue": "A high-scoring stalemate in which both teams found the back of the net three times.",
+      "funFact": "Both heavyweight contenders traded six goals between them in an end-to-end thriller at the Etihad Stadium."
     },
     {
       "id": 3,
-      "question": "Which English club has scored the most goals in all competitions so far this season?",
-      "options": ["Arsenal", "Liverpool", "Chelsea", "Manchester City"],
-      "answer": "Manchester City",
-      "clue": "The reigning English powerhouse that plays its home matches at the Etihad Stadium.",
-      "funFact": "Spearheaded by Erling Haaland's prolific finishing, Pep Guardiola's side has consistently set the benchmark for attacking output across domestic and European fronts."
+      "question": "Which Chelsea player scored for both teams yesterday?",
+      "options": ["Morgan Rogers", "Cole Palmer", "Levi Colwill"],
+      "answer": "Levi Colwill",
+      "clue": "An English centre-back who graduated from Chelsea's Cobham academy and wears the number 6 shirt.",
+      "funFact": "He suffered the rare footballing misfortune of netting at both ends of the pitch during the six-goal thriller."
     },
     {
       "id": 4,
-      "question": "Which English club has conceded the most goals so far this season in all competitions?",
-      "options": ["Crystal Palace", "Coventry City", "Sunderland", "Manchester United"],
-      "answer": "Manchester United",
-      "clue": "The 20-time English champions who play their home matches at Old Trafford.",
-      "funFact": "Defensive frailties across both Premier League and European fixtures have seen them ship more goals than any other English top-flight side this campaign."
+      "question": "Brentford continued to impress yesterday (Saturday) with an away win against which club?",
+      "options": ["Crystal Palace", "Coventry City", "Sunderland", "Fulham"],
+      "answer": "Fulham",
+      "clue": "London's oldest professional football club, playing beside the River Thames.",
+      "funFact": "The Bees claimed local West London derby bragging rights with an impressive victory on the road at Craven Cottage."
     },
     {
       "id": 5,
-      "question": "Who is the manager of Scottish Premiership leaders Rangers?",
-      "options": ["Danny Röhl", "Derek McInnes"],
-      "answer": "Derek McInnes",
-      "clue": "A Scottish manager and former Ibrox player whose initials are D.M..",
-      "funFact": "A former Rangers midfielder himself as a player, he previously enjoyed highly successful managerial spells in Scotland with St Johnstone, Aberdeen, and Kilmarnock."
+      "question": "Which team held Liverpool to a draw yesterday (Saturday) at Anfield?",
+      "options": ["Brighton & Hove Albion", "Bournemouth", "Leeds United"],
+      "answer": "Leeds United",
+      "clue": "Known as \"The Whites,\" they play their home matches at Elland Road.",
+      "funFact": "The Yorkshire visitors produced a resilient performance on Merseyside to leave Anfield with a valuable point."
     },
     {
       "id": 6,
-      "question": "Which Premier League team plays its home games at the Vitality Stadium (Dean Court)?",
-      "options": ["Brentford", "Coventry City", "Bournemouth"],
-      "answer": "Bournemouth",
-      "clue": "Nicknamed \"The Cherries,\" this Dorset club plays in red and black stripes.",
-      "funFact": "Located in Kings Park, Boscombe, the ground has been the club's home since 1910 and holds just over 11,300 spectators—making it the smallest stadium in the Premier League."
+      "question": "Which former Spain and Arsenal midfielder (famously sidelined for 636 days with injury) celebrates his birthday today, 13th December?",
+      "options": ["Cesc Fàbregas", "Mikel Arteta", "Santi Cazorla"],
+      "answer": "Santi Cazorla",
+      "clue": "A beloved, two-footed Spanish playmaker who made 180 appearances for Arsenal between 2012 and 2018.",
+      "funFact": "Born in Llanera, Spain, on 13 December 1984, he won back-to-back UEFA European Championships with Spain in 2008 and 2012 and remarkably returned to top-flight football after severe Achilles injuries nearly cost him his foot."
     },
     {
       "id": 7,
-      "question": "What squad number does birthday boy Michael Olise wear for Bayern Munich?",
-      "options": ["2", "11", "17"],
-      "answer": "17",
-      "clue": "A prime double-digit number sitting right between sixteen and eighteen.",
-      "funFact": "He took this squad number upon joining Bayern Munich in the summer of 2024 as manager Vincent Kompany's first signing."
+      "question": "What squad number did birthday boy Santi Cazorla wear for Arsenal?",
+      "options": ["5", "19"],
+      "answer": "19",
+      "clue": "A prime double-digit number sitting right before twenty.",
+      "funFact": "He wore this squad number throughout his entire six-year spell in North London after arriving from Málaga in 2012."
     },
     {
       "id": 8,
-      "question": "How many Premier League titles have Chelsea won?",
-      "options": ["4", "8", "5"],
-      "answer": "5",
-      "clue": "The odd single-digit number equal to the fingers on one hand.",
-      "funFact": "They lifted all five of their Premier League trophies in the 21st century (2004–05, 2005–06, 2009–10, 2014–15, and 2016–17), adding to one earlier First Division title won in 1954–55."
+      "question": "How many FA Cups did Santi Cazorla win for Arsenal?",
+      "options": ["0", "4", "2"],
+      "answer": "2",
+      "clue": "The even single-digit number representing a pair of Wembley triumphs.",
+      "funFact": "He lifted the FA Cup in 2014 and 2015—scoring a stunning long-range free-kick to spark Arsenal's comeback against Hull City in the 2014 final before winning Man of the Match against Aston Villa a year later."
     },
     {
       "id": 9,
-      "question": "How many Premier League managers have been sacked so far this season?",
-      "options": ["1", "3", "0", "2"],
-      "answer": "2",
-      "clue": "The even single-digit number representing a pair of dismissals.",
-      "funFact": "Despite intense pressure near the foot of the table, top-flight chairmen have shown rare restraint compared to recent seasons."
+      "question": "Who is Manchester City’s manager?",
+      "options": ["Pep Guardiola", "Thomas Frank", "Enzo Maresca"],
+      "answer": "Enzo Maresca",
+      "clue": "An Italian tactician who previously led Leicester City to the 2023–24 Championship title and managed Chelsea.",
+      "funFact": "Appointed Manchester City manager in June 2026 to succeed Pep Guardiola, he previously served two spells on City's coaching staff (as Elite Development Squad coach and first-team assistant) before managing Leicester City and Chelsea."
     },
     {
       "id": 10,
-      "question": "Peter Crouch started or featured for how many different Premier League clubs during his career?",
-      "options": ["5", "6", "8", "7"],
-      "answer": "7",
-      "clue": "A prime single-digit number sitting right between six and eight.",
-      "funFact": "He played top-flight football for Aston Villa, Southampton, Liverpool, Portsmouth, Tottenham Hotspur, Stoke City, and Burnley—scoring 108 Premier League goals in total, including a record 53 headers."
+      "question": "Alan Shearer started or featured for how many different Premier League clubs during his career?",
+      "options": ["1", "3", "2"],
+      "answer": "2",
+      "clue": "The even single-digit number representing a pair of clubs—one in Lancashire and one in the North East.",
+      "funFact": "Although he began his senior career at Southampton before the Premier League was formed in 1992, he played exclusively for Blackburn Rovers and Newcastle United in the Premier League era, scoring a record 260 goals."
     }
   ]
 }
