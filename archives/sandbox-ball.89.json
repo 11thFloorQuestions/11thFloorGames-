@@ -1,0 +1,86 @@
+{
+  "setId": 88,
+  "date": "2026-12-14",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently bottom of the Premier League table, Monday, 14th December 2026?",
+      "options": ["Manchester United", "Crystal Palace"],
+      "answer": "Crystal Palace",
+      "clue": "Known as \"The Eagles,\" this South London club plays its home matches at Selhurst Park.",
+      "funFact": "Despite picking up a rare victory yesterday, they remain at the foot of the table heading into mid-December."
+    },
+    {
+      "id": 2,
+      "question": "Arsenal extended their lead at the top of the table yesterday (Sunday) by beating whom 4-1?",
+      "options": ["Ipswich Town", "Brighton & Hove Albion", "Bournemouth"],
+      "answer": "Bournemouth",
+      "clue": "Nicknamed \"The Cherries,\" this Dorset club plays its home matches at the Vitality Stadium.",
+      "funFact": "The Gunners ran riot in front of their own supporters to tighten their grip on first place in the Premier League."
+    },
+    {
+      "id": 3,
+      "question": "In the Midlands derby yesterday (Sunday), Coventry City were thrashed by Aston Villa; what was the score?",
+      "options": ["0-4", "0-5", "0-6"],
+      "answer": "0-6",
+      "clue": "A half-dozen unanswered goals for the away side.",
+      "funFact": "The visitors delivered a ruthless six-goal rout on enemy turf to claim emphatic Midlands bragging rights."
+    },
+    {
+      "id": 4,
+      "question": "Crystal Palace secured a rare win yesterday; whom did they beat?",
+      "options": ["Chelsea", "Coventry City", "Sunderland", "Manchester United"],
+      "answer": "Manchester United",
+      "clue": "The 20-time English champions who play their home matches at Old Trafford.",
+      "funFact": "The Eagles pulled off a much-needed upset to boost their survival hopes and pile fresh misery onto the Red Devils."
+    },
+    {
+      "id": 5,
+      "question": "Who scored a hat-trick for Aston Villa yesterday (Sunday)?",
+      "options": ["John McGinn", "Nicolas Jackson"],
+      "answer": "Nicolas Jackson",
+      "clue": "A Senegalese international striker who wears the number 11 shirt at Villa Park.",
+      "funFact": "His clinical three-goal haul spearheaded Villa's emphatic Midlands derby demolition and extended his lead as the club's top scorer this season."
+    },
+    {
+      "id": 6,
+      "question": "Which ex-England, Real Madrid, and Liverpool striker celebrates his birthday today, 14th December (47)?",
+      "options": ["Stan Collymore", "Robbie Fowler", "Michael Owen"],
+      "answer": "Michael Owen",
+      "clue": "A blisteringly quick English forward nicknamed \"The Boy Wonder\" who burst onto the scene at Anfield as a teenager.",
+      "funFact": "Born in Chester on 14 December 1979, he scored 40 goals in 89 caps for England and famously announced himself to the world with his solo wonder goal against Argentina at the 1998 FIFA World Cup."
+    },
+    {
+      "id": 7,
+      "question": "What squad number did birthday boy Michael Owen wear for most of his career at Liverpool?",
+      "options": ["9", "7", "10"],
+      "answer": "10",
+      "clue": "A classic double-digit playmaker and striker number sitting right after nine.",
+      "funFact": "After initially breaking into the first team wearing number 18, he inherited this iconic forward's shirt number in 1998 and wore it until departing for Real Madrid in 2004."
+    },
+    {
+      "id": 8,
+      "question": "What year did Michael Owen win the Ballon d'Or?",
+      "options": ["2005", "2008", "2001"],
+      "answer": "2001",
+      "clue": "The opening year of the 21st century.",
+      "funFact": "He beat Raúl and Oliver Kahn to the prize after inspiring Liverpool to a famous cup treble (FA Cup, League Cup, and UEFA Cup), becoming the first English winner since Kevin Keegan in 1979."
+    },
+    {
+      "id": 9,
+      "question": "Who is Tottenham Hotspur’s manager?",
+      "options": ["Frank Lampard", "Thomas Frank", "Enzo Maresca", "Roberto De Zerbi"],
+      "answer": "Roberto De Zerbi",
+      "clue": "A passionate Italian coach who previously managed Shakhtar Donetsk, Brighton, and Marseille.",
+      "funFact": "The Italian tactician previously won widespread acclaim in England for guiding Brighton & Hove Albion into European football for the first time in their history."
+    },
+    {
+      "id": 10,
+      "question": "Michael Owen started or featured for how many different Premier League clubs during his career?",
+      "options": ["1", "2", "3", "4"],
+      "answer": "4",
+      "clue": "An even single-digit number equal to two multiplied by two.",
+      "funFact": "He scored 150 Premier League goals across his spells with Liverpool, Newcastle United, Manchester United, and Stoke City."
+    }
+  ]
+}
