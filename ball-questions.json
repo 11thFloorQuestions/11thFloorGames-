@@ -1,86 +1,86 @@
 {
-  "setId": 88,
-  "date": "2026-12-14",
+  "setId": 89,
+  "date": "2026-12-15",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently bottom of the Premier League table, Monday, 14th December 2026?",
-      "options": ["Manchester United", "Crystal Palace"],
-      "answer": "Crystal Palace",
-      "clue": "Known as \"The Eagles,\" this South London club plays its home matches at Selhurst Park.",
-      "funFact": "Despite picking up a rare victory yesterday, they remain at the foot of the table heading into mid-December."
+      "question": "Who is currently top of the Premier League table, Tuesday, 15th December 2026?",
+      "options": ["Manchester City", "Brentford", "Liverpool", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "They sit clear at the summit of the Premier League table heading into mid-December of the 2026–27 campaign."
     },
     {
       "id": 2,
-      "question": "Arsenal extended their lead at the top of the table yesterday (Sunday) by beating whom 4-1?",
-      "options": ["Ipswich Town", "Brighton & Hove Albion", "Bournemouth"],
-      "answer": "Bournemouth",
-      "clue": "Nicknamed \"The Cherries,\" this Dorset club plays its home matches at the Vitality Stadium.",
-      "funFact": "The Gunners ran riot in front of their own supporters to tighten their grip on first place in the Premier League."
+      "question": "Tottenham Hotspur lost last night (Monday) to which club?",
+      "options": ["Ipswich Town", "Brighton & Hove Albion", "Hull City"],
+      "answer": "Hull City",
+      "clue": "Nicknamed \"The Tigers,\" this East Yorkshire club plays its home matches at the MKM Stadium.",
+      "funFact": "The newly promoted Tigers claimed a huge scalp under the Monday night floodlights to surge into the top six."
     },
     {
       "id": 3,
-      "question": "In the Midlands derby yesterday (Sunday), Coventry City were thrashed by Aston Villa; what was the score?",
-      "options": ["0-4", "0-5", "0-6"],
-      "answer": "0-6",
-      "clue": "A half-dozen unanswered goals for the away side.",
-      "funFact": "The visitors delivered a ruthless six-goal rout on enemy turf to claim emphatic Midlands bragging rights."
+      "question": "Which player is Hull City’s top goalscorer this season?",
+      "options": ["Mohamed Belloumi", "Oli McBurnie"],
+      "answer": "Oli McBurnie",
+      "clue": "A Scottish striker who previously played in the Premier League for Sheffield United.",
+      "funFact": "Standing at 6ft 2in, the Scotland international forward has led Hull City's frontline with his aerial presence and physicality."
     },
     {
       "id": 4,
-      "question": "Crystal Palace secured a rare win yesterday; whom did they beat?",
-      "options": ["Chelsea", "Coventry City", "Sunderland", "Manchester United"],
-      "answer": "Manchester United",
-      "clue": "The 20-time English champions who play their home matches at Old Trafford.",
-      "funFact": "The Eagles pulled off a much-needed upset to boost their survival hopes and pile fresh misery onto the Red Devils."
+      "question": "Which former England, Man Utd, West Ham, and Nottingham Forest midfielder celebrates his birthday today, 15th December (34)?",
+      "options": ["Jesse Owens", "Marcus Rashford", "Jesse Lingard"],
+      "answer": "Jesse Lingard",
+      "clue": "An English attacking midfielder famously nicknamed \"JLingz\" who celebrated goals with his trademark flute dance.",
+      "funFact": "Born in Warrington on 15 December 1992, he came through Manchester United's academy, scored in the 2016 FA Cup final, and earned 32 senior England caps."
     },
     {
       "id": 5,
-      "question": "Who scored a hat-trick for Aston Villa yesterday (Sunday)?",
-      "options": ["John McGinn", "Nicolas Jackson"],
-      "answer": "Nicolas Jackson",
-      "clue": "A Senegalese international striker who wears the number 11 shirt at Villa Park.",
-      "funFact": "His clinical three-goal haul spearheaded Villa's emphatic Midlands derby demolition and extended his lead as the club's top scorer this season."
+      "question": "Which Premier League player has the most assists so far this season (6 after 15 games)?",
+      "options": ["John McGinn", "Bruno Fernandes", "Florian Wirtz", "Declan Rice"],
+      "answer": "Declan Rice",
+      "clue": "An England international midfielder who wears the number 41 shirt for Arsenal.",
+      "funFact": "Alongside his defensive shield in midfield, his pinpoint set-piece deliveries and progressive passing have topped the league's assist charts."
     },
     {
       "id": 6,
-      "question": "Which ex-England, Real Madrid, and Liverpool striker celebrates his birthday today, 14th December (47)?",
-      "options": ["Stan Collymore", "Robbie Fowler", "Michael Owen"],
-      "answer": "Michael Owen",
-      "clue": "A blisteringly quick English forward nicknamed \"The Boy Wonder\" who burst onto the scene at Anfield as a teenager.",
-      "funFact": "Born in Chester on 14 December 1979, he scored 40 goals in 89 caps for England and famously announced himself to the world with his solo wonder goal against Argentina at the 1998 FIFA World Cup."
+      "question": "Hull City moved up to 6th in the Premier League; who is their manager?",
+      "options": ["Marco Rose", "Ange Postecoglou", "Sergej Jakirović"],
+      "answer": "Sergej Jakirović",
+      "clue": "A former Bosnia and Herzegovina international midfielder whose initials are S.J..",
+      "funFact": "Born in Mostar, the Bosnian-Croatian tactician previously won league titles with Zrinjski Mostar and Dinamo Zagreb before guiding Hull City to Premier League promotion via the 2026 Championship play-offs."
     },
     {
       "id": 7,
-      "question": "What squad number did birthday boy Michael Owen wear for most of his career at Liverpool?",
-      "options": ["9", "7", "10"],
-      "answer": "10",
-      "clue": "A classic double-digit playmaker and striker number sitting right after nine.",
-      "funFact": "After initially breaking into the first team wearing number 18, he inherited this iconic forward's shirt number in 1998 and wore it until departing for Real Madrid in 2004."
+      "question": "What squad number did Eric Cantona wear at Manchester United?",
+      "options": ["9", "10", "7"],
+      "answer": "7",
+      "clue": "The legendary single-digit Old Trafford shirt number also worn by George Best, Bryan Robson, David Beckham, and Cristiano Ronaldo.",
+      "funFact": "When permanent squad numbers were introduced in the Premier League in 1993–94, he claimed this iconic jersey and wore it with his trademark upturned collar until retiring in 1997."
     },
     {
       "id": 8,
-      "question": "What year did Michael Owen win the Ballon d'Or?",
-      "options": ["2005", "2008", "2001"],
-      "answer": "2001",
-      "clue": "The opening year of the 21st century.",
-      "funFact": "He beat Raúl and Oliver Kahn to the prize after inspiring Liverpool to a famous cup treble (FA Cup, League Cup, and UEFA Cup), becoming the first English winner since Kevin Keegan in 1979."
+      "question": "What year did Steven Gerrard last play for Liverpool?",
+      "options": ["2018", "2020", "2015"],
+      "answer": "2015",
+      "clue": "The year right in the middle of the 2010s decade.",
+      "funFact": "He brought the curtain down on his 17-year, 710-appearance Liverpool career in May 2015 before departing for LA Galaxy."
     },
     {
       "id": 9,
-      "question": "Who is Tottenham Hotspur’s manager?",
-      "options": ["Frank Lampard", "Thomas Frank", "Enzo Maresca", "Roberto De Zerbi"],
-      "answer": "Roberto De Zerbi",
-      "clue": "A passionate Italian coach who previously managed Shakhtar Donetsk, Brighton, and Marseille.",
-      "funFact": "The Italian tactician previously won widespread acclaim in England for guiding Brighton & Hove Albion into European football for the first time in their history."
+      "question": "After 15 games, how many points do Manchester United have so far this season?",
+      "options": ["12", "15", "19", "11"],
+      "answer": "11",
+      "clue": "An odd double-digit number sitting right between ten and twelve.",
+      "funFact": "Struggling near the foot of the table, they are averaging less than a point per game after 15 Premier League fixtures."
     },
     {
       "id": 10,
-      "question": "Michael Owen started or featured for how many different Premier League clubs during his career?",
-      "options": ["1", "2", "3", "4"],
-      "answer": "4",
-      "clue": "An even single-digit number equal to two multiplied by two.",
-      "funFact": "He scored 150 Premier League goals across his spells with Liverpool, Newcastle United, Manchester United, and Stoke City."
+      "question": "Frank Lampard started or featured for how many different Premier League clubs during his career?",
+      "options": ["1", "2", "4", "3"],
+      "answer": "3",
+      "clue": "The odd single-digit number representing a trio of clubs—two in London and one in Manchester.",
+      "funFact": "He made 609 Premier League appearances and scored 177 goals across spells with West Ham United, Chelsea, and Manchester City."
     }
   ]
 }
