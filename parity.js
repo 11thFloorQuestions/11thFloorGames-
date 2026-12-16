@@ -17,6 +17,10 @@
 //  same as Cluegram, Questions and Word Climb. Today's set comes from the queue; the archive list
 //  reads the manifest instead of guessing file names (old way kept as a fallback).
 //  If the manifest is missing, or has no entry for today, the game uses parity-data.js as before.
+// v0.6.1: instruction callout on the 1st AND 2nd floor, every climb (same idea as Cluegram and Word Climb).
+//  - A box above the tiles, typed out once: "Touch tiles to reveal them, then match the pairs". Same words on both floors.
+//  - Shows once per floor per climb (not again after a fall). Hides when the player touches their first tile.
+//  - Tap the box to show the text at once. Nothing about the timers, tiles or stats changes.
 // v0.5.1: Archive buttons now start a set on a tap (finger lifted), not the instant a finger
 //  touches the screen, so the list can be scrolled without starting a set.
 // ==========================================================================
@@ -46,6 +50,12 @@ document.addEventListener('DOMContentLoaded', () => {
     let totalElapsedSeconds = 0;
 
     const STATS_KEY = '11th_floor_parity_stats';
+
+    // v0.6.1: instruction callout on the 1st and 2nd floor
+    const INTRO_MESSAGE = 'Touch tiles to reveal them, then match the pairs';
+    let introTimer = null;
+    let introActive = false;
+    let introFloorsPending = new Set(); // floor indexes still to show it on, this climb
     const CORRECT_FLASH_MS = 400; // v0.5: was 800
     const FALL_PAUSE_MS = 1500;
 
@@ -532,6 +542,8 @@ function playLiftRide(durationMs, onArrive, options) {
         clearInterval(timerInterval);
         attemptsToday = 1;
         firstTimeoutFloor = null;
+        introFloorsPending = new Set([0, 1]); // v0.6.1: 1st and 2nd floor, once each per climb
+        stopFloorIntro();
 
         showGameChrome();
         rideToFloorOne();
@@ -571,10 +583,49 @@ function playLiftRide(durationMs, onArrive, options) {
         return `<span style="color: var(--genre-pink); font-weight: 800;">${ord}</span> <span style="color: #ffffff;">Floor</span>`;
     }
 
+    // v0.6.1: instruction callout
+    function stopFloorIntro() {
+        if (introTimer) { clearTimeout(introTimer); introTimer = null; }
+        introActive = false;
+        const box = document.getElementById('intro-callout');
+        if (box) box.style.display = 'none';
+    }
+
+    function startFloorIntro() {
+        const box = document.getElementById('intro-callout');
+        const textEl = document.getElementById('intro-callout-text');
+        if (!box || !textEl) return;
+        const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        introActive = true;
+        textEl.textContent = '';
+        box.style.display = 'block';
+        box.classList.remove('typing-done');
+        const finish = () => {
+            if (introTimer) { clearTimeout(introTimer); introTimer = null; }
+            textEl.textContent = INTRO_MESSAGE;
+            box.classList.add('typing-done');
+        };
+        box.onclick = finish; // tap the box to show the whole line at once
+        if (reduceMotion) { finish(); return; }
+        let n = 0;
+        const next = () => {
+            n++;
+            textEl.textContent = INTRO_MESSAGE.slice(0, n);
+            if (n < INTRO_MESSAGE.length) {
+                introTimer = setTimeout(next, 30);
+            } else {
+                introTimer = null;
+                box.classList.add('typing-done');
+            }
+        };
+        introTimer = setTimeout(next, 350);
+    }
+
     function loadFloor(index) {
         if (!activeGameData || index >= activeGameData.length) return;
 
         clearInterval(timerInterval);
+        stopFloorIntro(); // v0.6.1
         currentFloorIndex = index;
         const floorData = activeGameData[index];
         selectedTiles = [];
@@ -595,6 +646,7 @@ function playLiftRide(durationMs, onArrive, options) {
         updateTowerStack(index + 1);
         buildGrid(floorData, index === 0);
         startTimer(floorData.timeLimit);
+        if (introFloorsPending.has(index)) { introFloorsPending.delete(index); startFloorIntro(); } // v0.6.1
     }
 
     function buildGrid(floorData, isFirstFloor) {
@@ -677,6 +729,8 @@ function playLiftRide(durationMs, onArrive, options) {
         if (isProcessing || tile.classList.contains('matched') || tile.classList.contains('selected') || selectedTiles.length >= 2) {
             return;
         }
+
+        if (introActive) stopFloorIntro(); // v0.6.1: first tile touched, the callout has done its job
 
         document.querySelectorAll('.parity-tile.pulse-hint').forEach(t => t.classList.remove('pulse-hint'));
 
