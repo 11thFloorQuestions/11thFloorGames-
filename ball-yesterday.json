@@ -1,86 +1,86 @@
 {
-  "setId": 89,
-  "date": "2026-12-15",
+  "setId": 90,
+  "date": "2026-12-16",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently top of the Premier League table, Tuesday, 15th December 2026?",
-      "options": ["Manchester City", "Brentford", "Liverpool", "Arsenal"],
-      "answer": "Arsenal",
-      "clue": "This North London club plays its home matches at the Emirates Stadium.",
-      "funFact": "They sit clear at the summit of the Premier League table heading into mid-December of the 2026–27 campaign."
+      "question": "Who is currently 3rd from top of the Premier League table, Wednesday, 16th December 2026?",
+      "options": ["Manchester City", "Brentford", "Liverpool", "Brighton & Hove Albion"],
+      "answer": "Brighton & Hove Albion",
+      "clue": "Nicknamed \"The Seagulls,\" this South Coast club plays its home matches at the Amex Stadium.",
+      "funFact": "Managed by Fabian Hürzeler, the Seagulls sit inside the UEFA Champions League places heading into the busy mid-December schedule."
     },
     {
       "id": 2,
-      "question": "Tottenham Hotspur lost last night (Monday) to which club?",
-      "options": ["Ipswich Town", "Brighton & Hove Albion", "Hull City"],
-      "answer": "Hull City",
-      "clue": "Nicknamed \"The Tigers,\" this East Yorkshire club plays its home matches at the MKM Stadium.",
-      "funFact": "The newly promoted Tigers claimed a huge scalp under the Monday night floodlights to surge into the top six."
+      "question": "Which former England and Chelsea player, Millwall manager, and Como director celebrates his birthday today (60)?",
+      "options": ["Dennis Waterman", "Denis Irwin", "Dennis the Menace", "Dennis Wise"],
+      "answer": "Dennis Wise",
+      "clue": "A combative, 5ft 6in English central midfielder affectionately nicknamed \"Wisey\" at Stamford Bridge.",
+      "funFact": "Born in Kensington, London, on 16 December 1966, he made 445 appearances for Chelsea across 11 years and captained the club to two FA Cups, a League Cup, and the UEFA Cup Winners' Cup."
     },
     {
       "id": 3,
-      "question": "Which player is Hull City’s top goalscorer this season?",
-      "options": ["Mohamed Belloumi", "Oli McBurnie"],
-      "answer": "Oli McBurnie",
-      "clue": "A Scottish striker who previously played in the Premier League for Sheffield United.",
-      "funFact": "Standing at 6ft 2in, the Scotland international forward has led Hull City's frontline with his aerial presence and physicality."
+      "question": "Which team were thrashed by Manchester City in the League Cup last night (Tuesday)?",
+      "options": ["Bristol City", "Brentford", "Millwall", "Bradford"],
+      "answer": "Bradford",
+      "clue": "A West Yorkshire club nicknamed \"The Bantams\" that plays its home matches at Valley Parade.",
+      "funFact": "The Bantams famously reached the 2013 League Cup final while playing in League Two—becoming the first fourth-tier club to reach a major Wembley cup final since 1962."
     },
     {
       "id": 4,
-      "question": "Which former England, Man Utd, West Ham, and Nottingham Forest midfielder celebrates his birthday today, 15th December (34)?",
-      "options": ["Jesse Owens", "Marcus Rashford", "Jesse Lingard"],
-      "answer": "Jesse Lingard",
-      "clue": "An English attacking midfielder famously nicknamed \"JLingz\" who celebrated goals with his trademark flute dance.",
-      "funFact": "Born in Warrington on 15 December 1992, he came through Manchester United's academy, scored in the 2016 FA Cup final, and earned 32 senior England caps."
+      "question": "What was the score in last night's match?",
+      "options": ["3-0", "5-0"],
+      "answer": "5-0",
+      "clue": "A five-goal winning margin in which the visitors failed to find the net.",
+      "funFact": "Manchester City led 2–0 at the interval before adding three more unanswered goals in the second half to cruise into the semi-finals."
     },
     {
       "id": 5,
-      "question": "Which Premier League player has the most assists so far this season (6 after 15 games)?",
-      "options": ["John McGinn", "Bruno Fernandes", "Florian Wirtz", "Declan Rice"],
-      "answer": "Declan Rice",
-      "clue": "An England international midfielder who wears the number 41 shirt for Arsenal.",
-      "funFact": "Alongside his defensive shield in midfield, his pinpoint set-piece deliveries and progressive passing have topped the league's assist charts."
+      "question": "Which player scored the opening goal last night?",
+      "options": ["Rico Lewis", "Elliot Anderson", "Nico O’Reilly"],
+      "answer": "Nico O’Reilly",
+      "clue": "A tall, versatile English midfielder whose initials are N.O..",
+      "funFact": "A graduate of Manchester City's academy, he converted his only shot of the tie to set City on their way to a dominant quarter-final victory."
     },
     {
       "id": 6,
-      "question": "Hull City moved up to 6th in the Premier League; who is their manager?",
-      "options": ["Marco Rose", "Ange Postecoglou", "Sergej Jakirović"],
-      "answer": "Sergej Jakirović",
-      "clue": "A former Bosnia and Herzegovina international midfielder whose initials are S.J..",
-      "funFact": "Born in Mostar, the Bosnian-Croatian tactician previously won league titles with Zrinjski Mostar and Dinamo Zagreb before guiding Hull City to Premier League promotion via the 2026 Championship play-offs."
+      "question": "Which Premier League keeper has kept the most clean sheets so far this season?",
+      "options": ["David Raya", "James Trafford", "Bart Verbruggen"],
+      "answer": "Bart Verbruggen",
+      "clue": "Brighton & Hove Albion's Netherlands international goalkeeper.",
+      "funFact": "The Dutch shot-stopper has been a cornerstone of Brighton's strong defensive record this campaign, including a seven-save shutout against Manchester City at the Etihad."
     },
     {
       "id": 7,
-      "question": "What squad number did Eric Cantona wear at Manchester United?",
-      "options": ["9", "10", "7"],
-      "answer": "7",
-      "clue": "The legendary single-digit Old Trafford shirt number also worn by George Best, Bryan Robson, David Beckham, and Cristiano Ronaldo.",
-      "funFact": "When permanent squad numbers were introduced in the Premier League in 1993–94, he claimed this iconic jersey and wore it with his trademark upturned collar until retiring in 1997."
+      "question": "What squad number did birthday boy Dennis Wise wear at Chelsea?",
+      "options": ["2", "8", "4", "11"],
+      "answer": "11",
+      "clue": "An odd double-digit number sitting right after ten.",
+      "funFact": "When permanent squad numbers were introduced in the Premier League in 1993–94, he claimed this jersey and wore it throughout the rest of his Stamford Bridge career."
     },
     {
       "id": 8,
-      "question": "What year did Steven Gerrard last play for Liverpool?",
-      "options": ["2018", "2020", "2015"],
-      "answer": "2015",
-      "clue": "The year right in the middle of the 2010s decade.",
-      "funFact": "He brought the curtain down on his 17-year, 710-appearance Liverpool career in May 2015 before departing for LA Galaxy."
+      "question": "What year did Jamie Carragher last play for Liverpool?",
+      "options": ["2018", "2020", "2013"],
+      "answer": "2013",
+      "clue": "The year Sir Alex Ferguson also retired from Premier League management.",
+      "funFact": "He made his 737th and final appearance for the Reds in a 1–0 home win against Queens Park Rangers on 19 May 2013 before retiring."
     },
     {
       "id": 9,
-      "question": "After 15 games, how many points do Manchester United have so far this season?",
+      "question": "After 15 games, how many points do Crystal Palace have so far this season?",
       "options": ["12", "15", "19", "11"],
       "answer": "11",
       "clue": "An odd double-digit number sitting right between ten and twelve.",
-      "funFact": "Struggling near the foot of the table, they are averaging less than a point per game after 15 Premier League fixtures."
+      "funFact": "Battling near the foot of the table, the Eagles have averaged less than a point per match across their opening 15 league fixtures."
     },
     {
       "id": 10,
-      "question": "Frank Lampard started or featured for how many different Premier League clubs during his career?",
-      "options": ["1", "2", "4", "3"],
-      "answer": "3",
-      "clue": "The odd single-digit number representing a trio of clubs—two in London and one in Manchester.",
-      "funFact": "He made 609 Premier League appearances and scored 177 goals across spells with West Ham United, Chelsea, and Manchester City."
+      "question": "Wayne Rooney started or featured for how many different Premier League clubs during his career?",
+      "options": ["1", "3", "2"],
+      "answer": "2",
+      "clue": "The even single-digit number representing a pair of clubs—one on Merseyside and one in Manchester.",
+      "funFact": "He played exclusively for Everton (across two spells) and Manchester United in the Premier League, scoring 208 goals in 491 top-flight appearances."
     }
   ]
 }
