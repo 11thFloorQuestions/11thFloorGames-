@@ -9,6 +9,11 @@
 //  - Archive list loads in batches of 5 instead of 100 requests at once
 //  - "?" rules pop-up, landing screen only
 //  - Debug switch: cluegram.html?debug=win&attempt=3&fail=4&time=92
+// v0.7: CHILL MODE. The start screen has a Timed / Chill switch (choice remembered on the device).
+//  - Chill: no 20-second floor timer and no timeout. The big clock still runs. A wrong answer still drops you to Ground Floor.
+//  - Chill keeps its own stats (key 11th_floor_cluegram_stats_chill). Timed stats are untouched (key 11th_floor_cluegram_stats).
+//  - Chill receipts show a MODE line. The stats window has Timed / Chill tabs. Rules text explains Chill.
+//  - Both modes can be played on the same day. Debug preview: cluegram.html?debug=win&mode=chill
 // v0.6.4: the first-floor message is now a callout box above the clue (was five typed lines in the floor-rule line, v0.6.3).
 //  - One line: "Solve the anagram from the clue provided". Types out once, then stays until the player taps their first letter.
 //  - First-time players only (never played and not seen before). Tap the box to show the full line at once.
@@ -48,6 +53,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Local Storage Player Stats Key
     const STATS_KEY = '11th_floor_cluegram_stats';
+    // v0.7: chill mode
+    const STATS_KEY_CHILL = '11th_floor_cluegram_stats_chill';
+    const MODE_KEY = '11th_floor_cluegram_mode';
+    let gameMode = 'timed';      // 'timed' or 'chill'
+    let statsViewMode = 'timed'; // which mode's stats the stats window is showing
 
     // v0.6.4: first-floor callout (these sit here, above the point where init() runs)
     const INTRO_KEY = '11th_floor_cluegram_intro_seen';
@@ -72,6 +82,12 @@ document.addEventListener('DOMContentLoaded', () => {
     
     const floorNumberVal = document.getElementById('floor-number-val');
     const floorRuleText = document.getElementById('floor-rule-text');
+    // v0.7: chill mode elements
+    const modeTimedBtn = document.getElementById('mode-timed-btn');
+    const modeChillBtn = document.getElementById('mode-chill-btn');
+    const modeDesc = document.getElementById('mode-desc');
+    const statsTabTimed = document.getElementById('stats-tab-timed');
+    const statsTabChill = document.getElementById('stats-tab-chill');
     const clueText = document.getElementById('clue-text');
     const targetSlotsContainer = document.getElementById('target-word-slots');
     const letterRackContainer = document.getElementById('letter-rack');
@@ -198,6 +214,7 @@ function playLiftRide(durationMs, onArrive, options) {
 
         activeGameData = getDailyDataset();
         dailyReady = resolveDailyFromQueue(activeGameData).catch(() => {}); // v0.6
+        loadSavedMode(); // v0.7
         bindEvents();
         updateStatsDisplay();
         runDebugSwitch();
@@ -217,6 +234,7 @@ function playLiftRide(durationMs, onArrive, options) {
         if (params.get('debug') !== 'win') return;
 
         debugMode = true;
+        if (params.get('mode') === 'chill') { gameMode = 'chill'; statsViewMode = 'chill'; renderModeUI(); } // v0.7
         const attempt = parseInt(params.get('attempt'), 10);
         const fail = parseInt(params.get('fail'), 10);
         const time = parseInt(params.get('time'), 10);
@@ -235,6 +253,12 @@ function playLiftRide(durationMs, onArrive, options) {
     }
 
     function bindEvents() {
+        // v0.7: mode switch on the start screen and tabs in the stats window
+        if (modeTimedBtn) modeTimedBtn.addEventListener('click', () => setMode('timed'));
+        if (modeChillBtn) modeChillBtn.addEventListener('click', () => setMode('chill'));
+        if (statsTabTimed) statsTabTimed.addEventListener('click', () => { statsViewMode = 'timed'; updateStatsDisplay(); });
+        if (statsTabChill) statsTabChill.addEventListener('click', () => { statsViewMode = 'chill'; updateStatsDisplay(); });
+
         if (startClimbBtn) startClimbBtn.addEventListener('click', startGame);
         if (startClimbBtn) startClimbBtn.addEventListener('pointerdown', () => triggerHaptic(15)); // v0.6.2
         if (backspaceBtn) backspaceBtn.addEventListener('click', handleBackspace);
@@ -244,6 +268,7 @@ function playLiftRide(durationMs, onArrive, options) {
 
         if (statsBtn) {
             statsBtn.addEventListener('click', () => {
+                statsViewMode = gameMode; // v0.7
                 updateStatsDisplay();
                 if (statsModal) statsModal.classList.remove('hidden');
                 populateVault();
@@ -252,6 +277,7 @@ function playLiftRide(durationMs, onArrive, options) {
 
         if (victoryStatsBtn) {
             victoryStatsBtn.addEventListener('click', () => {
+                statsViewMode = gameMode; // v0.7
                 updateStatsDisplay();
                 if (statsModal) statsModal.classList.remove('hidden');
                 populateVault();
@@ -558,7 +584,7 @@ function playLiftRide(durationMs, onArrive, options) {
     }
 
     async function startGame() {
-        pendingIntro = introPreview() || (!introSeen() && getStats().played === 0); // v0.6.4: first-time players only (or ?intro=1 preview)
+        pendingIntro = introPreview() || (!introSeen() && getStats('timed').played === 0 && getStats('chill').played === 0); // v0.6.4: first-time players only (or ?intro=1 preview)
         await dailyReady; // v0.6: make sure today's queued set has loaded
         if (!activeGameData || activeGameData.length === 0) {
             activeGameData = getDailyDataset();
@@ -598,6 +624,62 @@ function playLiftRide(durationMs, onArrive, options) {
             startTimer();
             loadFloor(0);
         });
+    }
+
+    // ==========================================
+    // v0.7: CHILL MODE
+    // Timed (default): 20 seconds a floor. Chill: no floor timer. In both, the big clock runs and a
+    // wrong answer drops you to Ground Floor. Each mode keeps its own stats.
+    // ==========================================
+    function statsKeyFor(mode) {
+        return mode === 'chill' ? STATS_KEY_CHILL : STATS_KEY;
+    }
+
+    function loadSavedMode() {
+        try {
+            if (localStorage.getItem(MODE_KEY) === 'chill') gameMode = 'chill';
+        } catch (e) {}
+        statsViewMode = gameMode;
+        renderModeUI();
+    }
+
+    function setMode(mode) {
+        if (mode !== 'timed' && mode !== 'chill') return;
+        if (mode !== gameMode) {
+            attemptsToday = 1;      // a different mode is a fresh climb
+            firstWrongFloor = null;
+        }
+        gameMode = mode;
+        statsViewMode = mode;
+        try { localStorage.setItem(MODE_KEY, mode); } catch (e) {}
+        triggerHaptic(15);
+        renderModeUI();
+    }
+
+    function renderModeUI() {
+        const chill = gameMode === 'chill';
+        if (modeTimedBtn) { modeTimedBtn.classList.toggle('active', !chill); modeTimedBtn.setAttribute('aria-pressed', String(!chill)); }
+        if (modeChillBtn) { modeChillBtn.classList.toggle('active', chill); modeChillBtn.setAttribute('aria-pressed', String(chill)); }
+        if (modeDesc) {
+            modeDesc.textContent = chill
+                ? 'No floor timer. The big clock still runs, and one mistake still drops you.'
+                : '20 seconds a floor. The big clock never stops.';
+        }
+        if (footerText) {
+            footerText.textContent = chill
+                ? 'CHILL: NO FLOOR TIMER. ONE MISTAKE STILL RESETS THE CLIMB.'
+                : 'ONE MISTAKE RESETS THE CLIMB TO GROUND FLOOR.';
+        }
+    }
+
+    // Chill: the floor timer bar sits still and dim, so it is clear nothing is counting down
+    function showChillBar() {
+        stopQuestionTimer();
+        const timerBar = document.getElementById('timer-bar');
+        if (timerBar) {
+            timerBar.style.width = '100%';
+            timerBar.style.backgroundColor = 'var(--surface-border-light)';
+        }
     }
 
     // v0.6.4: first-floor callout
@@ -714,7 +796,7 @@ function playLiftRide(durationMs, onArrive, options) {
         }));
 
         renderRack();
-        startQuestionTimer();
+        if (gameMode === 'chill') { showChillBar(); } else { startQuestionTimer(); } // v0.7
     }
 
     function renderRack() {
@@ -854,6 +936,8 @@ function playLiftRide(durationMs, onArrive, options) {
 
         if (victoryTimeDisplay) victoryTimeDisplay.textContent = formatTime(timeElapsedSeconds);
         if (dateDisplay) dateDisplay.textContent = getFormattedDateString();
+        const modeRow = document.getElementById('receipt-mode-row'); // v0.7: Chill receipts say so
+        if (modeRow) modeRow.style.display = gameMode === 'chill' ? '' : 'none';
 
         // v0.5: attempt line reads "on 1st attempt", "on 2nd attempt", ...
         if (badgeDisplay) badgeDisplay.textContent = `on ${ordinal(attemptsToday)} attempt`;
@@ -898,7 +982,7 @@ function playLiftRide(durationMs, onArrive, options) {
 
     // v0.5: failType is 'wrong' or 'timeout' for falls, ignored for wins
     function recordGameResult(isWin, peakFloor, failType) {
-        const stats = getStats();
+        const stats = getStats(gameMode); // v0.7: each mode has its own stats
         stats.played++;
         if (isWin) {
             stats.wins++;
@@ -920,7 +1004,7 @@ function playLiftRide(durationMs, onArrive, options) {
 
         if (!debugMode) { // v0.5: debug never touches real stats
             try {
-                localStorage.setItem(STATS_KEY, JSON.stringify(stats));
+                localStorage.setItem(statsKeyFor(gameMode), JSON.stringify(stats));
             } catch (e) {
                 console.warn('LocalStorage save blocked.');
             }
@@ -933,9 +1017,9 @@ function playLiftRide(durationMs, onArrive, options) {
         return { played: 0, wins: 0, streak: 0, bestFloor: 1, bestTimeSeconds: null, fallsByFloor: {}, totalFalls: 0 };
     }
 
-    function getStats() {
+    function getStats(mode = gameMode) {
         try {
-            const raw = localStorage.getItem(STATS_KEY);
+            const raw = localStorage.getItem(statsKeyFor(mode)); // v0.7
             if (!raw) return defaultStats();
             const merged = { ...defaultStats(), ...JSON.parse(raw) };
             if (!merged.fallsByFloor || typeof merged.fallsByFloor !== 'object') merged.fallsByFloor = {};
@@ -946,7 +1030,9 @@ function playLiftRide(durationMs, onArrive, options) {
     }
 
     function updateStatsDisplay() {
-        const stats = getStats();
+        const stats = getStats(statsViewMode); // v0.7: the tab being viewed
+        if (statsTabTimed) { statsTabTimed.classList.toggle('active', statsViewMode === 'timed'); statsTabTimed.setAttribute('aria-pressed', String(statsViewMode === 'timed')); }
+        if (statsTabChill) { statsTabChill.classList.toggle('active', statsViewMode === 'chill'); statsTabChill.setAttribute('aria-pressed', String(statsViewMode === 'chill')); }
         const playedElem = document.getElementById('stat-played');
         const winsElem = document.getElementById('stat-wins');
         const winrateElem = document.getElementById('stat-winrate');

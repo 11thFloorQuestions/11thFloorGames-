@@ -333,6 +333,41 @@
         .current-floor-display { font-family: 'Montserrat', sans-serif; font-size: 1rem; font-weight: 800; letter-spacing: 1px; }
         .floor-rule-text { font-family: 'Montserrat', sans-serif; font-size: 0.62rem; font-weight: 700; color: var(--genre-magenta); letter-spacing: 0.8px; text-transform: uppercase; }
 
+        /* v0.7: Timed / Chill switch (start screen and stats window) */
+        .mode-switch {
+            display: flex;
+            border: 1px solid var(--surface-border-light);
+            border-radius: 24px;
+            overflow: hidden;
+            background: #111111;
+        }
+        .mode-btn {
+            flex: 1;
+            min-height: 44px;
+            padding: 10px 26px;
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+        .mode-btn:active { background: #1d1d1d; }
+        .mode-btn.active { background: var(--genre-magenta); color: #ffffff; }
+        .mode-desc {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            line-height: 1.4;
+            text-align: center;
+            min-height: 2.8em;
+            max-width: 280px;
+        }
+        .stats-mode-switch { margin: 0 0 4px 0; }
+
         /* v0.6.4: first-floor callout above the clue, first-time players only */
         .intro-callout {
             display: none;
@@ -716,6 +751,12 @@
                     Solve the anagrams using the clues on every floor. One mistake and you return to Ground Floor.
                 </div>
                 
+                <div class="mode-switch" role="group" aria-label="Game mode">
+                    <button id="mode-timed-btn" class="mode-btn active" type="button" aria-pressed="true">Timed</button>
+                    <button id="mode-chill-btn" class="mode-btn" type="button" aria-pressed="false">Chill</button>
+                </div>
+                <div id="mode-desc" class="mode-desc">20 seconds a floor. The big clock never stops.</div>
+
                 <div style="display: flex; gap: 8px; margin-top: 4px;">
                     <button id="btn-landing-stats" class="pill-btn" style="padding: 10px 18px; border-radius: 24px;">STATS / ARCHIVE</button>
                     <button id="start-climb-btn" class="btn-start">Start Climb</button>
@@ -811,6 +852,10 @@
                         <span class="row-label">DATE</span>
                         <span class="row-val" id="receipt-date-display">Sat 17th Oct 2026</span>
                     </div>
+                    <div class="receipt-row" id="receipt-mode-row" style="display: none;">
+                        <span class="row-label">MODE</span>
+                        <span class="row-val">Chill</span>
+                    </div>
                     <div class="receipt-row">
                         <span class="row-label">ACCURACY</span>
                         <span id="victory-run-summary-display" class="row-val"><span style="color: var(--state-success);">10</span><span style="color: var(--text-muted);">/</span><span style="color: var(--state-success);">10</span></span>
@@ -842,6 +887,10 @@
         <div class="modal-card">
             <div class="modal-sub-header">CLUE<span style="color: #ffffff;">GRAM</span></div>
             <div class="modal-main-title">STATS & ARCHIVES</div>
+            <div class="mode-switch stats-mode-switch" role="group" aria-label="Stats for which mode">
+                <button id="stats-tab-timed" class="mode-btn active" type="button" aria-pressed="true">Timed</button>
+                <button id="stats-tab-chill" class="mode-btn" type="button" aria-pressed="false">Chill</button>
+            </div>
             <div class="stats-summary-grid">
                 <div class="stat-item"><span id="stat-played" class="stat-value">0</span><span class="stat-label">Played</span></div>
                 <div class="stat-item"><span id="stat-wins" class="stat-value magenta">0</span><span class="stat-label">Wins</span></div>
@@ -865,6 +914,7 @@
                 <p>Solve 10 anagrams from their clues to climb from the <strong>1st floor</strong> to the <strong>11th</strong>. You get 20 seconds for each.</p>
                 <p>A wrong answer or running out of time drops you to <strong>Ground Floor</strong>. Then you try again.</p>
                 <p><strong>The clock</strong> starts at your first clue and never stops, retries included.</p>
+                <p><strong>Chill mode:</strong> no 20-second timer on each floor. The clock still runs and a wrong answer still drops you to Ground Floor. Chill keeps its own stats, and its receipt says so.</p>
                 <p><strong>Accuracy:</strong> a green 10/10 means you never gave a wrong answer. If you did, the red number is the floor you first got wrong. Running out of time isn't a wrong answer.</p>
                 <p><strong>Stats</strong> are saved on this device only.</p>
             </div>
