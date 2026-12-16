@@ -9,10 +9,11 @@
 //  - Archive list loads in batches of 5 instead of 100 requests at once
 //  - "?" rules pop-up, landing screen only
 //  - Debug switch: cluegram.html?debug=win&attempt=3&fail=4&time=92
-// v0.6.3: typed message on the 1st floor, in the floor-rule line under the floor number, first-time players only
-//  (never played and not seen before). Messages roll one at a time and then the normal line returns.
-//  - Nothing about the clocks changes. Tap the line to skip. Reduced-motion players get the messages without typing.
-//  - Seen flag: 11th_floor_cluegram_intro_seen (set when the message starts). Landing screen is unchanged.
+// v0.6.4: the first-floor message is now a callout box above the clue (was five typed lines in the floor-rule line, v0.6.3).
+//  - One line: "Solve the anagram from the clue provided". Types out once, then stays until the player taps their first letter.
+//  - First-time players only (never played and not seen before). Tap the box to show the full line at once.
+//  - Preview without clearing anything: add ?intro=1 to the address. Nothing is saved in preview.
+//  - Nothing about the clocks changes. Seen flag: 11th_floor_cluegram_intro_seen (set on the first letter tap).
 // v0.6.2: Start Climb and Submit now buzz the moment they are pressed (a short tap, like Clusters).
 //  - Submit still gives its own buzz afterwards for a correct answer or a fall.
 // v0.6.1: haptics added (same patterns as the other games: tap, correct, fall, victory)
@@ -48,17 +49,12 @@ document.addEventListener('DOMContentLoaded', () => {
     // Local Storage Player Stats Key
     const STATS_KEY = '11th_floor_cluegram_stats';
 
-    // v0.6.3: typed first-floor message (these sit here, above the point where init() runs)
+    // v0.6.4: first-floor callout (these sit here, above the point where init() runs)
     const INTRO_KEY = '11th_floor_cluegram_intro_seen';
-    const INTRO_MESSAGES = [
-        'Solve the anagram from the clue',
-        'Beat the 20-second timer',
-        'The big clock never stops',
-        'Words get longer as you climb',
-        'Wrong or too slow, you fall!'
-    ];
+    const INTRO_MESSAGE = 'Solve the anagram from the clue provided';
     let introTimer = null;
     let pendingIntro = false;
+    let introActive = false;
 
     // DOM Element References
     const startScreen = document.getElementById('start-screen');
@@ -562,7 +558,7 @@ function playLiftRide(durationMs, onArrive, options) {
     }
 
     async function startGame() {
-        pendingIntro = !introSeen() && getStats().played === 0; // v0.6.3: first-time players only
+        pendingIntro = introPreview() || (!introSeen() && getStats().played === 0); // v0.6.4: first-time players only (or ?intro=1 preview)
         await dailyReady; // v0.6: make sure today's queued set has loaded
         if (!activeGameData || activeGameData.length === 0) {
             activeGameData = getDailyDataset();
@@ -604,7 +600,7 @@ function playLiftRide(durationMs, onArrive, options) {
         });
     }
 
-    // v0.6.3: typed first-floor message
+    // v0.6.4: first-floor callout
     function introSeen() {
         try { return localStorage.getItem(INTRO_KEY) === '1'; } catch (e) { return false; }
     }
@@ -613,46 +609,45 @@ function playLiftRide(durationMs, onArrive, options) {
         try { localStorage.setItem(INTRO_KEY, '1'); } catch (e) {}
     }
 
-    function restoreFloorRuleText() {
-        if (!floorRuleText) return;
-        const fd = activeGameData && activeGameData[currentFloorIndex];
-        if (fd) floorRuleText.textContent = `${fd.target.length}-letter Anagram • No mistakes!`;
+    function introPreview() {
+        try { return new URLSearchParams(window.location.search).get('intro') === '1'; } catch (e) { return false; }
     }
 
     function stopFloorIntro() {
         if (introTimer) { clearTimeout(introTimer); introTimer = null; }
-        if (floorRuleText) floorRuleText.classList.remove('typing');
+        introActive = false;
+        const box = document.getElementById('intro-callout');
+        if (box) box.style.display = 'none';
     }
 
     function startFloorIntro() {
-        if (!floorRuleText) return;
-        markIntroSeen();
+        const box = document.getElementById('intro-callout');
+        const textEl = document.getElementById('intro-callout-text');
+        if (!box || !textEl) return;
         const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        let m = 0;
+        introActive = true;
+        textEl.textContent = '';
+        box.style.display = 'block';
+        box.classList.remove('typing-done');
+        const finish = () => {
+            if (introTimer) { clearTimeout(introTimer); introTimer = null; }
+            textEl.textContent = INTRO_MESSAGE;
+            box.classList.add('typing-done');
+        };
+        box.onclick = finish; // tap the box to show the whole line at once
+        if (reduceMotion) { finish(); return; }
         let n = 0;
-        floorRuleText.classList.add('typing');
-        floorRuleText.textContent = '';
-        floorRuleText.addEventListener('click', () => { stopFloorIntro(); restoreFloorRuleText(); }, { once: true });
         const next = () => {
-            if (m >= INTRO_MESSAGES.length) { stopFloorIntro(); restoreFloorRuleText(); return; }
-            const msg = INTRO_MESSAGES[m];
-            if (reduceMotion) {
-                floorRuleText.textContent = msg;
-                m++;
-                introTimer = setTimeout(next, 2200);
-                return;
-            }
             n++;
-            floorRuleText.textContent = msg.slice(0, n);
-            if (n < msg.length) {
-                introTimer = setTimeout(next, 24);
+            textEl.textContent = INTRO_MESSAGE.slice(0, n);
+            if (n < INTRO_MESSAGE.length) {
+                introTimer = setTimeout(next, 32);
             } else {
-                n = 0;
-                m++;
-                introTimer = setTimeout(next, 1500);
+                introTimer = null;
+                box.classList.add('typing-done');
             }
         };
-        introTimer = setTimeout(next, 400);
+        introTimer = setTimeout(next, 350);
     }
 
     function prepareFloorOneHud() {
@@ -753,6 +748,10 @@ function playLiftRide(durationMs, onArrive, options) {
     function handleTileClick(tile) {
         if (tile.used || isProcessing) return;
         const currentFloor = activeGameData[currentFloorIndex];
+        if (introActive) { // v0.6.4: first letter tapped, the callout has done its job
+            if (!introPreview()) markIntroSeen();
+            stopFloorIntro();
+        }
         if (userGuess.length < currentFloor.target.length) {
             tile.used = true;
             userGuess.push(tile);
