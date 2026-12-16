@@ -34,11 +34,11 @@
 //  - Chill receipts show a MODE line. The stats window has Timed / Chill tabs. Start screen, footer and rules text explain Chill.
 //  - Both modes can be played on the same day. Debug preview: word-climb.html?debug=win&mode=chill
 //
-// v0.8.1: first-floor instruction callout (same idea as Cluegram v0.6.4), first-time players only.
+// v0.8.1: first-floor instruction callout (same idea as Cluegram v0.6.4). v0.8.2: shown at the start of EVERY climb.
 //  - A box above the 1st floor's word slots, typed out once: what counts as a word (any real English word of
 //    the floor's length, plurals fine, letters can be reused). Stays until the player taps their first letter.
-//  - First-time = no stats in either mode and the seen flag not set (11th_floor_wordclimb_intro_seen, set on the first letter tap).
-//  - Tap the box to show the text at once. Preview without saving anything: add ?intro=1 to the address.
+//  - v0.8.2: shows once per Start Climb (not again after a fall in the same climb). The seen flag and ?intro=1 preview are gone.
+//  - Tap the box to show the text at once.
 //  - Nothing about the clocks, words or stats changes.
 // ==========================================================================
 
@@ -96,7 +96,6 @@ const MODE_KEY = "11th_floor_wordclimb_mode";
 let gameMode = "timed";       // "timed" or "chill"
 
 // v0.8.1: first-floor instruction callout
-const INTRO_KEY = "11th_floor_wordclimb_intro_seen";
 const INTRO_LINES = [
     "Spell any real 5-letter English word using the wheel letters.",
     "Plurals are fine, and you can reuse letters."
@@ -206,8 +205,8 @@ function renderModeUI() {
     if (chillBtn) { chillBtn.classList.toggle("active", chill); chillBtn.setAttribute("aria-pressed", String(chill)); }
     if (modeDesc) {
         modeDesc.textContent = chill
-            ? "No floor timer. The big clock still runs, and a wrong word still drops you."
-            : "A time limit on every floor. The big clock never stops.";
+            ? "No floor timer. The big clock still runs."
+            : "A time limit on every floor.";
     }
     if (clause) {
         clause.textContent = chill
@@ -232,18 +231,6 @@ function showChillBar() {
 }
 
 // ---------- first-floor callout (v0.8.1) ----------
-
-function introSeen() {
-    try { return localStorage.getItem(INTRO_KEY) === "1"; } catch (e) { return false; }
-}
-
-function markIntroSeen() {
-    try { localStorage.setItem(INTRO_KEY, "1"); } catch (e) {}
-}
-
-function introPreview() {
-    try { return new URLSearchParams(window.location.search).get("intro") === "1"; } catch (e) { return false; }
-}
 
 function stopFloorIntro() {
     if (introTimer) { clearTimeout(introTimer); introTimer = null; }
@@ -824,7 +811,7 @@ function startClimb() {
     firstWrongFloor = null;
     usedWords = new Set();
     wheelLetters = [...initialDailyWheel];
-    pendingIntro = introPreview() || (!introSeen() && getStats("timed").played === 0 && getStats("chill").played === 0); // v0.8.1: first-time players only
+    pendingIntro = true; // v0.8.2: every climb
 
     rideToFloorOne();
 }
@@ -973,8 +960,7 @@ function renderWheel(tiles) {
         btn.addEventListener("click", () => {
             if (isTransitioning || isUsed) return;
             const reqLen = getRequiredWordLength(currentFloor);
-            if (introActive) { // v0.8.1: first letter tapped, the callout has done its job
-                if (!introPreview()) markIntroSeen();
+            if (introActive) { // first letter tapped, the callout has done its job
                 stopFloorIntro();
             }
             if (guessIds.length < reqLen) {

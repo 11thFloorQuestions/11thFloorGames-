@@ -9,6 +9,9 @@
 //  - Archive list loads in batches of 5 instead of 100 requests at once
 //  - "?" rules pop-up, landing screen only
 //  - Debug switch: cluegram.html?debug=win&attempt=3&fail=4&time=92
+// v0.7.1: the first-floor callout now shows at the start of EVERY climb (was first-time players only).
+//  - Shows once per Start Climb, not again after a fall in the same climb. Hides on the first letter tap.
+//  - The seen flag and the ?intro=1 preview are gone (no longer needed).
 // v0.7: CHILL MODE. The start screen has a Timed / Chill switch (choice remembered on the device).
 //  - Chill: no 20-second floor timer and no timeout. The big clock still runs. A wrong answer still drops you to Ground Floor.
 //  - Chill keeps its own stats (key 11th_floor_cluegram_stats_chill). Timed stats are untouched (key 11th_floor_cluegram_stats).
@@ -60,7 +63,6 @@ document.addEventListener('DOMContentLoaded', () => {
     let statsViewMode = 'timed'; // which mode's stats the stats window is showing
 
     // v0.6.4: first-floor callout (these sit here, above the point where init() runs)
-    const INTRO_KEY = '11th_floor_cluegram_intro_seen';
     const INTRO_MESSAGE = 'Solve the anagram from the clue provided';
     let introTimer = null;
     let pendingIntro = false;
@@ -584,7 +586,7 @@ function playLiftRide(durationMs, onArrive, options) {
     }
 
     async function startGame() {
-        pendingIntro = introPreview() || (!introSeen() && getStats('timed').played === 0 && getStats('chill').played === 0); // v0.6.4: first-time players only (or ?intro=1 preview)
+        pendingIntro = true; // v0.7.1: every climb
         await dailyReady; // v0.6: make sure today's queued set has loaded
         if (!activeGameData || activeGameData.length === 0) {
             activeGameData = getDailyDataset();
@@ -683,18 +685,6 @@ function playLiftRide(durationMs, onArrive, options) {
     }
 
     // v0.6.4: first-floor callout
-    function introSeen() {
-        try { return localStorage.getItem(INTRO_KEY) === '1'; } catch (e) { return false; }
-    }
-
-    function markIntroSeen() {
-        try { localStorage.setItem(INTRO_KEY, '1'); } catch (e) {}
-    }
-
-    function introPreview() {
-        try { return new URLSearchParams(window.location.search).get('intro') === '1'; } catch (e) { return false; }
-    }
-
     function stopFloorIntro() {
         if (introTimer) { clearTimeout(introTimer); introTimer = null; }
         introActive = false;
@@ -830,8 +820,7 @@ function playLiftRide(durationMs, onArrive, options) {
     function handleTileClick(tile) {
         if (tile.used || isProcessing) return;
         const currentFloor = activeGameData[currentFloorIndex];
-        if (introActive) { // v0.6.4: first letter tapped, the callout has done its job
-            if (!introPreview()) markIntroSeen();
+        if (introActive) { // first letter tapped, the callout has done its job
             stopFloorIntro();
         }
         if (userGuess.length < currentFloor.target.length) {
