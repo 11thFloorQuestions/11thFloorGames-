@@ -182,6 +182,41 @@
             box-shadow: 0 4px 25px var(--genre-blue-glow);
         }
 
+        /* v0.8: Timed / Chill switch (start screen and stats window) */
+        .mode-switch {
+            display: flex;
+            border: 1px solid var(--surface-border-light);
+            border-radius: 24px;
+            overflow: hidden;
+            background: #111111;
+        }
+        .mode-btn {
+            flex: 1;
+            min-height: 44px;
+            padding: 10px 26px;
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+        .mode-btn:active { background: #1d1d1d; }
+        .mode-btn.active { background: var(--genre-blue); color: #ffffff; }
+        .mode-desc {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            line-height: 1.4;
+            text-align: center;
+            min-height: 2.8em;
+            max-width: 280px;
+        }
+        .stats-mode-switch { margin: 0 0 4px 0; }
+
         #start-error { display: none; color: var(--state-error); font-size: 0.7rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; max-width: 320px; line-height: 1.4; }
 
         /* Gameplay Area */
@@ -528,10 +563,16 @@
 
                 <div class="landing-challenge-text">
                     <strong>CAN YOU REACH THE 11TH FLOOR?</strong><br><br>
-                    Find real English words on every floor, from 5 to 9 letters, before the timer runs out. A wrong word or an expired timer drops you to Ground Floor.
+                    Find real English words on every floor, from 5 to 9 letters, <span id="landing-timer-clause">before the timer runs out. A wrong word or an expired timer drops you to Ground Floor.</span>
                 </div>
 
                 <div id="start-error"></div>
+
+                <div class="mode-switch" role="group" aria-label="Game mode">
+                    <button id="mode-timed-btn" class="mode-btn active" type="button" aria-pressed="true">Timed</button>
+                    <button id="mode-chill-btn" class="mode-btn" type="button" aria-pressed="false">Chill</button>
+                </div>
+                <div id="mode-desc" class="mode-desc">A time limit on every floor. The big clock never stops.</div>
 
                 <div style="display: flex; gap: 8px; margin-top: 4px;">
                     <button id="btn-landing-stats" class="pill-btn" style="padding: 10px 18px; border-radius: 24px;">STATS / ARCHIVE</button>
@@ -614,6 +655,10 @@
                         <span class="row-label">DATE</span>
                         <span class="row-val" id="receipt-date-display">Sat 17th Oct 2026</span>
                     </div>
+                    <div class="receipt-row" id="receipt-mode-row" style="display: none;">
+                        <span class="row-label">MODE</span>
+                        <span class="row-val">Chill</span>
+                    </div>
                     <div class="receipt-row">
                         <span class="row-label">ACCURACY</span>
                         <span id="victory-run-summary-display" class="row-val"><span style="color: var(--state-success);">10</span><span style="color: var(--text-muted);">/</span><span style="color: var(--state-success);">10</span></span>
@@ -645,6 +690,10 @@
         <div class="modal-card">
             <div class="modal-sub-header">WORD<span style="color: #ffffff;">CLIMB</span></div>
             <div class="modal-main-title">STATS & ARCHIVES</div>
+            <div class="mode-switch stats-mode-switch" role="group" aria-label="Stats for which mode">
+                <button id="stats-tab-timed" class="mode-btn active" type="button" aria-pressed="true">Timed</button>
+                <button id="stats-tab-chill" class="mode-btn" type="button" aria-pressed="false">Chill</button>
+            </div>
             <div class="stats-summary-grid">
                 <div class="stat-item"><span id="stat-played" class="stat-value">0</span><span class="stat-label">Played</span></div>
                 <div class="stat-item"><span id="stat-wins" class="stat-value blue">0</span><span class="stat-label">Wins</span></div>
@@ -669,6 +718,7 @@
                 <p>Words get longer as you climb: <strong>5 letters</strong> on floors 1 to 3, <strong>6</strong> on floors 4 to 6, <strong>7</strong> on floors 7 and 8, <strong>8</strong> on floor 9 and <strong>9</strong> on floor 10. Every floor has its own time limit, shown by the bar.</p>
                 <p>A wrong word or running out of time drops you to <strong>Ground Floor</strong>. Then you try again.</p>
                 <p><strong>The clock</strong> starts at your first floor and never stops, retries included.</p>
+                <p><strong>Chill mode:</strong> no timer on each floor. The clock still runs and a wrong word still drops you to Ground Floor. Chill keeps its own stats, and its receipt says so.</p>
                 <p><strong>Accuracy:</strong> a green 10/10 means you never gave a wrong word. If you did, the red number is the floor you first got wrong. Running out of time isn't a wrong word.</p>
                 <p><strong>Stats</strong> are saved on this device only.</p>
             </div>

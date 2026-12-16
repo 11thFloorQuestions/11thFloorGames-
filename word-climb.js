@@ -27,6 +27,12 @@
 //  - Today's puzzle comes from the queue. Before the queue starts (or if the manifest is missing)
 //    the game uses the hardcoded RETAINERS set below, exactly as before.
 //  - The Archive list reads the manifest instead of guessing file names (old way kept as a fallback).
+//
+// v0.8: CHILL MODE (same as Cluegram v0.7). The start screen has a Timed / Chill switch (choice remembered on the device).
+//  - Chill: no floor timer and no timeout. The big clock still runs. A wrong word still drops you to Ground Floor.
+//  - Chill keeps its own stats (key 11th_floor_wordclimb_stats_chill). Timed stats are untouched (key 11th_floor_wordclimb_stats).
+//  - Chill receipts show a MODE line. The stats window has Timed / Chill tabs. Start screen, footer and rules text explain Chill.
+//  - Both modes can be played on the same day. Debug preview: word-climb.html?debug=win&mode=chill
 // ==========================================================================
 
 let currentFloor = 1;
@@ -77,10 +83,17 @@ let timeElapsedSeconds = 0;
 // Local Storage Player Stats Key
 const STATS_KEY = "11th_floor_wordclimb_stats";
 
+// v0.8: chill mode
+const STATS_KEY_CHILL = "11th_floor_wordclimb_stats_chill";
+const MODE_KEY = "11th_floor_wordclimb_mode";
+let gameMode = "timed";       // "timed" or "chill"
+let statsViewMode = "timed";  // which mode's stats the stats window is showing
+
 document.addEventListener("DOMContentLoaded", () => {
     const startScreen = document.getElementById("start-screen");
     if (startScreen) startScreen.style.display = "flex";
 
+    setupModeSwitch(); // v0.8
     setupLandingScreen();
     setupVaultModal();
     bindExtraEvents();
@@ -126,6 +139,78 @@ function getOrdinalFloorHTML(floorNum) {
 function triggerHaptic(pattern) {
     if ("vibrate" in navigator) {
         try { navigator.vibrate(pattern); } catch (e) {}
+    }
+}
+
+// ==========================================
+// v0.8: CHILL MODE
+// Timed (default): a time limit on every floor. Chill: no floor timer. In both, the big clock runs and
+// a wrong word drops you to Ground Floor. Each mode keeps its own stats.
+// ==========================================
+
+function statsKeyFor(mode) {
+    return mode === "chill" ? STATS_KEY_CHILL : STATS_KEY;
+}
+
+function setupModeSwitch() {
+    try {
+        if (localStorage.getItem(MODE_KEY) === "chill") gameMode = "chill";
+    } catch (e) {}
+    statsViewMode = gameMode;
+
+    const timedBtn = document.getElementById("mode-timed-btn");
+    const chillBtn = document.getElementById("mode-chill-btn");
+    const tabTimed = document.getElementById("stats-tab-timed");
+    const tabChill = document.getElementById("stats-tab-chill");
+    if (timedBtn) timedBtn.addEventListener("click", () => setMode("timed"));
+    if (chillBtn) chillBtn.addEventListener("click", () => setMode("chill"));
+    if (tabTimed) tabTimed.addEventListener("click", () => { statsViewMode = "timed"; updateStatsDisplay(); });
+    if (tabChill) tabChill.addEventListener("click", () => { statsViewMode = "chill"; updateStatsDisplay(); });
+    renderModeUI();
+}
+
+function setMode(mode) {
+    if (mode !== "timed" && mode !== "chill") return;
+    gameMode = mode;
+    statsViewMode = mode;
+    try { localStorage.setItem(MODE_KEY, mode); } catch (e) {}
+    triggerHaptic(15);
+    renderModeUI();
+}
+
+function renderModeUI() {
+    const chill = gameMode === "chill";
+    const timedBtn = document.getElementById("mode-timed-btn");
+    const chillBtn = document.getElementById("mode-chill-btn");
+    const modeDesc = document.getElementById("mode-desc");
+    const footerText = document.getElementById("footer-text");
+    const clause = document.getElementById("landing-timer-clause");
+    if (timedBtn) { timedBtn.classList.toggle("active", !chill); timedBtn.setAttribute("aria-pressed", String(!chill)); }
+    if (chillBtn) { chillBtn.classList.toggle("active", chill); chillBtn.setAttribute("aria-pressed", String(chill)); }
+    if (modeDesc) {
+        modeDesc.textContent = chill
+            ? "No floor timer. The big clock still runs, and a wrong word still drops you."
+            : "A time limit on every floor. The big clock never stops.";
+    }
+    if (clause) {
+        clause.textContent = chill
+            ? "without a floor timer. A wrong word still drops you to Ground Floor."
+            : "before the timer runs out. A wrong word or an expired timer drops you to Ground Floor.";
+    }
+    if (footerText) {
+        footerText.textContent = chill
+            ? "CHILL: NO FLOOR TIMER. A WRONG WORD STILL DROPS YOU TO GROUND FLOOR."
+            : "A WRONG WORD OR AN EXPIRED TIMER DROPS YOU TO GROUND FLOOR.";
+    }
+}
+
+// Chill: the floor timer bar sits still and dim, so it is clear nothing is counting down
+function showChillBar() {
+    stopFloorTimer();
+    const timerBar = document.getElementById("timer-bar");
+    if (timerBar) {
+        timerBar.style.width = "100%";
+        timerBar.style.backgroundColor = "var(--surface-border-light)";
     }
 }
 
@@ -414,6 +499,7 @@ function setupVaultModal() {
 
     if (statsBtn && vaultModal) {
         statsBtn.addEventListener("click", () => {
+            statsViewMode = gameMode; // v0.8
             updateStatsDisplay();
             vaultModal.classList.remove("hidden");
             populateVault();
@@ -437,6 +523,7 @@ function bindExtraEvents() {
 
     if (victoryStatsBtn) {
         victoryStatsBtn.addEventListener("click", () => {
+            statsViewMode = gameMode; // v0.8
             updateStatsDisplay();
             if (statsModal) statsModal.classList.remove("hidden");
             populateVault();
@@ -705,7 +792,7 @@ function setupFloor(floor) {
     renderTargetSlots(floor);
     renderWheel(wheelLetters);
     updateGuessDisplay();
-    startFloorTimer(floor);
+    if (gameMode === "chill") { showChillBar(); } else { startFloorTimer(floor); } // v0.8
 }
 
 function getRequiredWordLength(floor) {
@@ -1013,6 +1100,8 @@ function showReceipt() {
 
     if (victoryTimeDisplay) victoryTimeDisplay.textContent = formatTime(timeElapsedSeconds);
     if (dateDisplay) dateDisplay.textContent = getFormattedDateString();
+    const modeRow = document.getElementById("receipt-mode-row"); // v0.8: Chill receipts say so
+    if (modeRow) modeRow.style.display = gameMode === "chill" ? "" : "none";
 
     // v0.5: attempt line reads "on 1st attempt", "on 2nd attempt", ...
     if (badgeDisplay) badgeDisplay.textContent = `on ${ordinal(attemptsToday)} attempt`;
@@ -1063,6 +1152,7 @@ async function runDebugSwitch() {
     if (mode !== "win" && mode !== "ride" && mode !== "floor") return;
 
     debugMode = true;
+    if (params.get("mode") === "chill") { gameMode = "chill"; statsViewMode = "chill"; renderModeUI(); } // v0.8
     const attempt = parseInt(params.get("attempt"), 10);
     const fail = parseInt(params.get("fail"), 10);
     const time = parseInt(params.get("time"), 10);
@@ -1098,7 +1188,7 @@ async function runDebugSwitch() {
 
 // v0.5: failType is "wrong" or "timeout" for falls, ignored for wins
 function recordGameResult(isWin, peakFloor, failType) {
-    const stats = getStats();
+    const stats = getStats(gameMode); // v0.8: each mode has its own stats
     stats.played++;
     if (isWin) {
         stats.wins++;
@@ -1120,7 +1210,7 @@ function recordGameResult(isWin, peakFloor, failType) {
 
     if (!debugMode) { // v0.5: debug never touches real stats
         try {
-            localStorage.setItem(STATS_KEY, JSON.stringify(stats));
+            localStorage.setItem(statsKeyFor(gameMode), JSON.stringify(stats));
         } catch (e) {
             console.warn("LocalStorage save blocked.");
         }
@@ -1133,9 +1223,9 @@ function defaultStats() {
     return { played: 0, wins: 0, streak: 0, bestFloor: 1, bestTimeSeconds: null, fallsByFloor: {}, totalFalls: 0 };
 }
 
-function getStats() {
+function getStats(mode = gameMode) {
     try {
-        const raw = localStorage.getItem(STATS_KEY);
+        const raw = localStorage.getItem(statsKeyFor(mode)); // v0.8
         if (!raw) return defaultStats();
         const merged = { ...defaultStats(), ...JSON.parse(raw) };
         if (!merged.fallsByFloor || typeof merged.fallsByFloor !== "object") merged.fallsByFloor = {};
@@ -1146,7 +1236,11 @@ function getStats() {
 }
 
 function updateStatsDisplay() {
-    const stats = getStats();
+    const stats = getStats(statsViewMode); // v0.8: the tab being viewed
+    const tabTimed = document.getElementById("stats-tab-timed");
+    const tabChill = document.getElementById("stats-tab-chill");
+    if (tabTimed) { tabTimed.classList.toggle("active", statsViewMode === "timed"); tabTimed.setAttribute("aria-pressed", String(statsViewMode === "timed")); }
+    if (tabChill) { tabChill.classList.toggle("active", statsViewMode === "chill"); tabChill.setAttribute("aria-pressed", String(statsViewMode === "chill")); }
     const playedElem = document.getElementById("stat-played");
     const winsElem = document.getElementById("stat-wins");
     const winrateElem = document.getElementById("stat-winrate");
