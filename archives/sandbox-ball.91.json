@@ -1,0 +1,86 @@
+{
+  "setId": 90,
+  "date": "2026-12-16",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently 3rd from top of the Premier League table, Wednesday, 16th December 2026?",
+      "options": ["Manchester City", "Brentford", "Liverpool", "Brighton & Hove Albion"],
+      "answer": "Brighton & Hove Albion",
+      "clue": "Nicknamed \"The Seagulls,\" this South Coast club plays its home matches at the Amex Stadium.",
+      "funFact": "Managed by Fabian Hürzeler, the Seagulls sit inside the UEFA Champions League places heading into the busy mid-December schedule."
+    },
+    {
+      "id": 2,
+      "question": "Which former England and Chelsea player, Millwall manager, and Como director celebrates his birthday today (60)?",
+      "options": ["Dennis Waterman", "Denis Irwin", "Dennis the Menace", "Dennis Wise"],
+      "answer": "Dennis Wise",
+      "clue": "A combative, 5ft 6in English central midfielder affectionately nicknamed \"Wisey\" at Stamford Bridge.",
+      "funFact": "Born in Kensington, London, on 16 December 1966, he made 445 appearances for Chelsea across 11 years and captained the club to two FA Cups, a League Cup, and the UEFA Cup Winners' Cup."
+    },
+    {
+      "id": 3,
+      "question": "Which team were thrashed by Manchester City in the League Cup last night (Tuesday)?",
+      "options": ["Bristol City", "Brentford", "Millwall", "Bradford"],
+      "answer": "Bradford",
+      "clue": "A West Yorkshire club nicknamed \"The Bantams\" that plays its home matches at Valley Parade.",
+      "funFact": "The Bantams famously reached the 2013 League Cup final while playing in League Two—becoming the first fourth-tier club to reach a major Wembley cup final since 1962."
+    },
+    {
+      "id": 4,
+      "question": "What was the score in last night's match?",
+      "options": ["3-0", "5-0"],
+      "answer": "5-0",
+      "clue": "A five-goal winning margin in which the visitors failed to find the net.",
+      "funFact": "Manchester City led 2–0 at the interval before adding three more unanswered goals in the second half to cruise into the semi-finals."
+    },
+    {
+      "id": 5,
+      "question": "Which player scored the opening goal last night?",
+      "options": ["Rico Lewis", "Elliot Anderson", "Nico O’Reilly"],
+      "answer": "Nico O’Reilly",
+      "clue": "A tall, versatile English midfielder whose initials are N.O..",
+      "funFact": "A graduate of Manchester City's academy, he converted his only shot of the tie to set City on their way to a dominant quarter-final victory."
+    },
+    {
+      "id": 6,
+      "question": "Which Premier League keeper has kept the most clean sheets so far this season?",
+      "options": ["David Raya", "James Trafford", "Bart Verbruggen"],
+      "answer": "Bart Verbruggen",
+      "clue": "Brighton & Hove Albion's Netherlands international goalkeeper.",
+      "funFact": "The Dutch shot-stopper has been a cornerstone of Brighton's strong defensive record this campaign, including a seven-save shutout against Manchester City at the Etihad."
+    },
+    {
+      "id": 7,
+      "question": "What squad number did birthday boy Dennis Wise wear at Chelsea?",
+      "options": ["2", "8", "4", "11"],
+      "answer": "11",
+      "clue": "An odd double-digit number sitting right after ten.",
+      "funFact": "When permanent squad numbers were introduced in the Premier League in 1993–94, he claimed this jersey and wore it throughout the rest of his Stamford Bridge career."
+    },
+    {
+      "id": 8,
+      "question": "What year did Jamie Carragher last play for Liverpool?",
+      "options": ["2018", "2020", "2013"],
+      "answer": "2013",
+      "clue": "The year Sir Alex Ferguson also retired from Premier League management.",
+      "funFact": "He made his 737th and final appearance for the Reds in a 1–0 home win against Queens Park Rangers on 19 May 2013 before retiring."
+    },
+    {
+      "id": 9,
+      "question": "After 15 games, how many points do Crystal Palace have so far this season?",
+      "options": ["12", "15", "19", "11"],
+      "answer": "11",
+      "clue": "An odd double-digit number sitting right between ten and twelve.",
+      "funFact": "Battling near the foot of the table, the Eagles have averaged less than a point per match across their opening 15 league fixtures."
+    },
+    {
+      "id": 10,
+      "question": "Wayne Rooney started or featured for how many different Premier League clubs during his career?",
+      "options": ["1", "3", "2"],
+      "answer": "2",
+      "clue": "The even single-digit number representing a pair of clubs—one on Merseyside and one in Manchester.",
+      "funFact": "He played exclusively for Everton (across two spells) and Manchester United in the Premier League, scoring 208 goals in 491 top-flight appearances."
+    }
+  ]
+}
