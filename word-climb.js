@@ -33,6 +33,13 @@
 //  - Chill keeps its own stats (key 11th_floor_wordclimb_stats_chill). Timed stats are untouched (key 11th_floor_wordclimb_stats).
 //  - Chill receipts show a MODE line. The stats window has Timed / Chill tabs. Start screen, footer and rules text explain Chill.
 //  - Both modes can be played on the same day. Debug preview: word-climb.html?debug=win&mode=chill
+//
+// v0.8.1: first-floor instruction callout (same idea as Cluegram v0.6.4), first-time players only.
+//  - A box above the 1st floor's word slots, typed out once: what counts as a word (any real English word of
+//    the floor's length, plurals fine, letters can be reused). Stays until the player taps their first letter.
+//  - First-time = no stats in either mode and the seen flag not set (11th_floor_wordclimb_intro_seen, set on the first letter tap).
+//  - Tap the box to show the text at once. Preview without saving anything: add ?intro=1 to the address.
+//  - Nothing about the clocks, words or stats changes.
 // ==========================================================================
 
 let currentFloor = 1;
@@ -87,6 +94,16 @@ const STATS_KEY = "11th_floor_wordclimb_stats";
 const STATS_KEY_CHILL = "11th_floor_wordclimb_stats_chill";
 const MODE_KEY = "11th_floor_wordclimb_mode";
 let gameMode = "timed";       // "timed" or "chill"
+
+// v0.8.1: first-floor instruction callout
+const INTRO_KEY = "11th_floor_wordclimb_intro_seen";
+const INTRO_LINES = [
+    "Spell any real 5-letter English word using the wheel letters.",
+    "Plurals are fine, and you can reuse letters."
+];
+let introTimer = null;
+let pendingIntro = false;
+let introActive = false;
 let statsViewMode = "timed";  // which mode's stats the stats window is showing
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -212,6 +229,66 @@ function showChillBar() {
         timerBar.style.width = "100%";
         timerBar.style.backgroundColor = "var(--surface-border-light)";
     }
+}
+
+// ---------- first-floor callout (v0.8.1) ----------
+
+function introSeen() {
+    try { return localStorage.getItem(INTRO_KEY) === "1"; } catch (e) { return false; }
+}
+
+function markIntroSeen() {
+    try { localStorage.setItem(INTRO_KEY, "1"); } catch (e) {}
+}
+
+function introPreview() {
+    try { return new URLSearchParams(window.location.search).get("intro") === "1"; } catch (e) { return false; }
+}
+
+function stopFloorIntro() {
+    if (introTimer) { clearTimeout(introTimer); introTimer = null; }
+    introActive = false;
+    const box = document.getElementById("intro-callout");
+    if (box) box.style.display = "none";
+}
+
+function startFloorIntro() {
+    const box = document.getElementById("intro-callout");
+    const els = [document.getElementById("intro-callout-l1"), document.getElementById("intro-callout-l2")];
+    if (!box || !els[0] || !els[1]) return;
+    const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    introActive = true;
+    els.forEach(e => { e.textContent = ""; e.classList.remove("typing"); });
+    box.classList.remove("typing-done");
+    box.style.display = "block";
+
+    const finish = () => {
+        if (introTimer) { clearTimeout(introTimer); introTimer = null; }
+        els.forEach((e, i) => { e.textContent = INTRO_LINES[i]; e.classList.remove("typing"); });
+        box.classList.add("typing-done");
+    };
+    box.onclick = finish; // tap the box to show everything at once
+    if (reduceMotion) { finish(); return; }
+
+    let line = 0, n = 0;
+    els[0].classList.add("typing");
+    const next = () => {
+        n++;
+        els[line].textContent = INTRO_LINES[line].slice(0, n);
+        if (n < INTRO_LINES[line].length) {
+            introTimer = setTimeout(next, 26);
+        } else if (line < INTRO_LINES.length - 1) {
+            els[line].classList.remove("typing");
+            line++; n = 0;
+            els[line].classList.add("typing");
+            introTimer = setTimeout(next, 350);
+        } else {
+            introTimer = null;
+            els[line].classList.remove("typing");
+            box.classList.add("typing-done");
+        }
+    };
+    introTimer = setTimeout(next, 350);
 }
 
 // ---------- session clock ----------
@@ -747,6 +824,7 @@ function startClimb() {
     firstWrongFloor = null;
     usedWords = new Set();
     wheelLetters = [...initialDailyWheel];
+    pendingIntro = introPreview() || (!introSeen() && getStats("timed").played === 0 && getStats("chill").played === 0); // v0.8.1: first-time players only
 
     rideToFloorOne();
 }
@@ -772,6 +850,7 @@ function rideToFloorOne() {
 }
 
 function setupFloor(floor) {
+    stopFloorIntro(); // v0.8.1
     currentFloor = floor;
     guessIds = [];
     isTransitioning = false;
@@ -793,6 +872,7 @@ function setupFloor(floor) {
     renderWheel(wheelLetters);
     updateGuessDisplay();
     if (gameMode === "chill") { showChillBar(); } else { startFloorTimer(floor); } // v0.8
+    if (floor === 1 && pendingIntro) { pendingIntro = false; startFloorIntro(); } // v0.8.1: once per climb, 1st floor only
 }
 
 function getRequiredWordLength(floor) {
@@ -893,6 +973,10 @@ function renderWheel(tiles) {
         btn.addEventListener("click", () => {
             if (isTransitioning || isUsed) return;
             const reqLen = getRequiredWordLength(currentFloor);
+            if (introActive) { // v0.8.1: first letter tapped, the callout has done its job
+                if (!introPreview()) markIntroSeen();
+                stopFloorIntro();
+            }
             if (guessIds.length < reqLen) {
                 triggerHaptic(15);
                 guessIds.push(tile.id);

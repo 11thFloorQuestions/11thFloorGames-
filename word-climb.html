@@ -182,6 +182,42 @@
             box-shadow: 0 4px 25px var(--genre-blue-glow);
         }
 
+        /* v0.8.1: first-floor instruction callout, first-time players only */
+        .intro-callout {
+            display: none;
+            width: 100%;
+            box-sizing: border-box;
+            flex-shrink: 0;
+            background: rgba(59, 130, 246, 0.12);
+            border: 1px solid var(--genre-blue);
+            border-left-width: 4px;
+            border-radius: 6px;
+            padding: 10px 12px;
+            text-align: left;
+            cursor: pointer;
+            box-shadow: 0 0 16px var(--genre-blue-glow);
+        }
+        .intro-callout-line {
+            display: block;
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.3;
+            min-height: 1.3em;
+        }
+        #intro-callout-l1 { font-size: 0.92rem; font-weight: 800; color: #ffffff; }
+        #intro-callout-l2 { font-size: 0.8rem; font-weight: 600; color: #cbd5e1; margin-top: 4px; }
+        .intro-callout-line.typing::after {
+            content: '';
+            display: inline-block;
+            width: 0.5em;
+            height: 1em;
+            margin-left: 3px;
+            vertical-align: -2px;
+            background: var(--genre-blue);
+            animation: introBlink 0.9s steps(1) infinite;
+        }
+        @keyframes introBlink { 50% { opacity: 0; } }
+        @media (prefers-reduced-motion: reduce) { .intro-callout-line.typing::after { animation: none; } }
+
         /* v0.8: Timed / Chill switch (start screen and stats window) */
         .mode-switch {
             display: flex;
@@ -624,6 +660,10 @@
                 <div id="timer-bar" class="timer-bar"></div>
             </div>
             <div id="message-box"></div>
+            <div id="intro-callout" class="intro-callout" role="note" aria-label="Spell any real 5-letter English word using the wheel letters. Plurals are fine, and you can reuse letters.">
+                <span id="intro-callout-l1" class="intro-callout-line" aria-hidden="true"></span>
+                <span id="intro-callout-l2" class="intro-callout-line" aria-hidden="true"></span>
+            </div>
             <div id="target-word-slots"></div>
             <div id="guess-display"></div>
             <div id="wheel-container"></div>
