@@ -1,86 +1,86 @@
 {
-  "setId": 90,
-  "date": "2026-12-16",
+  "setId": 91,
+  "date": "2026-12-17",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently 3rd from top of the Premier League table, Wednesday, 16th December 2026?",
+      "question": "Who is currently 3rd from top of the Premier League table, Thursday, 17th December 2026?",
       "options": ["Manchester City", "Brentford", "Liverpool", "Brighton & Hove Albion"],
       "answer": "Brighton & Hove Albion",
       "clue": "Nicknamed \"The Seagulls,\" this South Coast club plays its home matches at the Amex Stadium.",
-      "funFact": "Managed by Fabian Hürzeler, the Seagulls sit inside the UEFA Champions League places heading into the busy mid-December schedule."
+      "funFact": "Managed by Fabian Hürzeler, the Seagulls sit comfortably inside the UEFA Champions League places heading into the busy mid-December schedule."
     },
     {
       "id": 2,
-      "question": "Which former England and Chelsea player, Millwall manager, and Como director celebrates his birthday today (60)?",
-      "options": ["Dennis Waterman", "Denis Irwin", "Dennis the Menace", "Dennis Wise"],
-      "answer": "Dennis Wise",
-      "clue": "A combative, 5ft 6in English central midfielder affectionately nicknamed \"Wisey\" at Stamford Bridge.",
-      "funFact": "Born in Kensington, London, on 16 December 1966, he made 445 appearances for Chelsea across 11 years and captained the club to two FA Cups, a League Cup, and the UEFA Cup Winners' Cup."
+      "question": "Which top-scoring Arsenal and Norway player celebrates his birthday today, 17th December?",
+      "options": ["Viktor Gyökeres", "Martin Ødegaard"],
+      "answer": "Martin Ødegaard",
+      "clue": "Arsenal's left-footed Norwegian club captain and playmaker.",
+      "funFact": "Born in Drammen, Norway, on 17 December 1998, he became the youngest player ever to represent Norway's senior national team at just 15 years and 253 days old before later joining Real Madrid as a teenager."
     },
     {
       "id": 3,
-      "question": "Which team were thrashed by Manchester City in the League Cup last night (Tuesday)?",
-      "options": ["Bristol City", "Brentford", "Millwall", "Bradford"],
-      "answer": "Bradford",
-      "clue": "A West Yorkshire club nicknamed \"The Bantams\" that plays its home matches at Valley Parade.",
-      "funFact": "The Bantams famously reached the 2013 League Cup final while playing in League Two—becoming the first fourth-tier club to reach a major Wembley cup final since 1962."
+      "question": "The quarter-finals of the League Cup were played last night (Wednesday); whom did Crystal Palace beat?",
+      "options": ["Bristol City", "Birmingham City", "Sunderland"],
+      "answer": "Sunderland",
+      "clue": "A North East club nicknamed \"The Black Cats\" that plays its home matches at the Stadium of Light.",
+      "funFact": "The Eagles booked their place in the semi-finals with a hard-fought knockout victory under the Wednesday night floodlights."
     },
     {
       "id": 4,
-      "question": "What was the score in last night's match?",
-      "options": ["3-0", "5-0"],
-      "answer": "5-0",
-      "clue": "A five-goal winning margin in which the visitors failed to find the net.",
-      "funFact": "Manchester City led 2–0 at the interval before adding three more unanswered goals in the second half to cruise into the semi-finals."
+      "question": "What was the score in the Crystal Palace match?",
+      "options": ["2-0", "4-0", "1-0"],
+      "answer": "1-0",
+      "clue": "The narrowest possible winning scoreline in football, with the visitors held scoreless.",
+      "funFact": "A single decisive goal and a disciplined clean sheet were enough to send the South Londoners into the last four of the competition."
     },
     {
       "id": 5,
-      "question": "Which player scored the opening goal last night?",
-      "options": ["Rico Lewis", "Elliot Anderson", "Nico O’Reilly"],
-      "answer": "Nico O’Reilly",
-      "clue": "A tall, versatile English midfielder whose initials are N.O..",
-      "funFact": "A graduate of Manchester City's academy, he converted his only shot of the tie to set City on their way to a dominant quarter-final victory."
+      "question": "Bournemouth were knocked out of the cup last night by which team?",
+      "options": ["Everton", "Newcastle United", "Liverpool"],
+      "answer": "Liverpool",
+      "clue": "The famous Merseyside club that plays its home matches at Anfield.",
+      "funFact": "Record-setting League Cup specialists, the Reds progressed past the quarter-finals to keep their silverware ambitions alive."
     },
     {
       "id": 6,
-      "question": "Which Premier League keeper has kept the most clean sheets so far this season?",
-      "options": ["David Raya", "James Trafford", "Bart Verbruggen"],
-      "answer": "Bart Verbruggen",
-      "clue": "Brighton & Hove Albion's Netherlands international goalkeeper.",
-      "funFact": "The Dutch shot-stopper has been a cornerstone of Brighton's strong defensive record this campaign, including a seven-save shutout against Manchester City at the Etihad."
+      "question": "Víctor Muñoz scored twice for Liverpool; which country is he from?",
+      "options": ["Argentina", "Portugal", "Brazil", "Spain"],
+      "answer": "Spain",
+      "clue": "He hails from the European nation known as La Roja.",
+      "funFact": "His clinical brace powered Liverpool through to the semi-finals of the competition."
     },
     {
       "id": 7,
-      "question": "What squad number did birthday boy Dennis Wise wear at Chelsea?",
-      "options": ["2", "8", "4", "11"],
-      "answer": "11",
-      "clue": "An odd double-digit number sitting right after ten.",
-      "funFact": "When permanent squad numbers were introduced in the Premier League in 1993–94, he claimed this jersey and wore it throughout the rest of his Stamford Bridge career."
+      "question": "What squad number does birthday boy Martin Ødegaard wear at Arsenal?",
+      "options": ["9", "11", "8"],
+      "answer": "8",
+      "clue": "An even single-digit midfield number sitting right between seven and nine.",
+      "funFact": "He wears this classic central midfielder's number in North London, having previously worn number 11 during his initial loan spell at the club."
     },
     {
       "id": 8,
-      "question": "What year did Jamie Carragher last play for Liverpool?",
-      "options": ["2018", "2020", "2013"],
-      "answer": "2013",
-      "clue": "The year Sir Alex Ferguson also retired from Premier League management.",
-      "funFact": "He made his 737th and final appearance for the Reds in a 1–0 home win against Queens Park Rangers on 19 May 2013 before retiring."
+      "question": "What year did Roy Keane last play for Manchester United?",
+      "options": ["2009", "2011", "2005"],
+      "answer": "2005",
+      "clue": "The year right in the middle of the 2000s decade.",
+      "funFact": "He made his 480th and final appearance for the club on 18 September 2005 in a 0–0 draw against Liverpool at Anfield, leaving the pitch injured in the 88th minute."
     },
     {
       "id": 9,
-      "question": "After 15 games, how many points do Crystal Palace have so far this season?",
-      "options": ["12", "15", "19", "11"],
-      "answer": "11",
-      "clue": "An odd double-digit number sitting right between ten and twelve.",
-      "funFact": "Battling near the foot of the table, the Eagles have averaged less than a point per match across their opening 15 league fixtures."
+      "question": "After 15 games in the Premier League this season, how many games have Arsenal lost?",
+      "options": ["3", "4", "2", "1"],
+      "answer": "1",
+      "clue": "The single-digit number representing one solitary defeat.",
+      "funFact": "Their remarkable defensive consistency has kept them firmly atop the Premier League table heading into mid-December."
     },
     {
       "id": 10,
-      "question": "Wayne Rooney started or featured for how many different Premier League clubs during his career?",
+      "question": "Mikel Arteta started or featured as a player for how many different Premier League clubs during his career?",
       "options": ["1", "3", "2"],
       "answer": "2",
-      "clue": "The even single-digit number representing a pair of clubs—one on Merseyside and one in Manchester.",
-      "funFact": "He played exclusively for Everton (across two spells) and Manchester United in the Premier League, scoring 208 goals in 491 top-flight appearances."
+      "clue": "The even single-digit number representing a pair of clubs—one on Merseyside and one in North London.",
+      "funFact": "He spent over a decade in the English top flight as a player, turning out for Everton (2005–2011) and Arsenal (2011–2016) before moving into coaching."
     }
   ]
 }
