@@ -399,7 +399,7 @@ async function shareReceipt() {
             if (!blob) return;
             const file = new File([blob], GAME_ID + '-victory.png', { type: 'image/png' });
             if (navigator.canShare && navigator.canShare({ files: [file] })) {
-                try { await navigator.share({ title: (CFG.title || 'Quiz') + ' Victory Receipt', files: [file] }); } catch (e) {}
+                try { await navigator.share({ title: (CFG.receiptTitle || CFG.title || 'Quiz') + ' Victory Receipt', files: [file] }); } catch (e) {}
             } else {
                 const a = document.createElement('a');
                 a.href = URL.createObjectURL(file);

@@ -1,15 +1,15 @@
-// Christmas Fun: Family Quiz 1. Each row: [question, right answer, wrong 1, wrong 2, wrong 3, clue for the Quizmaster].
+// Christmas Fun: For Everyone, Quiz 1. Each row: [question, right answer, wrong 1, wrong 2, wrong 3, clue for the Quizmaster].
 // Wrong 2 and wrong 3 can be "" for a 2 or 3 option question. The clue shows in Quizmaster mode only.
 // Change the settings below to rebrand. Do not remove a comma, bracket or quote or the quiz will say so.
 window.demoConfig = {
   "id": "xmas_family_01",
-  "title": "Family Quiz 1",
-  "kicker": "Christmas Fun",
+  "title": "Quiz 1",
+  "kicker": "Christmas · For Everyone",
   "sub": "A 10-question Christmas quiz for the whole family",
   "hostName": "Quizmaster",
   "accent": "#e5484d",
-  "badge": "Family",
-  "receiptTitle": "Christmas Family Quiz 1"
+  "badge": "For Everyone",
+  "receiptTitle": "Christmas Quiz 1: For Everyone"
 };
 
 window.demoQuestions = [

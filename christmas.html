@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Christmas Fun: Daily Christmas Quizzes | Eleventh Floor Games</title>
-    <meta name="description" content="A new Christmas quiz every day until New Year, one for the family and one for friends. Play solo, host it as the Quizmaster, or play as a group.">
+    <meta name="description" content="A new Christmas quiz every day until New Year: one for everyone and a tougher one for grown-ups. Play solo, host it as the Quizmaster, or play as a group.">
     <link rel="canonical" href="https://11thfloor.games/christmas.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Eleventh Floor Games">
     <meta property="og:title" content="Christmas Fun: Daily Christmas Quizzes | Eleventh Floor Games">
-    <meta property="og:description" content="A new Christmas quiz every day until New Year, one for the family and one for friends. Play solo, host it as the Quizmaster, or play as a group.">
+    <meta property="og:description" content="A new Christmas quiz every day until New Year: one for everyone and a tougher one for grown-ups. Play solo, host it as the Quizmaster, or play as a group.">
     <meta property="og:url" content="https://11thfloor.games/christmas.html">
     <meta name="twitter:card" content="summary">
 
@@ -439,7 +439,7 @@
             <div class="modal-sub-header">ELEVENTH FLOOR GAMES</div>
             <div class="modal-main-title">WHO WE ARE</div>
             <div class="modal-body">
-                <p>A new Christmas quiz every day until New Year: one for the family and one for friends. Play solo, run it as the Quizmaster, or play as a group.</p>
+                <p>A new Christmas quiz every day until New Year: one for everyone and a tougher one for grown-ups. Play solo, run it as the Quizmaster, or play as a group.</p>
                 <p>Yesterday’s quizzes stay in the archive. Nothing you do here is stored anywhere but your own device.</p>
             </div>
             <button class="btn-cta" id="btn-about-share">Share this page with a friend</button>
@@ -473,10 +473,15 @@
         (function () {
             // Christmas Fun index. Each track has a dated queue in its manifest file.
             // Game day changes at 03:00 London time, the same rule as the daily games.
+            // The id is part of the file names (xmas-family-01-data.js), so it stays as it is. The name is what players see.
             var TRACKS = [
-                { id: 'family',  name: 'Family',  manifest: 'xmas-family-manifest.json',  accent: '#e5484d' },
-                { id: 'friends', name: 'Friends', manifest: 'xmas-friends-manifest.json', accent: '#3fae7a' }
+                { id: 'family',  name: 'For Everyone',  blurb: 'the whole family',   empty: 'The first quiz for everyone is on its way.',  manifest: 'xmas-family-manifest.json',  accent: '#e5484d' },
+                { id: 'friends', name: 'For Grown-Ups', blurb: 'a tougher climb',    empty: 'The first grown-ups quiz is on its way.',     manifest: 'xmas-friends-manifest.json', accent: '#3fae7a' }
             ];
+            // Christmas Day bumper quiz. Dimmed until its page exists and the date arrives.
+            // To switch it on: put the page address in href, for example 'christmas-bumper.html'.
+            var BUMPER = { date: '2026-12-25', title: 'Christmas Day Bumper Quiz', href: '', accent: '#d4af37' };
+            var LONG_MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
             var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
             var root = document.getElementById('xmas-root');
 
@@ -507,8 +512,8 @@
                 var n = document.createElement('span'); n.className = 'hub-btn-num demo'; n.textContent = tag;
                 var f = document.createElement('span'); f.className = 'hub-btn-floor'; f.textContent = niceDate(entry.date);
                 hd.appendChild(n); hd.appendChild(f);
-                var g = document.createElement('div'); g.className = 'hub-btn-game'; g.textContent = track.name + ' Quiz ' + entry.set;
-                var t = document.createElement('div'); t.className = 'hub-btn-note'; t.textContent = '10 questions';
+                var g = document.createElement('div'); g.className = 'hub-btn-game'; g.textContent = 'Quiz ' + entry.set;
+                var t = document.createElement('div'); t.className = 'hub-btn-note'; t.textContent = '10 questions \u00b7 ' + track.blurb;
                 a.appendChild(hd); a.appendChild(g); a.appendChild(t);
                 return a;
             }
@@ -521,12 +526,33 @@
                 p.textContent = text; return p;
             }
 
+            function renderBumper(key) {
+                root.appendChild(label('CHRISTMAS DAY', false));
+                var box = document.createElement('div'); box.className = 'hub-wide-box'; root.appendChild(box);
+                var live = !!BUMPER.href && key >= BUMPER.date;
+                var el = document.createElement(live ? 'a' : 'div');
+                el.className = 'btn-hub-option demo';
+                el.style.borderColor = 'rgba(' + rgb(BUMPER.accent) + ',0.3)';
+                el.style.setProperty('--tile', BUMPER.accent);
+                if (live) { el.href = BUMPER.href; }
+                else { el.setAttribute('aria-disabled', 'true'); el.style.opacity = '0.55'; el.style.cursor = 'default'; }
+                var hd = document.createElement('div'); hd.className = 'hub-btn-header';
+                var n = document.createElement('span'); n.className = 'hub-btn-num demo'; n.textContent = live ? 'Open now' : 'Coming';
+                var f = document.createElement('span'); f.className = 'hub-btn-floor'; f.textContent = niceDate(BUMPER.date);
+                hd.appendChild(n); hd.appendChild(f);
+                var g = document.createElement('div'); g.className = 'hub-btn-game'; g.textContent = BUMPER.title;
+                var t = document.createElement('div'); t.className = 'hub-btn-note';
+                var mo = LONG_MONTHS[parseInt(BUMPER.date.slice(5, 7), 10) - 1];
+                t.textContent = live ? 'The big one' : 'Opens ' + parseInt(BUMPER.date.slice(8, 10), 10) + ' ' + mo;
+                el.appendChild(hd); el.appendChild(g); el.appendChild(t); box.appendChild(el);
+            }
+
             function renderTrack(track, m, key, first) {
                 root.appendChild(label(track.name.toUpperCase(), !first));
                 var box = document.createElement('div'); box.className = 'hub-wide-box';
                 root.appendChild(box);
                 var q = (m && Array.isArray(m.queue)) ? m.queue.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; }) : [];
-                if (!q.length) { box.appendChild(note('The first ' + track.name + ' quiz is on its way.')); return; }
+                if (!q.length) { box.appendChild(note(track.empty)); return; }
                 // Today's quiz. Before the queue starts, the first quiz is offered. After it ends, the latest one is offered again.
                 var todayIdx = -1, i;
                 for (i = 0; i < q.length; i++) { if (q[i].date === key) { todayIdx = i; break; } }
@@ -554,7 +580,8 @@
             Promise.all(TRACKS.map(load)).then(function (ms) {
                 var key = gameDayKey();
                 if (!ms[0] && !ms[1]) { root.appendChild(note('The quizzes could not load. Reload the page to try again.')); return; }
-                TRACKS.forEach(function (t, i) { renderTrack(t, ms[i], key, i === 0); });
+                renderBumper(key);
+                TRACKS.forEach(function (t, i) { renderTrack(t, ms[i], key, false); });
             });
         })();
     </script>

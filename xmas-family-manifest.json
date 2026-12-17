@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "Christmas Fun Family queue. Each entry plays on its date (game day changes at 03:00 London time). 'set' is the quiz number, which opens xmas-family-NN-data.js. Add one line per day; a quiz joins the archive the day after it plays. Dates must not repeat.",
+  "note": "Christmas Fun queue for the For Everyone quizzes (files are named family). Each entry plays on its date (game day changes at 03:00 London time). 'set' is the quiz number, which opens xmas-family-NN-data.js. Add one line per day; a quiz joins the archive the day after it plays. Dates must not repeat.",
   "queue": [
     {
       "date": "2026-12-17",
