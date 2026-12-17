@@ -1,0 +1,86 @@
+{
+  "setId": 91,
+  "date": "2026-12-17",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently 3rd from top of the Premier League table, Thursday, 17th December 2026?",
+      "options": ["Manchester City", "Brentford", "Liverpool", "Brighton & Hove Albion"],
+      "answer": "Brighton & Hove Albion",
+      "clue": "Nicknamed \"The Seagulls,\" this South Coast club plays its home matches at the Amex Stadium.",
+      "funFact": "Managed by Fabian Hürzeler, the Seagulls sit comfortably inside the UEFA Champions League places heading into the busy mid-December schedule."
+    },
+    {
+      "id": 2,
+      "question": "Which top-scoring Arsenal and Norway player celebrates his birthday today, 17th December?",
+      "options": ["Viktor Gyökeres", "Martin Ødegaard"],
+      "answer": "Martin Ødegaard",
+      "clue": "Arsenal's left-footed Norwegian club captain and playmaker.",
+      "funFact": "Born in Drammen, Norway, on 17 December 1998, he became the youngest player ever to represent Norway's senior national team at just 15 years and 253 days old before later joining Real Madrid as a teenager."
+    },
+    {
+      "id": 3,
+      "question": "The quarter-finals of the League Cup were played last night (Wednesday); whom did Crystal Palace beat?",
+      "options": ["Bristol City", "Birmingham City", "Sunderland"],
+      "answer": "Sunderland",
+      "clue": "A North East club nicknamed \"The Black Cats\" that plays its home matches at the Stadium of Light.",
+      "funFact": "The Eagles booked their place in the semi-finals with a hard-fought knockout victory under the Wednesday night floodlights."
+    },
+    {
+      "id": 4,
+      "question": "What was the score in the Crystal Palace match?",
+      "options": ["2-0", "4-0", "1-0"],
+      "answer": "1-0",
+      "clue": "The narrowest possible winning scoreline in football, with the visitors held scoreless.",
+      "funFact": "A single decisive goal and a disciplined clean sheet were enough to send the South Londoners into the last four of the competition."
+    },
+    {
+      "id": 5,
+      "question": "Bournemouth were knocked out of the cup last night by which team?",
+      "options": ["Everton", "Newcastle United", "Liverpool"],
+      "answer": "Liverpool",
+      "clue": "The famous Merseyside club that plays its home matches at Anfield.",
+      "funFact": "Record-setting League Cup specialists, the Reds progressed past the quarter-finals to keep their silverware ambitions alive."
+    },
+    {
+      "id": 6,
+      "question": "Víctor Muñoz scored twice for Liverpool; which country is he from?",
+      "options": ["Argentina", "Portugal", "Brazil", "Spain"],
+      "answer": "Spain",
+      "clue": "He hails from the European nation known as La Roja.",
+      "funFact": "His clinical brace powered Liverpool through to the semi-finals of the competition."
+    },
+    {
+      "id": 7,
+      "question": "What squad number does birthday boy Martin Ødegaard wear at Arsenal?",
+      "options": ["9", "11", "8"],
+      "answer": "8",
+      "clue": "An even single-digit midfield number sitting right between seven and nine.",
+      "funFact": "He wears this classic central midfielder's number in North London, having previously worn number 11 during his initial loan spell at the club."
+    },
+    {
+      "id": 8,
+      "question": "What year did Roy Keane last play for Manchester United?",
+      "options": ["2009", "2011", "2005"],
+      "answer": "2005",
+      "clue": "The year right in the middle of the 2000s decade.",
+      "funFact": "He made his 480th and final appearance for the club on 18 September 2005 in a 0–0 draw against Liverpool at Anfield, leaving the pitch injured in the 88th minute."
+    },
+    {
+      "id": 9,
+      "question": "After 15 games in the Premier League this season, how many games have Arsenal lost?",
+      "options": ["3", "4", "2", "1"],
+      "answer": "1",
+      "clue": "The single-digit number representing one solitary defeat.",
+      "funFact": "Their remarkable defensive consistency has kept them firmly atop the Premier League table heading into mid-December."
+    },
+    {
+      "id": 10,
+      "question": "Mikel Arteta started or featured as a player for how many different Premier League clubs during his career?",
+      "options": ["1", "3", "2"],
+      "answer": "2",
+      "clue": "The even single-digit number representing a pair of clubs—one on Merseyside and one in North London.",
+      "funFact": "He spent over a decade in the English top flight as a player, turning out for Everton (2005–2011) and Arsenal (2011–2016) before moving into coaching."
+    }
+  ]
+}
