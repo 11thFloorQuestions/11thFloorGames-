@@ -286,6 +286,10 @@
         .btn-hub-option.demo:hover { border-color: var(--tile); }
         .hub-btn-num.demo { color: var(--tile); }
 
+        /* Christmas Fun: compact tiles in the archive grid */
+        .xmas-archive .btn-hub-option { padding: 10px 6px; }
+        .xmas-archive .hub-btn-game { font-size: 0.85rem; }
+
         .hub-btn-floor {
             color: #f0f0f0;
             font-weight: 600;
@@ -471,18 +475,18 @@
     <div id="xmas-root"></div>
     <script>
         (function () {
-            // Christmas Fun index. Each track has a dated queue in its manifest file.
+            // Christmas Fun lobby. Each track has a dated queue in its manifest file.
             // Game day changes at 03:00 London time, the same rule as the daily games.
             // The id is part of the file names (xmas-family-01-data.js), so it stays as it is. The name is what players see.
             var TRACKS = [
-                { id: 'family',  name: 'For Everyone',  blurb: 'the whole family',   empty: 'The first quiz for everyone is on its way.',  manifest: 'xmas-family-manifest.json',  accent: '#e5484d' },
-                { id: 'friends', name: 'For Grown-Ups', blurb: 'a tougher climb',    empty: 'The first grown-ups quiz is on its way.',     manifest: 'xmas-friends-manifest.json', accent: '#3fae7a' }
+                { id: 'family',  name: 'For Everyone',  short: 'Everyone',   blurb: 'the whole family', empty: 'The first quiz for everyone is on its way.', manifest: 'xmas-family-manifest.json',  accent: '#e5484d' },
+                { id: 'friends', name: 'For Grown-Ups', short: 'Grown-Ups',  blurb: 'a tougher climb',  empty: 'The first grown-ups quiz is on its way.',    manifest: 'xmas-friends-manifest.json', accent: '#3fae7a' }
             ];
             // Christmas Day bumper quiz. Dimmed until its page exists and the date arrives.
             // To switch it on: put the page address in href, for example 'christmas-bumper.html'.
             var BUMPER = { date: '2026-12-25', title: 'Christmas Day Bumper Quiz', href: '', accent: '#d4af37' };
-            var LONG_MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
             var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+            var LONG_MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
             var root = document.getElementById('xmas-root');
 
             function pad2(n) { return String(n).padStart(2, '0'); }
@@ -501,74 +505,75 @@
             }
             function niceDate(key) { return parseInt(key.slice(8, 10), 10) + ' ' + MONTHS[parseInt(key.slice(5, 7), 10) - 1]; }
             function rgb(hex) { var h = hex.replace('#', ''); return [0, 2, 4].map(function (i) { return parseInt(h.substr(i, 2), 16); }).join(','); }
+            function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
 
-            function tile(track, entry, tag) {
-                var a = document.createElement('a');
-                a.className = 'btn-hub-option demo';
-                a.href = 'christmas-quiz.html?quiz=' + track.id + '-' + pad2(entry.set);
+            function label(text, spaced) { return el('div', 'hub-section-label' + (spaced ? ' spaced' : ''), text); }
+            function note(text) {
+                var p = el('p', '', text);
+                p.style.cssText = 'margin:6px 16px 0;text-align:center;font-size:.8rem;color:var(--text-muted)';
+                return p;
+            }
+            function box(cls) { var b = el('div', cls || 'hub-wide-box'); root.appendChild(b); return b; }
+            function quizHref(track, entry) { return 'christmas-quiz.html?quiz=' + track.id + '-' + pad2(entry.set); }
+
+            // A live tile: the track name in its colour, then Today and the date, then the quiz number.
+            function liveTile(track, entry, tag) {
+                var a = el('a', 'btn-hub-option demo');
+                a.href = quizHref(track, entry);
                 a.style.borderColor = 'rgba(' + rgb(track.accent) + ',0.3)';
                 a.style.setProperty('--tile', track.accent);
-                var hd = document.createElement('div'); hd.className = 'hub-btn-header';
-                var n = document.createElement('span'); n.className = 'hub-btn-num demo'; n.textContent = tag;
-                var f = document.createElement('span'); f.className = 'hub-btn-floor'; f.textContent = niceDate(entry.date);
-                hd.appendChild(n); hd.appendChild(f);
-                var g = document.createElement('div'); g.className = 'hub-btn-game'; g.textContent = 'Quiz ' + entry.set;
-                var t = document.createElement('div'); t.className = 'hub-btn-note'; t.textContent = '10 questions \u00b7 ' + track.blurb;
-                a.appendChild(hd); a.appendChild(g); a.appendChild(t);
+                var hd = el('div', 'hub-btn-header');
+                hd.appendChild(el('span', 'hub-btn-num demo', track.name));
+                hd.appendChild(el('span', 'hub-btn-floor', '\u00b7 ' + tag + ' ' + niceDate(entry.date)));
+                a.appendChild(hd);
+                a.appendChild(el('div', 'hub-btn-game', 'Quiz ' + entry.set));
+                a.appendChild(el('div', 'hub-btn-note', '10 questions \u00b7 ' + track.blurb));
                 return a;
             }
-            function label(text, spaced) {
-                var d = document.createElement('div'); d.className = 'hub-section-label' + (spaced ? ' spaced' : ''); d.textContent = text; return d;
+            // A compact archive tile.
+            function archiveTile(track, entry) {
+                var a = el('a', 'btn-hub-option demo');
+                a.href = quizHref(track, entry);
+                a.style.borderColor = 'rgba(' + rgb(track.accent) + ',0.3)';
+                a.style.setProperty('--tile', track.accent);
+                var hd = el('div', 'hub-btn-header');
+                hd.appendChild(el('span', 'hub-btn-num demo', track.short));
+                a.appendChild(hd);
+                a.appendChild(el('div', 'hub-btn-game', 'Quiz ' + entry.set));
+                a.appendChild(el('div', 'hub-btn-note', niceDate(entry.date)));
+                return a;
             }
-            function note(text) {
-                var p = document.createElement('p');
-                p.style.cssText = 'margin:6px 16px 0;text-align:center;font-size:.8rem;color:var(--text-muted)';
-                p.textContent = text; return p;
-            }
-
-            function renderBumper(key) {
-                root.appendChild(label('CHRISTMAS DAY', false));
-                var box = document.createElement('div'); box.className = 'hub-wide-box'; root.appendChild(box);
+            function bumperTile(key) {
                 var live = !!BUMPER.href && key >= BUMPER.date;
-                var el = document.createElement(live ? 'a' : 'div');
-                el.className = 'btn-hub-option demo';
-                el.style.borderColor = 'rgba(' + rgb(BUMPER.accent) + ',0.3)';
-                el.style.setProperty('--tile', BUMPER.accent);
-                if (live) { el.href = BUMPER.href; }
-                else { el.setAttribute('aria-disabled', 'true'); el.style.opacity = '0.55'; el.style.cursor = 'default'; }
-                var hd = document.createElement('div'); hd.className = 'hub-btn-header';
-                var n = document.createElement('span'); n.className = 'hub-btn-num demo'; n.textContent = live ? 'Open now' : 'Coming';
-                var f = document.createElement('span'); f.className = 'hub-btn-floor'; f.textContent = niceDate(BUMPER.date);
-                hd.appendChild(n); hd.appendChild(f);
-                var g = document.createElement('div'); g.className = 'hub-btn-game'; g.textContent = BUMPER.title;
-                var t = document.createElement('div'); t.className = 'hub-btn-note';
+                var past = key > BUMPER.date;
+                var e = el(live ? 'a' : 'div', 'btn-hub-option demo');
+                e.style.borderColor = 'rgba(' + rgb(BUMPER.accent) + ',0.3)';
+                e.style.setProperty('--tile', BUMPER.accent);
+                if (live) { e.href = BUMPER.href; }
+                else { e.setAttribute('aria-disabled', 'true'); e.style.opacity = '0.55'; e.style.cursor = 'default'; }
+                var hd = el('div', 'hub-btn-header');
+                hd.appendChild(el('span', 'hub-btn-num demo', live ? 'Open now' : 'Coming'));
+                hd.appendChild(el('span', 'hub-btn-floor', niceDate(BUMPER.date)));
+                e.appendChild(hd);
+                e.appendChild(el('div', 'hub-btn-game', BUMPER.title));
                 var mo = LONG_MONTHS[parseInt(BUMPER.date.slice(5, 7), 10) - 1];
-                t.textContent = live ? 'The big one' : 'Opens ' + parseInt(BUMPER.date.slice(8, 10), 10) + ' ' + mo;
-                el.appendChild(hd); el.appendChild(g); el.appendChild(t); box.appendChild(el);
+                e.appendChild(el('div', 'hub-btn-note', live ? 'The big one' : (past ? 'Coming soon' : 'Opens ' + parseInt(BUMPER.date.slice(8, 10), 10) + ' ' + mo)));
+                return e;
             }
 
-            function renderTrack(track, m, key, first) {
-                root.appendChild(label(track.name.toUpperCase(), !first));
-                var box = document.createElement('div'); box.className = 'hub-wide-box';
-                root.appendChild(box);
+            // Work out today's quiz for a track, and which entries belong in the archive.
+            function plan(track, m, key) {
                 var q = (m && Array.isArray(m.queue)) ? m.queue.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; }) : [];
-                if (!q.length) { box.appendChild(note(track.empty)); return; }
-                // Today's quiz. Before the queue starts, the first quiz is offered. After it ends, the latest one is offered again.
-                var todayIdx = -1, i;
-                for (i = 0; i < q.length; i++) { if (q[i].date === key) { todayIdx = i; break; } }
+                if (!q.length) return { today: null, tag: '', past: [] };
+                var idx = -1, i;
+                for (i = 0; i < q.length; i++) { if (q[i].date === key) { idx = i; break; } }
                 var tag = 'Today';
-                if (todayIdx < 0) {
-                    if (key < q[0].date) { todayIdx = 0; tag = 'First quiz'; }
-                    else { todayIdx = q.length - 1; tag = 'Latest'; }
+                if (idx < 0) {
+                    if (key < q[0].date) { idx = 0; tag = 'First quiz'; }
+                    else { idx = q.length - 1; tag = 'Latest'; }
                 }
-                box.appendChild(tile(track, q[todayIdx], tag));
-                var past = q.filter(function (e) { return e.date < key && e !== q[todayIdx]; }).reverse();
-                if (tag === 'Latest') past = q.slice(0, q.length - 1).reverse();
-                if (past.length) {
-                    root.appendChild(label(track.name.toUpperCase() + ' ARCHIVE', true));
-                    var arch = document.createElement('div'); arch.className = 'hub-wide-box'; root.appendChild(arch);
-                    past.forEach(function (e) { arch.appendChild(tile(track, e, 'Archive')); });
-                }
+                var past = (tag === 'Latest') ? q.slice(0, q.length - 1) : q.filter(function (e) { return e.date < key && e !== q[idx]; });
+                return { today: q[idx], tag: tag, past: past };
             }
 
             function load(track) {
@@ -580,8 +585,28 @@
             Promise.all(TRACKS.map(load)).then(function (ms) {
                 var key = gameDayKey();
                 if (!ms[0] && !ms[1]) { root.appendChild(note('The quizzes could not load. Reload the page to try again.')); return; }
-                renderBumper(key);
-                TRACKS.forEach(function (t, i) { renderTrack(t, ms[i], key, false); });
+                var plans = TRACKS.map(function (t, i) { return plan(t, ms[i], key); });
+
+                // 1. Today's two quizzes
+                root.appendChild(label("TODAY\u2019S QUIZZES", false));
+                var live = box();
+                TRACKS.forEach(function (t, i) {
+                    if (plans[i].today) live.appendChild(liveTile(t, plans[i].today, plans[i].tag));
+                    else live.appendChild(note(t.empty));
+                });
+
+                // 2. The Christmas Day teaser
+                root.appendChild(label('CHRISTMAS DAY', true));
+                box().appendChild(bumperTile(key));
+
+                // 3. One archive for both, newest first
+                root.appendChild(label('ARCHIVE', true));
+                var all = [];
+                TRACKS.forEach(function (t, i) { plans[i].past.forEach(function (e) { all.push({ t: t, order: i, e: e }); }); });
+                all.sort(function (a, b) { return a.e.date !== b.e.date ? (a.e.date < b.e.date ? 1 : -1) : a.order - b.order; });
+                if (!all.length) { root.appendChild(note('Each day\u2019s quizzes move here the next day.')); return; }
+                var grid = box('hub-menu-box xmas-archive');
+                all.forEach(function (x) { grid.appendChild(archiveTile(x.t, x.e)); });
             });
         })();
     </script>
