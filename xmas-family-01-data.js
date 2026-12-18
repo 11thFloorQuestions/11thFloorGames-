@@ -18,9 +18,9 @@ window.demoQuestions = [
   ["What traditional Christmas plant is famous for making people stop for a quick kiss underneath it?", "Mistletoe", "Holly", "Ivy", "", "Its name sounds like a sneaky foot injury."],
   ["In the classic Christmas dinner spread, what are \"pigs in blankets\" wrapped in?", "Streaky bacon", "Puff pastry", "Filo sheets", "Tight little aprons", "The same crispy breakfast staple you’d happily eat alongside eggs."],
   ["Which green, grumpy Dr. Seuss character famously tries to steal Christmas from the town of Whoville?", "The Grinch", "The Lorax", "Horton", "", "His heart is famously two sizes too small."],
-  ["Which legendary singer recorded the smooth 1942 Christmas classic \"White Christmas\"?", "Bing Crosby", "Frank Sinatra", "", "", "He shares his first name with a certain search engine—and a friendly Friends character’s surname."],
-  ["In Home Alone, what is the name of the young boy who gets accidentally left behind by his family at Christmas?", "Kevin", "Buzz", "Peter", "Toby", "It’s the name his mum screams right before she faints at the airport."],
+  ["Which legendary singer first recorded the smooth 1942 Christmas classic \"White Christmas\"?", "Bing Crosby", "Frank Sinatra", "", "", "He shares his first name with a certain search engine—and a friendly Friends character’s surname."],
+  ["In Home Alone, what is the name of the young boy who gets accidentally left behind by his family at Christmas?", "Kevin", "Buzz", "Peter", "Toby", "It’s the name his mum screams when she realises, mid-flight, who they’ve left behind."],
   ["How many total gifts are given across all twelve days in the song \"The Twelve Days of Christmas\" (counting every repeated day)?", "364", "78", "144", "512", "Just one short of the number of days in a normal year."],
   ["In The Nightmare Before Christmas, what is the name of the Pumpkin King who tries to take over Christmas?", "Jack Skellington", "Jack Frost", "Oogie Boogie", "Victor Van Dort", "His surname is a direct nod to his very bony appearance."],
-  ["Which real-life historical figure inspired the legend of Santa Claus?", "Saint Nicholas", "Saint Patrick", "Saint George", "Saint Valentine", "His name is shortened to \"St. Nick\" in ’Twas the Night Before Christmas."]
+  ["Which real-life historical figure inspired the legend of Santa Claus?", "Saint Nicholas", "Saint Patrick", "Saint George", "Saint Valentine", "A 4th-century bishop from what is now Turkey."]
 ];
