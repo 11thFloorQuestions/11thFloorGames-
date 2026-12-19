@@ -1,10 +1,10 @@
 {
-  "setId": 92,
-  "date": "2026-12-18",
+  "setId": 93,
+  "date": "2026-12-19",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently top of the Premier League table, Friday, 18th December 2026?",
+      "question": "Who is currently top of the Premier League table, Saturday, 19th December 2026?",
       "options": ["Manchester City", "Liverpool", "Arsenal"],
       "answer": "Arsenal",
       "clue": "This North London club plays its home matches at the Emirates Stadium.",
@@ -12,75 +12,75 @@
     },
     {
       "id": 2,
-      "question": "On this day in football history, 18th December, the first-ever Ballon d'Or was awarded in 1956; who won it?",
-      "options": ["Stanley Baldwin", "Stanley Ogden", "Stanley Blade", "Stanley Matthews"],
-      "answer": "Stanley Matthews",
-      "clue": "An iconic English winger nicknamed \"The Wizard of the Dribble,\" who famously starred in the 1953 FA Cup final.",
-      "funFact": "Playing for Blackpool at age 41, he narrowly edged out Real Madrid legend Alfredo Di Stéfano by just three points in the inaugural vote."
+      "question": "On this day in football history, 19th December 1959, Bill Shankly took charge of his first-ever match for which team?",
+      "options": ["Everton", "Manchester United", "Liverpool"],
+      "answer": "Liverpool",
+      "clue": "The famous Merseyside club that plays its home matches at Anfield.",
+      "funFact": "His managerial debut ended in a surprising 4–0 Second Division defeat at home to Cardiff City in front of 27,291 fans—yet he went on to transform the club into a European powerhouse."
     },
     {
       "id": 3,
-      "question": "On this day in football history, 18th December 2022, Argentina won the World Cup in Qatar; whom did they beat in the final?",
-      "options": ["Croatia", "Brazil", "France"],
-      "answer": "France",
-      "clue": "The defending world champions going into the tournament, known as Les Bleus.",
-      "funFact": "Widely hailed as one of the greatest finals ever played, the match ended 3–3 after extra time—featuring a Kylian Mbappé hat-trick—before Argentina won 4–2 on penalties."
+      "question": "On this day in football history, 19th December 1983, the FIFA World Cup trophy was stolen from the Brazilian Football Confederation headquarters in Rio de Janeiro. What is the trophy called?",
+      "options": ["Jules Verne Trophy", "Jules Rimet Trophy"],
+      "answer": "Jules Rimet Trophy",
+      "clue": "Named after the former FIFA president who championed the first World Cup tournament.",
+      "funFact": "Awarded permanently to Brazil after their third World Cup triumph in 1970, the trophy was stolen from its display case by thieves who overpowered the night watchman—and it has never been recovered."
     },
     {
       "id": 4,
-      "question": "Everton reached the League Cup semi-finals by beating which lower-league team last night (Thursday)?",
-      "options": ["Crawley", "Colchester", "Fleetwood"],
-      "answer": "Fleetwood",
-      "clue": "A coastal club nicknamed \"The Cod Army\" that plays its home matches at Highbury Stadium.",
-      "funFact": "Based in Lancashire, the Cod Army achieved six promotions in ten seasons between 2005 and 2014 to climb from the ninth tier into the EFL."
+      "question": "Dominic Calvert-Lewin is the top striker at which Premier League club?",
+      "options": ["Everton", "Crystal Palace", "Newcastle United", "Leeds United"],
+      "answer": "Leeds United",
+      "clue": "Nicknamed \"The Whites,\" this club plays its home matches at Elland Road.",
+      "funFact": "Known for his explosive leap and aerial prowess, he leads the frontline for the Yorkshire side in the 2026–27 Premier League campaign."
     },
     {
       "id": 5,
-      "question": "What was the score in that game?",
-      "options": ["0-2", "0-6", "0-4"],
-      "answer": "0-4",
-      "clue": "A four-goal away win in which the home side failed to score.",
-      "funFact": "The Toffees kept a comfortable clean sheet while firing four goals past their hosts to cruise into the last four."
+      "question": "Which former England and Chelsea defender celebrates his birthday today?",
+      "options": ["John Stones", "Gary Neville", "Martin Keown", "Gary Cahill"],
+      "answer": "Gary Cahill",
+      "clue": "An English centre-back who joined Chelsea from Bolton Wanderers in 2012.",
+      "funFact": "Born in Dronfield on 19 December 1985, he turns 41 today and won two Premier League titles, two FA Cups, a League Cup, the Champions League, and two Europa Leagues during his time at Stamford Bridge."
     },
     {
       "id": 6,
-      "question": "Who scored 2 goals for Everton last night (Thursday)?",
-      "options": ["James Tarkowski", "Tyrique George", "Thierno Barry"],
-      "answer": "Thierno Barry",
-      "clue": "A French forward whose initials are T.B..",
-      "funFact": "The towering striker's clinical brace spearheaded Everton's comfortable quarter-final progression."
+      "question": "Who is the Premier League's top scorer so far this season after 15 games?",
+      "options": ["Nicolas Jackson", "Dominic Calvert-Lewin", "Erling Haaland"],
+      "answer": "Erling Haaland",
+      "clue": "Manchester City's towering Scandinavian number 9.",
+      "funFact": "The prolific Norwegian striker has consistently led the Golden Boot race since arriving in England in 2022."
     },
     {
       "id": 7,
-      "question": "What squad number did David Beckham wear at Real Madrid?",
-      "options": ["22", "7", "13", "23"],
-      "answer": "23",
-      "clue": "A two-digit prime number sitting right between twenty-two and twenty-four.",
-      "funFact": "With club legend Raúl already wearing number 7, Beckham chose this squad number as a tribute to basketball icon Michael Jordan, wearing it throughout his four seasons in Spain."
+      "question": "What squad number did Thierry Henry wear at Arsenal?",
+      "options": ["22", "7", "13", "14"],
+      "answer": "14",
+      "clue": "An even double-digit number sitting right between thirteen and fifteen.",
+      "funFact": "When he arrived from Juventus in 1999, he actually wanted number 12—inspired by Marco van Basten—but because Christopher Wreh already wore it, he settled on this now-iconic number instead."
     },
     {
       "id": 8,
-      "question": "What year did Mo Salah last play for Liverpool?",
-      "options": ["2025", "2026", "2024"],
-      "answer": "2024",
-      "clue": "The year the Summer Olympic Games were held in Paris.",
-      "funFact": "Known as the \"Egyptian King,\" he cemented his status as one of the greatest players in Anfield history during his prolific spell on Merseyside."
+      "question": "What year did Cristiano Ronaldo last play for Manchester United?",
+      "options": ["2025", "2019", "2022"],
+      "answer": "2022",
+      "clue": "The year the FIFA World Cup was held in Qatar.",
+      "funFact": "His second spell at Old Trafford ended by mutual agreement in November 2022 following his explosive television interview with Piers Morgan."
     },
     {
       "id": 9,
-      "question": "After 15 games in the Premier League this season, how many games have Manchester City lost?",
-      "options": ["4", "2", "3"],
-      "answer": "3",
-      "clue": "An odd single-digit number equal to one plus two.",
-      "funFact": "Despite remaining right in the title chase near the top of the table, those three defeats have given Arsenal breathing room at the summit."
+      "question": "After 15 games in the Premier League this season, how many games have Manchester United lost?",
+      "options": ["5", "6", "7", "8"],
+      "answer": "8",
+      "clue": "An even single-digit number equal to four multiplied by two.",
+      "funFact": "Losing more than half of their opening 15 league fixtures has left them mired in a shocking battle near the foot of the table."
     },
     {
       "id": 10,
-      "question": "Danny Welbeck has started or featured as a player for how many different Premier League clubs during his career?",
-      "options": ["2", "3", "4", "6"],
-      "answer": "6",
-      "clue": "An even single-digit number representing half a dozen clubs.",
-      "funFact": "He has featured in the top flight for Manchester United, Sunderland, Arsenal, Watford, Brighton & Hove Albion, and Burnley."
+      "question": "John Stones has started or featured as a player for how many different Premier League clubs during his career?",
+      "options": ["3", "4", "2"],
+      "answer": "2",
+      "clue": "The even single-digit number representing a pair of clubs—one on Merseyside and one in Manchester.",
+      "funFact": "Having started his senior career with Barnsley in the Championship, he has played exclusively for Everton and Manchester City in the Premier League."
     }
   ]
 }
