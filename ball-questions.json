@@ -1,86 +1,86 @@
 {
-  "setId": 93,
-  "date": "2026-12-19",
+  "setId": 94,
+  "date": "2026-12-20",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently top of the Premier League table, Saturday, 19th December 2026?",
+      "question": "Who is currently top of the Premier League table, Sunday, 20th December 2026?",
       "options": ["Manchester City", "Liverpool", "Arsenal"],
       "answer": "Arsenal",
       "clue": "This North London club plays its home matches at the Emirates Stadium.",
-      "funFact": "They sit clear at the summit of the Premier League table heading into the final weekend before Christmas."
+      "funFact": "They sit clear at the summit on 34 points from 16 matches, holding a three-point lead over second-placed Manchester City."
     },
     {
       "id": 2,
-      "question": "On this day in football history, 19th December 1959, Bill Shankly took charge of his first-ever match for which team?",
-      "options": ["Everton", "Manchester United", "Liverpool"],
-      "answer": "Liverpool",
-      "clue": "The famous Merseyside club that plays its home matches at Anfield.",
-      "funFact": "His managerial debut ended in a surprising 4–0 Second Division defeat at home to Cardiff City in front of 27,291 fans—yet he went on to transform the club into a European powerhouse."
+      "question": "Which superstar France and Real Madrid player celebrates his birthday today, 20th December?",
+      "options": ["Marcus Thuram", "Hugo Ekitiké", "Kylian Mbappé"],
+      "answer": "Kylian Mbappé",
+      "clue": "Real Madrid's blistering French forward who previously starred for Monaco and Paris Saint-Germain.",
+      "funFact": "Born in Paris on 20 December 1998, he won the FIFA World Cup as a teenager in 2018 and became only the second player in history to score a hat-trick in a World Cup final in 2022."
     },
     {
       "id": 3,
-      "question": "On this day in football history, 19th December 1983, the FIFA World Cup trophy was stolen from the Brazilian Football Confederation headquarters in Rio de Janeiro. What is the trophy called?",
-      "options": ["Jules Verne Trophy", "Jules Rimet Trophy"],
-      "answer": "Jules Rimet Trophy",
-      "clue": "Named after the former FIFA president who championed the first World Cup tournament.",
-      "funFact": "Awarded permanently to Brazil after their third World Cup triumph in 1970, the trophy was stolen from its display case by thieves who overpowered the night watchman—and it has never been recovered."
+      "question": "The early Saturday game yesterday was Brentford v Newcastle; what was the score?",
+      "options": ["1-2", "2-4", "1-4"],
+      "answer": "1-4",
+      "clue": "A five-goal match in which the visitors won by a three-goal margin.",
+      "funFact": "The Magpies ran riot away from home, putting four past the Bees to climb to 25 points in the table."
     },
     {
       "id": 4,
-      "question": "Dominic Calvert-Lewin is the top striker at which Premier League club?",
-      "options": ["Everton", "Crystal Palace", "Newcastle United", "Leeds United"],
-      "answer": "Leeds United",
-      "clue": "Nicknamed \"The Whites,\" this club plays its home matches at Elland Road.",
-      "funFact": "Known for his explosive leap and aerial prowess, he leads the frontline for the Yorkshire side in the 2026–27 Premier League campaign."
+      "question": "Liverpool won at home yesterday (Saturday); whom did they beat?",
+      "options": ["Leeds United", "Coventry City", "Tottenham Hotspur"],
+      "answer": "Tottenham Hotspur",
+      "clue": "A North London club nicknamed \"Spurs.\"",
+      "funFact": "All three points at Anfield kept Liverpool firmly inside the top three on 29 points."
     },
     {
       "id": 5,
-      "question": "Which former England and Chelsea defender celebrates his birthday today?",
-      "options": ["John Stones", "Gary Neville", "Martin Keown", "Gary Cahill"],
-      "answer": "Gary Cahill",
-      "clue": "An English centre-back who joined Chelsea from Bolton Wanderers in 2012.",
-      "funFact": "Born in Dronfield on 19 December 1985, he turns 41 today and won two Premier League titles, two FA Cups, a League Cup, the Champions League, and two Europa Leagues during his time at Stamford Bridge."
+      "question": "Leeds continued their winning ways by beating Fulham yesterday (Saturday); who scored two goals for Leeds?",
+      "options": ["Daniel James", "Dominic Calvert-Lewin"],
+      "answer": "Dominic Calvert-Lewin",
+      "clue": "An English striker who formerly led the line for Everton before moving to Elland Road.",
+      "funFact": "His brace moved him onto 10 Premier League goals for the campaign, putting him second in the Golden Boot race behind Erling Haaland."
     },
     {
       "id": 6,
-      "question": "Who is the Premier League's top scorer so far this season after 15 games?",
-      "options": ["Nicolas Jackson", "Dominic Calvert-Lewin", "Erling Haaland"],
-      "answer": "Erling Haaland",
-      "clue": "Manchester City's towering Scandinavian number 9.",
-      "funFact": "The prolific Norwegian striker has consistently led the Golden Boot race since arriving in England in 2022."
+      "question": "How many goals did Erling Haaland score for City yesterday (Saturday)?",
+      "options": ["0", "1", "3", "2"],
+      "answer": "2",
+      "clue": "The even single-digit number representing a brace.",
+      "funFact": "His brace extended his commanding lead at the top of the 2026–27 Premier League scoring charts to 15 goals."
     },
     {
       "id": 7,
-      "question": "What squad number did Thierry Henry wear at Arsenal?",
-      "options": ["22", "7", "13", "14"],
-      "answer": "14",
-      "clue": "An even double-digit number sitting right between thirteen and fifteen.",
-      "funFact": "When he arrived from Juventus in 1999, he actually wanted number 12—inspired by Marco van Basten—but because Christopher Wreh already wore it, he settled on this now-iconic number instead."
+      "question": "What squad number does birthday boy Kylian Mbappé wear at Real Madrid?",
+      "options": ["8", "9", "11", "10"],
+      "answer": "10",
+      "clue": "An even double-digit number sitting right between nine and eleven.",
+      "funFact": "After wearing number 9 during his debut season at the Santiago Bernabéu, he switched to this iconic playmaker's jersey—matching the number he wears for France."
     },
     {
       "id": 8,
-      "question": "What year did Cristiano Ronaldo last play for Manchester United?",
-      "options": ["2025", "2019", "2022"],
-      "answer": "2022",
-      "clue": "The year the FIFA World Cup was held in Qatar.",
-      "funFact": "His second spell at Old Trafford ended by mutual agreement in November 2022 following his explosive television interview with Piers Morgan."
+      "question": "What year did Gareth Bale last play for Tottenham Hotspur?",
+      "options": ["2016", "2017", "2018", "2021"],
+      "answer": "2021",
+      "clue": "The year the delayed Euro 2020 tournament took place.",
+      "funFact": "He returned to North London on a season-long loan from Real Madrid for the 2020–21 campaign, scoring 16 goals in 34 appearances across all competitions."
     },
     {
       "id": 9,
-      "question": "After 15 games in the Premier League this season, how many games have Manchester United lost?",
-      "options": ["5", "6", "7", "8"],
-      "answer": "8",
-      "clue": "An even single-digit number equal to four multiplied by two.",
-      "funFact": "Losing more than half of their opening 15 league fixtures has left them mired in a shocking battle near the foot of the table."
+      "question": "Who was the Premier League's last player-manager?",
+      "options": ["Ryan Giggs", "Gianluca Vialli", "Leon Britton"],
+      "answer": "Leon Britton",
+      "clue": "A diminutive English midfielder who made over 500 appearances for Swansea City.",
+      "funFact": "He briefly took caretaker charge of Swansea City in December 2017 while still registered as a player, overseeing two matches—a 1–1 draw against Crystal Palace and a 5–0 defeat at Liverpool."
     },
     {
       "id": 10,
-      "question": "John Stones has started or featured as a player for how many different Premier League clubs during his career?",
-      "options": ["3", "4", "2"],
-      "answer": "2",
-      "clue": "The even single-digit number representing a pair of clubs—one on Merseyside and one in Manchester.",
-      "funFact": "Having started his senior career with Barnsley in the Championship, he has played exclusively for Everton and Manchester City in the Premier League."
+      "question": "Jordan Henderson has started or featured as a player for how many different Premier League clubs during his career?",
+      "options": ["2", "3", "5", "4"],
+      "answer": "4",
+      "clue": "An even single-digit number equal to two multiplied by two.",
+      "funFact": "Across more than 470 Premier League appearances, he has played in the top flight for Sunderland, Liverpool, Brentford, and Chelsea."
     }
   ]
 }
