@@ -1,86 +1,86 @@
 {
-  "setId": 91,
-  "date": "2026-12-17",
+  "setId": 92,
+  "date": "2026-12-18",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently 3rd from top of the Premier League table, Thursday, 17th December 2026?",
-      "options": ["Manchester City", "Brentford", "Liverpool", "Brighton & Hove Albion"],
-      "answer": "Brighton & Hove Albion",
-      "clue": "Nicknamed \"The Seagulls,\" this South Coast club plays its home matches at the Amex Stadium.",
-      "funFact": "Managed by Fabian Hürzeler, the Seagulls sit comfortably inside the UEFA Champions League places heading into the busy mid-December schedule."
+      "question": "Who is currently top of the Premier League table, Friday, 18th December 2026?",
+      "options": ["Manchester City", "Liverpool", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "They sit clear at the summit of the Premier League table heading into the final weekend before Christmas."
     },
     {
       "id": 2,
-      "question": "Which top-scoring Arsenal and Norway player celebrates his birthday today, 17th December?",
-      "options": ["Viktor Gyökeres", "Martin Ødegaard"],
-      "answer": "Martin Ødegaard",
-      "clue": "Arsenal's left-footed Norwegian club captain and playmaker.",
-      "funFact": "Born in Drammen, Norway, on 17 December 1998, he became the youngest player ever to represent Norway's senior national team at just 15 years and 253 days old before later joining Real Madrid as a teenager."
+      "question": "On this day in football history, 18th December, the first-ever Ballon d'Or was awarded in 1956; who won it?",
+      "options": ["Stanley Baldwin", "Stanley Ogden", "Stanley Blade", "Stanley Matthews"],
+      "answer": "Stanley Matthews",
+      "clue": "An iconic English winger nicknamed \"The Wizard of the Dribble,\" who famously starred in the 1953 FA Cup final.",
+      "funFact": "Playing for Blackpool at age 41, he narrowly edged out Real Madrid legend Alfredo Di Stéfano by just three points in the inaugural vote."
     },
     {
       "id": 3,
-      "question": "The quarter-finals of the League Cup were played last night (Wednesday); whom did Crystal Palace beat?",
-      "options": ["Bristol City", "Birmingham City", "Sunderland"],
-      "answer": "Sunderland",
-      "clue": "A North East club nicknamed \"The Black Cats\" that plays its home matches at the Stadium of Light.",
-      "funFact": "The Eagles booked their place in the semi-finals with a hard-fought knockout victory under the Wednesday night floodlights."
+      "question": "On this day in football history, 18th December 2022, Argentina won the World Cup in Qatar; whom did they beat in the final?",
+      "options": ["Croatia", "Brazil", "France"],
+      "answer": "France",
+      "clue": "The defending world champions going into the tournament, known as Les Bleus.",
+      "funFact": "Widely hailed as one of the greatest finals ever played, the match ended 3–3 after extra time—featuring a Kylian Mbappé hat-trick—before Argentina won 4–2 on penalties."
     },
     {
       "id": 4,
-      "question": "What was the score in the Crystal Palace match?",
-      "options": ["2-0", "4-0", "1-0"],
-      "answer": "1-0",
-      "clue": "The narrowest possible winning scoreline in football, with the visitors held scoreless.",
-      "funFact": "A single decisive goal and a disciplined clean sheet were enough to send the South Londoners into the last four of the competition."
+      "question": "Everton reached the League Cup semi-finals by beating which lower-league team last night (Thursday)?",
+      "options": ["Crawley", "Colchester", "Fleetwood"],
+      "answer": "Fleetwood",
+      "clue": "A coastal club nicknamed \"The Cod Army\" that plays its home matches at Highbury Stadium.",
+      "funFact": "Based in Lancashire, the Cod Army achieved six promotions in ten seasons between 2005 and 2014 to climb from the ninth tier into the EFL."
     },
     {
       "id": 5,
-      "question": "Bournemouth were knocked out of the cup last night by which team?",
-      "options": ["Everton", "Newcastle United", "Liverpool"],
-      "answer": "Liverpool",
-      "clue": "The famous Merseyside club that plays its home matches at Anfield.",
-      "funFact": "Record-setting League Cup specialists, the Reds progressed past the quarter-finals to keep their silverware ambitions alive."
+      "question": "What was the score in that game?",
+      "options": ["0-2", "0-6", "0-4"],
+      "answer": "0-4",
+      "clue": "A four-goal away win in which the home side failed to score.",
+      "funFact": "The Toffees kept a comfortable clean sheet while firing four goals past their hosts to cruise into the last four."
     },
     {
       "id": 6,
-      "question": "Víctor Muñoz scored twice for Liverpool; which country is he from?",
-      "options": ["Argentina", "Portugal", "Brazil", "Spain"],
-      "answer": "Spain",
-      "clue": "He hails from the European nation known as La Roja.",
-      "funFact": "His clinical brace powered Liverpool through to the semi-finals of the competition."
+      "question": "Who scored 2 goals for Everton last night (Thursday)?",
+      "options": ["James Tarkowski", "Tyrique George", "Thierno Barry"],
+      "answer": "Thierno Barry",
+      "clue": "A French forward whose initials are T.B..",
+      "funFact": "The towering striker's clinical brace spearheaded Everton's comfortable quarter-final progression."
     },
     {
       "id": 7,
-      "question": "What squad number does birthday boy Martin Ødegaard wear at Arsenal?",
-      "options": ["9", "11", "8"],
-      "answer": "8",
-      "clue": "An even single-digit midfield number sitting right between seven and nine.",
-      "funFact": "He wears this classic central midfielder's number in North London, having previously worn number 11 during his initial loan spell at the club."
+      "question": "What squad number did David Beckham wear at Real Madrid?",
+      "options": ["22", "7", "13", "23"],
+      "answer": "23",
+      "clue": "A two-digit prime number sitting right between twenty-two and twenty-four.",
+      "funFact": "With club legend Raúl already wearing number 7, Beckham chose this squad number as a tribute to basketball icon Michael Jordan, wearing it throughout his four seasons in Spain."
     },
     {
       "id": 8,
-      "question": "What year did Roy Keane last play for Manchester United?",
-      "options": ["2009", "2011", "2005"],
-      "answer": "2005",
-      "clue": "The year right in the middle of the 2000s decade.",
-      "funFact": "He made his 480th and final appearance for the club on 18 September 2005 in a 0–0 draw against Liverpool at Anfield, leaving the pitch injured in the 88th minute."
+      "question": "What year did Mo Salah last play for Liverpool?",
+      "options": ["2025", "2026", "2024"],
+      "answer": "2024",
+      "clue": "The year the Summer Olympic Games were held in Paris.",
+      "funFact": "Known as the \"Egyptian King,\" he cemented his status as one of the greatest players in Anfield history during his prolific spell on Merseyside."
     },
     {
       "id": 9,
-      "question": "After 15 games in the Premier League this season, how many games have Arsenal lost?",
-      "options": ["3", "4", "2", "1"],
-      "answer": "1",
-      "clue": "The single-digit number representing one solitary defeat.",
-      "funFact": "Their remarkable defensive consistency has kept them firmly atop the Premier League table heading into mid-December."
+      "question": "After 15 games in the Premier League this season, how many games have Manchester City lost?",
+      "options": ["4", "2", "3"],
+      "answer": "3",
+      "clue": "An odd single-digit number equal to one plus two.",
+      "funFact": "Despite remaining right in the title chase near the top of the table, those three defeats have given Arsenal breathing room at the summit."
     },
     {
       "id": 10,
-      "question": "Mikel Arteta started or featured as a player for how many different Premier League clubs during his career?",
-      "options": ["1", "3", "2"],
-      "answer": "2",
-      "clue": "The even single-digit number representing a pair of clubs—one on Merseyside and one in North London.",
-      "funFact": "He spent over a decade in the English top flight as a player, turning out for Everton (2005–2011) and Arsenal (2011–2016) before moving into coaching."
+      "question": "Danny Welbeck has started or featured as a player for how many different Premier League clubs during his career?",
+      "options": ["2", "3", "4", "6"],
+      "answer": "6",
+      "clue": "An even single-digit number representing half a dozen clubs.",
+      "funFact": "He has featured in the top flight for Manchester United, Sunderland, Arsenal, Watford, Brighton & Hove Albion, and Burnley."
     }
   ]
 }
