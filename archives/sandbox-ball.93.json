@@ -1,0 +1,86 @@
+{
+  "setId": 92,
+  "date": "2026-12-18",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently top of the Premier League table, Friday, 18th December 2026?",
+      "options": ["Manchester City", "Liverpool", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "They sit clear at the summit of the Premier League table heading into the final weekend before Christmas."
+    },
+    {
+      "id": 2,
+      "question": "On this day in football history, 18th December, the first-ever Ballon d'Or was awarded in 1956; who won it?",
+      "options": ["Stanley Baldwin", "Stanley Ogden", "Stanley Blade", "Stanley Matthews"],
+      "answer": "Stanley Matthews",
+      "clue": "An iconic English winger nicknamed \"The Wizard of the Dribble,\" who famously starred in the 1953 FA Cup final.",
+      "funFact": "Playing for Blackpool at age 41, he narrowly edged out Real Madrid legend Alfredo Di Stéfano by just three points in the inaugural vote."
+    },
+    {
+      "id": 3,
+      "question": "On this day in football history, 18th December 2022, Argentina won the World Cup in Qatar; whom did they beat in the final?",
+      "options": ["Croatia", "Brazil", "France"],
+      "answer": "France",
+      "clue": "The defending world champions going into the tournament, known as Les Bleus.",
+      "funFact": "Widely hailed as one of the greatest finals ever played, the match ended 3–3 after extra time—featuring a Kylian Mbappé hat-trick—before Argentina won 4–2 on penalties."
+    },
+    {
+      "id": 4,
+      "question": "Everton reached the League Cup semi-finals by beating which lower-league team last night (Thursday)?",
+      "options": ["Crawley", "Colchester", "Fleetwood"],
+      "answer": "Fleetwood",
+      "clue": "A coastal club nicknamed \"The Cod Army\" that plays its home matches at Highbury Stadium.",
+      "funFact": "Based in Lancashire, the Cod Army achieved six promotions in ten seasons between 2005 and 2014 to climb from the ninth tier into the EFL."
+    },
+    {
+      "id": 5,
+      "question": "What was the score in that game?",
+      "options": ["0-2", "0-6", "0-4"],
+      "answer": "0-4",
+      "clue": "A four-goal away win in which the home side failed to score.",
+      "funFact": "The Toffees kept a comfortable clean sheet while firing four goals past their hosts to cruise into the last four."
+    },
+    {
+      "id": 6,
+      "question": "Who scored 2 goals for Everton last night (Thursday)?",
+      "options": ["James Tarkowski", "Tyrique George", "Thierno Barry"],
+      "answer": "Thierno Barry",
+      "clue": "A French forward whose initials are T.B..",
+      "funFact": "The towering striker's clinical brace spearheaded Everton's comfortable quarter-final progression."
+    },
+    {
+      "id": 7,
+      "question": "What squad number did David Beckham wear at Real Madrid?",
+      "options": ["22", "7", "13", "23"],
+      "answer": "23",
+      "clue": "A two-digit prime number sitting right between twenty-two and twenty-four.",
+      "funFact": "With club legend Raúl already wearing number 7, Beckham chose this squad number as a tribute to basketball icon Michael Jordan, wearing it throughout his four seasons in Spain."
+    },
+    {
+      "id": 8,
+      "question": "What year did Mo Salah last play for Liverpool?",
+      "options": ["2025", "2026", "2024"],
+      "answer": "2024",
+      "clue": "The year the Summer Olympic Games were held in Paris.",
+      "funFact": "Known as the \"Egyptian King,\" he cemented his status as one of the greatest players in Anfield history during his prolific spell on Merseyside."
+    },
+    {
+      "id": 9,
+      "question": "After 15 games in the Premier League this season, how many games have Manchester City lost?",
+      "options": ["4", "2", "3"],
+      "answer": "3",
+      "clue": "An odd single-digit number equal to one plus two.",
+      "funFact": "Despite remaining right in the title chase near the top of the table, those three defeats have given Arsenal breathing room at the summit."
+    },
+    {
+      "id": 10,
+      "question": "Danny Welbeck has started or featured as a player for how many different Premier League clubs during his career?",
+      "options": ["2", "3", "4", "6"],
+      "answer": "6",
+      "clue": "An even single-digit number representing half a dozen clubs.",
+      "funFact": "He has featured in the top flight for Manchester United, Sunderland, Arsenal, Watford, Brighton & Hove Albion, and Burnley."
+    }
+  ]
+}
