@@ -1,86 +1,86 @@
 {
-  "setId": 94,
-  "date": "2026-12-20",
+  "setId": 95,
+  "date": "2026-12-21",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently top of the Premier League table, Sunday, 20th December 2026?",
-      "options": ["Manchester City", "Liverpool", "Arsenal"],
-      "answer": "Arsenal",
-      "clue": "This North London club plays its home matches at the Emirates Stadium.",
-      "funFact": "They sit clear at the summit on 34 points from 16 matches, holding a three-point lead over second-placed Manchester City."
+      "question": "Who is currently bottom of the Premier League table, Monday, 21st December 2026?",
+      "options": ["Crystal Palace", "Sunderland", "Ipswich Town", "Manchester United"],
+      "answer": "Manchester United",
+      "clue": "The 20-time English champions who play their home matches at Old Trafford.",
+      "funFact": "Sitting at the foot of the table heading into Christmas, they face the grim prospect of becoming only the fifth team in Premier League history to survive after spending December 25th in 20th place."
     },
     {
       "id": 2,
-      "question": "Which superstar France and Real Madrid player celebrates his birthday today, 20th December?",
-      "options": ["Marcus Thuram", "Hugo Ekitiké", "Kylian Mbappé"],
-      "answer": "Kylian Mbappé",
-      "clue": "Real Madrid's blistering French forward who previously starred for Monaco and Paris Saint-Germain.",
-      "funFact": "Born in Paris on 20 December 1998, he won the FIFA World Cup as a teenager in 2018 and became only the second player in history to score a hat-trick in a World Cup final in 2022."
+      "question": "Which was the last team to survive after being bottom of the Premier League at Christmas (2022/23)?",
+      "options": ["Tottenham Hotspur", "Everton", "Wolverhampton Wanderers"],
+      "answer": "Wolverhampton Wanderers",
+      "clue": "A West Midlands club nicknamed \"Wolves\" that plays its home matches at Molineux.",
+      "funFact": "They had just 10 points at Christmas in the 2022–23 campaign before rallying under Julen Lopetegui to finish 13th on 41 points."
     },
     {
       "id": 3,
-      "question": "The early Saturday game yesterday was Brentford v Newcastle; what was the score?",
-      "options": ["1-2", "2-4", "1-4"],
-      "answer": "1-4",
-      "clue": "A five-goal match in which the visitors won by a three-goal margin.",
-      "funFact": "The Magpies ran riot away from home, putting four past the Bees to climb to 25 points in the table."
+      "question": "Manchester United were beaten 3-2 yesterday (Sunday) by which team?",
+      "options": ["Manchester City", "Nottingham Forest", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "All three points in the five-goal thriller tightened the visitors' grip at the top of the Premier League table heading into Christmas."
     },
     {
       "id": 4,
-      "question": "Liverpool won at home yesterday (Saturday); whom did they beat?",
-      "options": ["Leeds United", "Coventry City", "Tottenham Hotspur"],
-      "answer": "Tottenham Hotspur",
-      "clue": "A North London club nicknamed \"Spurs.\"",
-      "funFact": "All three points at Anfield kept Liverpool firmly inside the top three on 29 points."
+      "question": "Sunderland and Crystal Palace met for the 2nd time this week yesterday (Sunday); what was the score?",
+      "options": ["1-1", "0-0", "2-2"],
+      "answer": "2-2",
+      "clue": "A four-goal stalemate in which each side scored twice.",
+      "funFact": "Following their midweek League Cup clash, the two sides could not be separated in the league and shared four goals between them."
     },
     {
       "id": 5,
-      "question": "Leeds continued their winning ways by beating Fulham yesterday (Saturday); who scored two goals for Leeds?",
-      "options": ["Daniel James", "Dominic Calvert-Lewin"],
-      "answer": "Dominic Calvert-Lewin",
-      "clue": "An English striker who formerly led the line for Everton before moving to Elland Road.",
-      "funFact": "His brace moved him onto 10 Premier League goals for the campaign, putting him second in the Golden Boot race behind Erling Haaland."
+      "question": "Diego Gómez scored 2 goals for Brighton against Ipswich yesterday (Sunday); what country is he from?",
+      "options": ["Uruguay", "Peru", "Wales", "Paraguay"],
+      "answer": "Paraguay",
+      "clue": "A landlocked South American nation whose capital city is Asunción.",
+      "funFact": "Born on 27 March 2003, the versatile midfielder represented his country at both the 2024 Paris Olympics and the 2026 FIFA World Cup before joining Brighton from Inter Miami."
     },
     {
       "id": 6,
-      "question": "How many goals did Erling Haaland score for City yesterday (Saturday)?",
-      "options": ["0", "1", "3", "2"],
-      "answer": "2",
-      "clue": "The even single-digit number representing a brace.",
-      "funFact": "His brace extended his commanding lead at the top of the 2026–27 Premier League scoring charts to 15 goals."
+      "question": "What was the score in that match, Brighton v Ipswich?",
+      "options": ["3-0", "4-0"],
+      "answer": "4-0",
+      "clue": "A four-goal victory margin in which the visitors failed to find the net.",
+      "funFact": "Brighton led 1–0 at half-time before firing three more unanswered goals in the second half to seal a commanding home win and keep another clean sheet."
     },
     {
       "id": 7,
-      "question": "What squad number does birthday boy Kylian Mbappé wear at Real Madrid?",
+      "question": "What squad number does Cole Palmer wear at Chelsea?",
       "options": ["8", "9", "11", "10"],
       "answer": "10",
       "clue": "An even double-digit number sitting right between nine and eleven.",
-      "funFact": "After wearing number 9 during his debut season at the Santiago Bernabéu, he switched to this iconic playmaker's jersey—matching the number he wears for France."
+      "funFact": "After initially starring in the number 20 shirt at Stamford Bridge, he claimed this iconic playmaker's number ahead of the 2025–26 campaign."
     },
     {
       "id": 8,
-      "question": "What year did Gareth Bale last play for Tottenham Hotspur?",
-      "options": ["2016", "2017", "2018", "2021"],
-      "answer": "2021",
-      "clue": "The year the delayed Euro 2020 tournament took place.",
-      "funFact": "He returned to North London on a season-long loan from Real Madrid for the 2020–21 campaign, scoring 16 goals in 34 appearances across all competitions."
+      "question": "What year did Didier Drogba last play for Chelsea?",
+      "options": ["2012", "2018", "2015"],
+      "answer": "2015",
+      "clue": "The year right in the middle of the 2010s decade.",
+      "funFact": "Having left in 2012 after scoring the winning penalty in the Champions League final, he returned for one final season in 2014–15 to win a fourth Premier League title before departing for MLS."
     },
     {
       "id": 9,
-      "question": "Who was the Premier League's last player-manager?",
-      "options": ["Ryan Giggs", "Gianluca Vialli", "Leon Britton"],
-      "answer": "Leon Britton",
-      "clue": "A diminutive English midfielder who made over 500 appearances for Swansea City.",
-      "funFact": "He briefly took caretaker charge of Swansea City in December 2017 while still registered as a player, overseeing two matches—a 1–1 draw against Crystal Palace and a 5–0 defeat at Liverpool."
+      "question": "Which Premier League team has the most clean sheets after 16 games so far this season?",
+      "options": ["Arsenal", "Leeds United", "Brighton & Hove Albion"],
+      "answer": "Brighton & Hove Albion",
+      "clue": "Nicknamed \"The Seagulls,\" this South Coast club plays its home matches at the Amex Stadium.",
+      "funFact": "Anchored by Dutch goalkeeper Bart Verbruggen, their disciplined back line has made them one of the toughest teams to break down in the division."
     },
     {
       "id": 10,
-      "question": "Jordan Henderson has started or featured as a player for how many different Premier League clubs during his career?",
-      "options": ["2", "3", "5", "4"],
-      "answer": "4",
-      "clue": "An even single-digit number equal to two multiplied by two.",
-      "funFact": "Across more than 470 Premier League appearances, he has played in the top flight for Sunderland, Liverpool, Brentford, and Chelsea."
+      "question": "James Milner has started or featured as a player for how many different Premier League clubs during his career?",
+      "options": ["8", "4", "5", "6"],
+      "answer": "6",
+      "clue": "An even single-digit number representing half a dozen clubs.",
+      "funFact": "Across a remarkable 658 Premier League appearances spanning from 2002 to 2026, he played for Leeds United, Newcastle United, Aston Villa, Manchester City, Liverpool, and Brighton & Hove Albion."
     }
   ]
 }
