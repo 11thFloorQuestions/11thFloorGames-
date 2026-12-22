@@ -1,0 +1,86 @@
+{
+  "setId": 96,
+  "date": "2026-12-22",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently top of the Premier League table, Tuesday, 22nd December 2026?",
+      "options": ["Manchester City", "Brighton", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "They sit six points clear at the summit heading into Christmas, having won 11 and lost just one of their opening 16 league fixtures."
+    },
+    {
+      "id": 2,
+      "question": "How many points do the current leaders of the Premier League have?",
+      "options": ["42", "32", "37"],
+      "answer": "37",
+      "clue": "A prime double-digit number sitting right between 36 and 38.",
+      "funFact": "Those points have come from 11 wins and 4 draws, giving them a comfortable cushion over second-placed Manchester City on 31 points."
+    },
+    {
+      "id": 3,
+      "question": "Chelsea lost at home last night (Monday) in the Premier League; who beat them?",
+      "options": ["Everton", "Liverpool", "Aston Villa"],
+      "answer": "Aston Villa",
+      "clue": "A West Midlands club that plays its home matches at Villa Park.",
+      "funFact": "The win lifted Unai Emery's side to 25 points, moving them above Chelsea in the Premier League standings."
+    },
+    {
+      "id": 4,
+      "question": "What was the score in that match?",
+      "options": ["0-1", "0-3", "0-2"],
+      "answer": "0-2",
+      "clue": "A two-goal away victory in which the home side failed to score.",
+      "funFact": "Both goals arrived before half-time at Stamford Bridge, with the visitors absorbing 68% home possession and keeping a clean sheet."
+    },
+    {
+      "id": 5,
+      "question": "On this day in football history, 22nd December 2020, which player surpassed Pelé’s record for the most goals for a single club by scoring his 644th goal?",
+      "options": ["Luis Suárez", "Cristiano Ronaldo", "Lionel Messi"],
+      "answer": "Lionel Messi",
+      "clue": "An Argentine eight-time Ballon d'Or winner who spent 17 senior seasons at Camp Nou.",
+      "funFact": "He broke the legendary record against Real Valladolid while playing for Barcelona, prompting sponsor Budweiser to send custom-numbered bottles of beer to every goalkeeper he had scored past."
+    },
+    {
+      "id": 6,
+      "question": "Alysson scored 2 goals for Aston Villa last night; what country is he from?",
+      "options": ["Portugal", "Ecuador", "Brazil"],
+      "answer": "Brazil",
+      "clue": "The five-time FIFA World Cup-winning South American nation known as the Seleção.",
+      "funFact": "Both of his goals at Stamford Bridge—in the 9th and 37th minutes—were assisted by Johan Manzambi."
+    },
+    {
+      "id": 7,
+      "question": "What squad number did Dwight Yorke wear during his career at Manchester United?",
+      "options": ["29", "9", "19"],
+      "answer": "19",
+      "clue": "An odd double-digit number sitting right before twenty.",
+      "funFact": "He formed a lethal strike partnership with number 9 Andy Cole, firing Manchester United to their historic 1999 treble in this shirt."
+    },
+    {
+      "id": 8,
+      "question": "What season did Jürgen Klopp last manage Liverpool?",
+      "options": ["2022/23", "2023/24"],
+      "answer": "2023/24",
+      "clue": "The campaign that concluded in May 2024.",
+      "funFact": "He capped off his nine-year Anfield reign by lifting the EFL Cup at Wembley and guiding the Reds back into the Champions League with a third-place finish."
+    },
+    {
+      "id": 9,
+      "question": "Which Premier League team has scored the fewest goals after 16 games so far this season?",
+      "options": ["Manchester United", "Newcastle United", "Sunderland"],
+      "answer": "Sunderland",
+      "clue": "A North East club nicknamed \"The Black Cats\" that plays its home matches at the Stadium of Light.",
+      "funFact": "They have found the net just 14 times across their opening 16 matches—one fewer than Fulham—leaving them in 16th place."
+    },
+    {
+      "id": 10,
+      "question": "Ben Foster has started or featured as a player for how many different Premier League clubs during his career?",
+      "options": ["8", "6", "5", "4"],
+      "answer": "4",
+      "clue": "An even single-digit number equal to two multiplied by two.",
+      "funFact": "Across 390 Premier League appearances, the English goalkeeper played top-flight football for Watford, Manchester United, Birmingham City, and West Bromwich Albion."
+    }
+  ]
+}
