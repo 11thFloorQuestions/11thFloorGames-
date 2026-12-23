@@ -1,86 +1,86 @@
 {
-  "setId": 96,
-  "date": "2026-12-22",
+  "setId": 97,
+  "date": "2026-12-23",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently top of the Premier League table, Tuesday, 22nd December 2026?",
+      "question": "Who is currently top of the Premier League table, Wednesday, 23rd December 2026?",
       "options": ["Manchester City", "Brighton", "Arsenal"],
       "answer": "Arsenal",
       "clue": "This North London club plays its home matches at the Emirates Stadium.",
-      "funFact": "They sit six points clear at the summit heading into Christmas, having won 11 and lost just one of their opening 16 league fixtures."
+      "funFact": "They sit six points clear at the summit on 37 points from 16 matches, having won 11, drawn 4, and lost just 1."
     },
     {
       "id": 2,
-      "question": "How many points do the current leaders of the Premier League have?",
-      "options": ["42", "32", "37"],
-      "answer": "37",
-      "clue": "A prime double-digit number sitting right between 36 and 38.",
-      "funFact": "Those points have come from 11 wins and 4 draws, giving them a comfortable cushion over second-placed Manchester City on 31 points."
+      "question": "Who is sitting bottom of the PL on Wednesday, 23rd December?",
+      "options": ["Crystal Palace", "Sunderland", "Ipswich Town", "Manchester United"],
+      "answer": "Manchester United",
+      "clue": "The 20-time English champions who play their home matches at Old Trafford.",
+      "funFact": "They sit at the foot of the table with 11 points from 16 games, having conceded 35 goals across 2 wins, 5 draws, and 9 defeats."
     },
     {
       "id": 3,
-      "question": "Chelsea lost at home last night (Monday) in the Premier League; who beat them?",
-      "options": ["Everton", "Liverpool", "Aston Villa"],
-      "answer": "Aston Villa",
-      "clue": "A West Midlands club that plays its home matches at Villa Park.",
-      "funFact": "The win lifted Unai Emery's side to 25 points, moving them above Chelsea in the Premier League standings."
+      "question": "Which club boasts the best goal difference (+21) and fewest goals conceded (11) in the Premier League after 16 games, despite sitting 3rd in the table?",
+      "options": ["Liverpool", "Brighton & Hove Albion"],
+      "answer": "Brighton & Hove Albion",
+      "clue": "Nicknamed \"The Seagulls,\" this South Coast club plays its home matches at the Amex Stadium.",
+      "funFact": "They have matched Manchester City's attacking tally of 32 goals scored while keeping the tightest defence in the division, sitting on 30 points."
     },
     {
       "id": 4,
-      "question": "What was the score in that match?",
-      "options": ["0-1", "0-3", "0-2"],
-      "answer": "0-2",
-      "clue": "A two-goal away victory in which the home side failed to score.",
-      "funFact": "Both goals arrived before half-time at Stamford Bridge, with the visitors absorbing 68% home possession and keeping a clean sheet."
+      "question": "Who leads the Premier League Golden Glove race with 10 clean sheets in their first 16 appearances of the 2026–27 season?",
+      "options": ["James Trafford", "David Raya", "Bart Verbruggen"],
+      "answer": "Bart Verbruggen",
+      "clue": "Brighton & Hove Albion's Netherlands international goalkeeper.",
+      "funFact": "He has kept a shutout in more than 60% of his league outings so far this campaign, anchoring the division's stingiest defence."
     },
     {
       "id": 5,
-      "question": "On this day in football history, 22nd December 2020, which player surpassed Pelé’s record for the most goals for a single club by scoring his 644th goal?",
-      "options": ["Luis Suárez", "Cristiano Ronaldo", "Lionel Messi"],
-      "answer": "Lionel Messi",
-      "clue": "An Argentine eight-time Ballon d'Or winner who spent 17 senior seasons at Camp Nou.",
-      "funFact": "He broke the legendary record against Real Valladolid while playing for Barcelona, prompting sponsor Budweiser to send custom-numbered bottles of beer to every goalkeeper he had scored past."
+      "question": "Which midfielder leads the entire Premier League in assists (7) after 16 games of the 2026/27 season?",
+      "options": ["Declan Rice", "Bruno Fernandes", "Johan Manzambi"],
+      "answer": "Johan Manzambi",
+      "clue": "A Swiss international midfielder wearing the number 44 shirt at Villa Park.",
+      "funFact": "He joined Aston Villa in the summer of 2026 from SC Freiburg—Villa's UEFA Europa League final opponents—and quickly became their chief creator."
     },
     {
       "id": 6,
-      "question": "Alysson scored 2 goals for Aston Villa last night; what country is he from?",
-      "options": ["Portugal", "Ecuador", "Brazil"],
-      "answer": "Brazil",
-      "clue": "The five-time FIFA World Cup-winning South American nation known as the Seleção.",
-      "funFact": "Both of his goals at Stamford Bridge—in the 9th and 37th minutes—were assisted by Johan Manzambi."
+      "question": "Which club surprisingly averages the most shots per match (19.13) in the PL this season?",
+      "options": ["Sunderland", "Nottingham Forest", "Manchester United"],
+      "answer": "Manchester United",
+      "clue": "Known as \"The Red Devils,\" they are the only side in the league sitting on 11 points after 16 rounds.",
+      "funFact": "Despite peppering opposition goals with nearly 20 efforts per game, their poor conversion rate and defensive lapses have left them 20th in the table."
     },
     {
       "id": 7,
-      "question": "What squad number did Dwight Yorke wear during his career at Manchester United?",
-      "options": ["29", "9", "19"],
-      "answer": "19",
-      "clue": "An odd double-digit number sitting right before twenty.",
-      "funFact": "He formed a lethal strike partnership with number 9 Andy Cole, firing Manchester United to their historic 1999 treble in this shirt."
+      "question": "What squad number does Johan Manzambi wear for Aston Villa?",
+      "options": ["33", "44"],
+      "answer": "44",
+      "clue": "An even double-digit number consisting of two identical fours.",
+      "funFact": "He took over this shirt ahead of the 2026–27 campaign after Boubacar Kamara vacated it to switch to the number 8 jersey."
     },
     {
       "id": 8,
-      "question": "What season did Jürgen Klopp last manage Liverpool?",
-      "options": ["2022/23", "2023/24"],
-      "answer": "2023/24",
-      "clue": "The campaign that concluded in May 2024.",
-      "funFact": "He capped off his nine-year Anfield reign by lifting the EFL Cup at Wembley and guiding the Reds back into the Champions League with a third-place finish."
+      "question": "What year did José Mourinho last manage in the Premier League?",
+      "options": ["2025", "2019", "2021"],
+      "answer": "2021",
+      "clue": "The year the delayed Euro 2020 tournament took place.",
+      "funFact": "His final match in the English top flight was a 2–2 draw away at Everton in April 2021 while in charge of Tottenham Hotspur—just six days before the EFL Cup final."
     },
     {
       "id": 9,
-      "question": "Which Premier League team has scored the fewest goals after 16 games so far this season?",
-      "options": ["Manchester United", "Newcastle United", "Sunderland"],
-      "answer": "Sunderland",
-      "clue": "A North East club nicknamed \"The Black Cats\" that plays its home matches at the Stadium of Light.",
-      "funFact": "They have found the net just 14 times across their opening 16 matches—one fewer than Fulham—leaving them in 16th place."
+      "question": "Which newly promoted side sits highest in the Premier League table at 9th place with 24 points after 16 matches?",
+      "options": ["Coventry City", "Ipswich Town", "Hull City"],
+      "answer": "Hull City",
+      "clue": "Nicknamed \"The Tigers,\" this East Yorkshire club plays its home matches at the MKM Stadium.",
+      "funFact": "With 6 wins, 6 draws, and only 4 defeats, they sit comfortably in the top half—eight points above Coventry City and twelve clear of Ipswich Town."
     },
     {
       "id": 10,
-      "question": "Ben Foster has started or featured as a player for how many different Premier League clubs during his career?",
-      "options": ["8", "6", "5", "4"],
-      "answer": "4",
-      "clue": "An even single-digit number equal to two multiplied by two.",
-      "funFact": "Across 390 Premier League appearances, the English goalkeeper played top-flight football for Watford, Manchester United, Birmingham City, and West Bromwich Albion."
+      "question": "Which club has picked up the most yellow cards in the Premier League after 16 matchweeks with 48 yellow cards and 0 red cards?",
+      "options": ["Manchester City", "Everton", "Hull City"],
+      "answer": "Hull City",
+      "clue": "This newly promoted East Yorkshire club plays its home matches in black and amber stripes.",
+      "funFact": "Averaging exactly three bookings per match, their aggressive pressing has made them the most cautioned side in the division—yet somehow nobody has been sent off."
     }
   ]
 }
