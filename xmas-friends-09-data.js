@@ -1,15 +1,15 @@
-// Christmas Fun: For Grown-Ups, Quiz 9. Each row: [question, right answer, wrong 1, wrong 2, wrong 3, clue for the Quizmaster].
+// Christmas Fun: The Challenge, Quiz 9. Each row: [question, right answer, wrong 1, wrong 2, wrong 3, clue for the Quizmaster].
 // Wrong 2 and wrong 3 can be "" for a 2 or 3 option question. The clue shows in Quizmaster mode only.
 // Change the settings below to rebrand. Do not remove a comma, bracket or quote or the quiz will say so.
 window.demoConfig = {
   "id": "xmas_friends_09",
-  "title": "Quiz 9",
-  "kicker": "Christmas · For Grown-Ups",
-  "sub": "A 10-question Christmas quiz for grown-ups",
+  "title": "26 December",
+  "kicker": "Christmas · The Challenge",
+  "sub": "A 10-question Christmas quiz with more of a challenge",
   "hostName": "Quizmaster",
   "accent": "#3fae7a",
-  "badge": "For Grown-Ups",
-  "receiptTitle": "Christmas Quiz 9: For Grown-Ups"
+  "badge": "The Challenge",
+  "receiptTitle": "Christmas Quiz, 26 December: The Challenge"
 };
 
 window.demoQuestions = [
