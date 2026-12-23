@@ -1,0 +1,43 @@
+// Christmas Day Bumper, For Everyone. Row: [question, right answer, wrong 1, wrong 2, wrong 3, clue].
+window.demoConfig = {
+  "id": "xmas_bumper_family",
+  "title": "Christmas Day Bumper",
+  "kicker": "Christmas · For Everyone",
+  "sub": "30 questions for the whole family",
+  "hostName": "Quizmaster",
+  "accent": "#e5484d",
+  "badge": "For Everyone",
+  "receiptTitle": "Christmas Day Bumper: For Everyone"
+};
+window.demoQuestions = [
+  ["In “Toy Story”, what kind of toy is Woody?", "A cowboy", "A robot", "A dinosaur", "", "There's a snake in his boot."],
+  ["What do you usually do with the paper hat from a cracker?", "Wear it", "Eat it", "Post it", "", "It never fits."],
+  ["Which bone do two people pull to make a wish?", "The wishbone", "The funny bone", "The shin bone", "", "Winner takes the bigger half."],
+  ["In the film “Elf”, which city does Buddy travel to in search of his dad?", "New York", "London", "Chicago", "", "So good they named it twice."],
+  ["What brings Frosty the Snowman to life?", "A magic hat", "A magic scarf", "A magic carrot", "", "Look at the top of his head."],
+  ["What do you do to a present to keep it a surprise?", "Wrap it", "Wash it", "Water it", "", "Sticky tape required."],
+  ["What do you throw at each other after a good snowfall?", "Snowballs", "Puddings", "Cushions", "", "Keep your head down."],
+  ["In the nativity story, where was the baby Jesus laid?", "In a manger", "In a cradle", "In a basket", "", "The animals usually eat from it."],
+  ["What do you sit on to slide down a snowy hill?", "A sledge", "A skateboard", "A surfboard", "", "Steering is optional, apparently."],
+  ["What might you skate on in winter?", "Ice", "Custard", "Sand", "", "Slippery stuff."],
+  ["In “The Snowman”, what does the boy do with his snowman at night?", "Goes flying", "Goes swimming", "Goes skiing", "", "Hold on tight and don't look down."],
+  ["What do you send to friends with a Christmas message inside?", "A card", "A parcel of soup", "A receipt", "", "It sits on the mantelpiece."],
+  ["Which is a traditional filling for a mince pie?", "Dried fruit and spice", "Minced beef and onion", "Chocolate and cream", "", "Despite the name, no cow required."],
+  ["What shape is a candy cane usually said to look like?", "A shepherd's crook", "A fish hook", "A walking boot", "", "Think of the people watching flocks."],
+  ["In “The Polar Express”, how do the children travel to the North Pole?", "By train", "By balloon", "By submarine", "", "All aboard!"],
+  ["What do Scrooge's visitors want him to become?", "Kinder", "Richer", "Funnier", "", "Bah, humbug no more."],
+  ["Which of these is one of Santa's reindeer?", "Vixen", "Trixie", "Sparky", "", "She shares her name with a female fox."],
+  ["What is inside a traditional snow globe, apart from the little scene?", "Liquid", "Sand", "Jelly", "", "Give it a shake."],
+  ["In “Home Alone”, what does the boy set up to stop the burglars?", "Booby traps", "A guard dog", "A police station", "", "Watch out for the paint tins."],
+  ["In “The Muppet Christmas Carol”, which Muppet plays Bob Cratchit?", "Kermit", "Fozzie", "Gonzo", "Animal", "It isn't easy being this underpaid."],
+  ["What is wrapped around a sausage to make a “pig in a blanket” in Britain?", "Bacon", "Pastry", "Cheese", "", "Crispy, salty and gone in seconds."],
+  ["In “Arthur Christmas”, what does Arthur set out to deliver?", "A missed present", "A lost reindeer", "A letter to the King", "", "One child got forgotten."],
+  ["What do you call a group of people who sing Christmas songs door to door?", "Carol singers", "Town criers", "Morris dancers", "", "Have some coins ready."],
+  ["Which part of Rudolph famously glows?", "His nose", "His tail", "His antlers", "", "Handy in fog."],
+  ["What is a gingerbread house mostly held together with?", "Icing", "Glue", "String", "", "Sweet, sticky and tempting to lick."],
+  ["Which season is Christmas in Britain?", "Winter", "Spring", "Autumn", "", "Coats on."],
+  ["In “The Nightmare Before Christmas”, what is Jack Skellington the king of?", "Pumpkins", "Turnips", "Penguins", "", "His town celebrates a different holiday."],
+  ["Which game involves acting out a film or book without speaking?", "Charades", "Bingo", "Dominoes", "", "Sounds like… no, you can't say it."],
+  ["In “Frozen”, what is the name of Anna's sister?", "Elsa", "Ariel", "Belle", "", "She can't hold it back."],
+  ["In “The Santa Clause”, what job does Scott have to take over?", "Santa", "Head elf", "Sleigh mechanic", "", "Read the small print on that card."]
+];

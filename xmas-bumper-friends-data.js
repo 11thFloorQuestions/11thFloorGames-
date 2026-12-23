@@ -1,0 +1,43 @@
+// Christmas Day Bumper, The Challenge. Row: [question, right answer, wrong 1, wrong 2, wrong 3, clue].
+window.demoConfig = {
+  "id": "xmas_bumper_friends",
+  "title": "Christmas Day Bumper",
+  "kicker": "Christmas · The Challenge",
+  "sub": "30 tougher questions",
+  "hostName": "Quizmaster",
+  "accent": "#3fae7a",
+  "badge": "The Challenge",
+  "receiptTitle": "Christmas Day Bumper: The Challenge"
+};
+window.demoQuestions = [
+  ["In Dickens, what bird do the Cratchits eat before Scrooge's change of heart?", "Goose", "Turkey", "Duck", "Chicken", "The big turkey comes later."],
+  ["What nickname is given to the Sunday when British cooks traditionally make the Christmas pudding?", "Stir-up Sunday", "Pudding Sunday", "Spoon Sunday", "", "Everyone gets a turn with the spoon."],
+  ["Which sweet tin took its name from a J. M. Barrie play?", "Quality Street", "Roses", "Celebrations", "", "Now fight over the purple one."],
+  ["Which Italian city is panettone from?", "Milan", "Naples", "Venice", "", "Also handy for fashion and football."],
+  ["Slade took Christmas number one in 1973. Whose festive hit stalled at number four?", "Wizzard", "Mud", "Sweet", "T. Rex", "They're still wishing it was every day."],
+  ["Which screen legend died on Christmas Day 1977?", "Charlie Chaplin", "Buster Keaton", "Groucho Marx", "", "Said plenty without saying a word."],
+  ["Santa's reindeer still have antlers on Christmas Eve. What does that suggest they are?", "Female", "Male", "", "", "Who else would get the job done overnight?"],
+  ["Who was crowned emperor in Rome on Christmas Day in the year 800?", "Charlemagne", "Constantine", "Justinian", "", "King of the Franks with a very big promotion."],
+  ["Which two Gospels tell the story of Jesus's birth?", "Matthew and Luke", "Mark and John", "Matthew and Mark", "", "The other two skip straight to the grown-up."],
+  ["Which instrument gives the “Dance of the Sugar Plum Fairy” its tinkle?", "Celesta", "Glockenspiel", "Harpsichord", "Xylophone", "Looks like a small piano, sounds like a fairy."],
+  ["Which record kept “Fairytale of New York” off Christmas number one in 1987?", "Pet Shop Boys, “Always on My Mind”", "T'Pau, “China in Your Hand”", "Rick Astley, “When I Fall in Love”", "", "Two Londoners borrowed a song Elvis had sung."],
+  ["Who was the jolly boss young Scrooge was apprenticed to?", "Fezziwig", "Topper", "Dick Wilkins", "Old Joe", "He threw the sort of office party Scrooge never would."],
+  ["Who narrated the 1966 TV cartoon “How the Grinch Stole Christmas!”?", "Boris Karloff", "Vincent Price", "Orson Welles", "Thurl Ravenscroft", "He voiced the Grinch too. Horror was his day job."],
+  ["Which leader resigned on television on Christmas Day 1991?", "Mikhail Gorbachev", "Boris Yeltsin", "Nicolae Ceaușescu", "", "His job was about to stop existing."],
+  ["Which space telescope was launched on Christmas Day 2021?", "James Webb", "Hubble", "Kepler", "", "The best present any astronomer unwrapped that year."],
+  ["Which river did George Washington cross on Christmas night 1776?", "Delaware", "Potomac", "Hudson", "", "A surprise visit nobody on the other side wanted."],
+  ["In which city was the Terry's Chocolate Orange first made?", "York", "Birmingham", "Bristol", "Norwich", "Vikings got there first."],
+  ["Who wrote the words for the first royal Christmas broadcast in 1932?", "Rudyard Kipling", "J. M. Barrie", "Thomas Hardy", "", "He also gave us Mowgli."],
+  ["Which American colony fined people five shillings for celebrating Christmas?", "Massachusetts Bay", "Virginia", "Maryland", "", "Puritans. Even taking the day off could cost you."],
+  ["Which American writer of “Rip Van Winkle” also popularised old English Christmas customs?", "Washington Irving", "Mark Twain", "Edgar Allan Poe", "", "His first name is a capital."],
+  ["In 1965, astronauts played “Jingle Bells” in orbit with sleigh bells and which smuggled instrument?", "Harmonica", "Kazoo", "Tin whistle", "Ukulele", "First they reported a UFO. The pilot was Santa."],
+  ["Which London confectioner is credited with inventing the Christmas cracker?", "Tom Smith", "Joseph Fry", "Joseph Terry", "John Cadbury", "Blame him for the paper hats era."],
+  ["Who wrote the songs for “The Muppet Christmas Carol”?", "Paul Williams", "Randy Newman", "Alan Menken", "", "He also co-wrote “The Rainbow Connection”."],
+  ["In “Only Fools and Horses”, whose long-lost watch finally makes Del Boy a millionaire?", "John Harrison", "Thomas Tompion", "Abraham-Louis Breguet", "", "This time next year came at last."],
+  ["What was the name of the young woman who broke off her engagement to Scrooge?", "Belle", "Fan", "Martha", "", "She saw he loved money more."],
+  ["Which two wretched children hide beneath the robe of the Ghost of Christmas Present?", "Ignorance and Want", "Greed and Envy", "Hunger and Fear", "", "Dickens wasn't being subtle."],
+  ["Who is the first ghost to visit Scrooge?", "Jacob Marley", "The Ghost of Christmas Past", "The Ghost of Christmas Present", "", "Careful. Business partners count."],
+  ["The word “Advent” comes from a Latin word meaning what?", "Arrival", "Waiting", "Candle", "", "Something, or someone, is on the way."],
+  ["Who is credited with staging the first nativity scene, in 1223?", "Francis of Assisi", "Thomas Becket", "Augustine of Canterbury", "", "He was good with animals."],
+  ["According to Matthew's Gospel, how many wise men visited?", "It doesn't say", "Three", "Twelve", "", "Count the gifts, then read it again."]
+];

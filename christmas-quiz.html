@@ -278,7 +278,11 @@ body{background:var(--bg-deep);color:var(--text-primary);font-family:'Montserrat
 <script>
 (function () {
   var q = (new URLSearchParams(location.search).get('quiz') || '').toLowerCase();
-  if (/^(family|friends)-\d{2}$/.test(q)) {
+  // Bumpers open at midnight NZ time on 25 December (11:00 UTC on the 24th). Add &preview=1 to test early.
+  var bumper = /^bumper-(family|friends)$/.test(q);
+  if (bumper && Date.now() < Date.UTC(2026, 11, 24, 11) && !/[?&]preview=1/.test(location.search)) {
+    document.getElementById('landing-screen').innerHTML = '<p style="margin:40px 16px;text-align:center;font-size:.85rem">The bumper quiz opens at the start of Christmas Day.<br><br><a href="christmas.html" style="color:var(--genre-gold)">Back to Christmas Fun</a></p>';
+  } else if (bumper || /^(family|friends)-\d{2}$/.test(q)) {
     document.write('<script src="xmas-' + q + '-data.js?v=xmas.1"><\/script><script src="christmas-quiz.js?v=xmas.1"><\/script>');
   } else {
     document.getElementById('landing-screen').innerHTML = '<p style="margin:40px 16px;text-align:center;font-size:.85rem">That quiz was not found.<br><br><a href="christmas.html" style="color:var(--genre-gold)">Back to Christmas Fun</a></p>';

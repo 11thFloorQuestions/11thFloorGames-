@@ -3,13 +3,13 @@
 // Change the settings below to rebrand. Do not remove a comma, bracket or quote or the quiz will say so.
 window.demoConfig = {
   "id": "xmas_family_16",
-  "title": "Quiz 16",
+  "title": "1 January",
   "kicker": "Christmas · For Everyone",
   "sub": "A 10-question Christmas quiz for the whole family",
   "hostName": "Quizmaster",
   "accent": "#e5484d",
   "badge": "For Everyone",
-  "receiptTitle": "Christmas Quiz 16: For Everyone"
+  "receiptTitle": "Christmas Quiz, 1 January: For Everyone"
 };
 
 window.demoQuestions = [
