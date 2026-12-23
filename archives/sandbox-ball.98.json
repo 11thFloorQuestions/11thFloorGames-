@@ -1,0 +1,86 @@
+{
+  "setId": 97,
+  "date": "2026-12-23",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently top of the Premier League table, Wednesday, 23rd December 2026?",
+      "options": ["Manchester City", "Brighton", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "They sit six points clear at the summit on 37 points from 16 matches, having won 11, drawn 4, and lost just 1."
+    },
+    {
+      "id": 2,
+      "question": "Who is sitting bottom of the PL on Wednesday, 23rd December?",
+      "options": ["Crystal Palace", "Sunderland", "Ipswich Town", "Manchester United"],
+      "answer": "Manchester United",
+      "clue": "The 20-time English champions who play their home matches at Old Trafford.",
+      "funFact": "They sit at the foot of the table with 11 points from 16 games, having conceded 35 goals across 2 wins, 5 draws, and 9 defeats."
+    },
+    {
+      "id": 3,
+      "question": "Which club boasts the best goal difference (+21) and fewest goals conceded (11) in the Premier League after 16 games, despite sitting 3rd in the table?",
+      "options": ["Liverpool", "Brighton & Hove Albion"],
+      "answer": "Brighton & Hove Albion",
+      "clue": "Nicknamed \"The Seagulls,\" this South Coast club plays its home matches at the Amex Stadium.",
+      "funFact": "They have matched Manchester City's attacking tally of 32 goals scored while keeping the tightest defence in the division, sitting on 30 points."
+    },
+    {
+      "id": 4,
+      "question": "Who leads the Premier League Golden Glove race with 10 clean sheets in their first 16 appearances of the 2026–27 season?",
+      "options": ["James Trafford", "David Raya", "Bart Verbruggen"],
+      "answer": "Bart Verbruggen",
+      "clue": "Brighton & Hove Albion's Netherlands international goalkeeper.",
+      "funFact": "He has kept a shutout in more than 60% of his league outings so far this campaign, anchoring the division's stingiest defence."
+    },
+    {
+      "id": 5,
+      "question": "Which midfielder leads the entire Premier League in assists (7) after 16 games of the 2026/27 season?",
+      "options": ["Declan Rice", "Bruno Fernandes", "Johan Manzambi"],
+      "answer": "Johan Manzambi",
+      "clue": "A Swiss international midfielder wearing the number 44 shirt at Villa Park.",
+      "funFact": "He joined Aston Villa in the summer of 2026 from SC Freiburg—Villa's UEFA Europa League final opponents—and quickly became their chief creator."
+    },
+    {
+      "id": 6,
+      "question": "Which club surprisingly averages the most shots per match (19.13) in the PL this season?",
+      "options": ["Sunderland", "Nottingham Forest", "Manchester United"],
+      "answer": "Manchester United",
+      "clue": "Known as \"The Red Devils,\" they are the only side in the league sitting on 11 points after 16 rounds.",
+      "funFact": "Despite peppering opposition goals with nearly 20 efforts per game, their poor conversion rate and defensive lapses have left them 20th in the table."
+    },
+    {
+      "id": 7,
+      "question": "What squad number does Johan Manzambi wear for Aston Villa?",
+      "options": ["33", "44"],
+      "answer": "44",
+      "clue": "An even double-digit number consisting of two identical fours.",
+      "funFact": "He took over this shirt ahead of the 2026–27 campaign after Boubacar Kamara vacated it to switch to the number 8 jersey."
+    },
+    {
+      "id": 8,
+      "question": "What year did José Mourinho last manage in the Premier League?",
+      "options": ["2025", "2019", "2021"],
+      "answer": "2021",
+      "clue": "The year the delayed Euro 2020 tournament took place.",
+      "funFact": "His final match in the English top flight was a 2–2 draw away at Everton in April 2021 while in charge of Tottenham Hotspur—just six days before the EFL Cup final."
+    },
+    {
+      "id": 9,
+      "question": "Which newly promoted side sits highest in the Premier League table at 9th place with 24 points after 16 matches?",
+      "options": ["Coventry City", "Ipswich Town", "Hull City"],
+      "answer": "Hull City",
+      "clue": "Nicknamed \"The Tigers,\" this East Yorkshire club plays its home matches at the MKM Stadium.",
+      "funFact": "With 6 wins, 6 draws, and only 4 defeats, they sit comfortably in the top half—eight points above Coventry City and twelve clear of Ipswich Town."
+    },
+    {
+      "id": 10,
+      "question": "Which club has picked up the most yellow cards in the Premier League after 16 matchweeks with 48 yellow cards and 0 red cards?",
+      "options": ["Manchester City", "Everton", "Hull City"],
+      "answer": "Hull City",
+      "clue": "This newly promoted East Yorkshire club plays its home matches in black and amber stripes.",
+      "funFact": "Averaging exactly three bookings per match, their aggressive pressing has made them the most cautioned side in the division—yet somehow nobody has been sent off."
+    }
+  ]
+}
