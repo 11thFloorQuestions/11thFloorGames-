@@ -1,0 +1,86 @@
+{
+  "setId": 98,
+  "date": "2026-12-24",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently bottom of the Premier League table, Thursday, 24th December 2026?",
+      "options": ["Sunderland", "Crystal Palace", "Manchester United"],
+      "answer": "Manchester United",
+      "clue": "The 20-time English champions who play their home matches at Old Trafford.",
+      "funFact": "They sit 20th on 11 points from 16 matches (2 wins, 5 draws, 9 defeats) with a -14 goal difference heading into Christmas Day."
+    },
+    {
+      "id": 2,
+      "question": "Who is currently top of the Scottish Premiership, Thursday, 24th December 2026?",
+      "options": ["Celtic", "Hearts", "Rangers"],
+      "answer": "Rangers",
+      "clue": "A Glasgow powerhouse that plays its home matches at Ibrox Stadium and wears royal blue.",
+      "funFact": "They lead the table on 45 points from 18 matches, holding a two-point advantage over second-placed Celtic with just one league defeat all season."
+    },
+    {
+      "id": 3,
+      "question": "On this day in football history, 24th December 1968, which Northern Irish Manchester United player was awarded the Ballon d'Or?",
+      "options": ["Bobby Charlton", "Denis Law", "George Best"],
+      "answer": "George Best",
+      "clue": "A dazzling winger nicknamed \"The Fifth Beatle\" who famously starred in Manchester United's 1968 European Cup triumph.",
+      "funFact": "He became the first Northern Irishman to win the prize—edging out teammate Bobby Charlton (61 points to 53)—and completed a clean sweep for Manchester United's \"Holy Trinity\" after Law (1964) and Charlton (1966)."
+    },
+    {
+      "id": 4,
+      "question": "Which Scottish-sounding Argentine and Liverpool player celebrates his birthday today, 24th December?",
+      "options": ["James McConnell", "Conor Bradley", "Alexis Mac Allister"],
+      "answer": "Alexis Mac Allister",
+      "clue": "A World Cup-winning central midfielder whose surname originates from Scottish and Irish ancestry.",
+      "funFact": "Born in Santa Rosa, Argentina, on 24 December 1998, he won the 2022 FIFA World Cup with Argentina before joining Liverpool from Brighton & Hove Albion."
+    },
+    {
+      "id": 5,
+      "question": "Which club boasts the best goal difference in the Premier League at +21 (32 goals scored, 11 conceded) after 16 matches?",
+      "options": ["Brentford", "Liverpool", "Brighton & Hove Albion"],
+      "answer": "Brighton & Hove Albion",
+      "clue": "Nicknamed \"The Seagulls,\" this South Coast club plays its home matches at the Amex Stadium.",
+      "funFact": "Sitting 3rd in the table on 30 points, their +21 goal difference is seven better than leaders Arsenal (+14) and ten better than second-placed Manchester City (+11)."
+    },
+    {
+      "id": 6,
+      "question": "Which club surprisingly averages the most shots per match (19.13) in the PL this season?",
+      "options": ["Sunderland", "Nottingham Forest", "Manchester United"],
+      "answer": "Manchester United",
+      "clue": "Known as \"The Red Devils,\" this North West giant plays at Old Trafford.",
+      "funFact": "Despite peppering opposition goals with nearly 20 efforts a game, poor finishing and defensive lapses have left them bottom of the table on 11 points."
+    },
+    {
+      "id": 7,
+      "question": "What squad number does birthday boy Alexis Mac Allister wear for Liverpool?",
+      "options": ["11", "12", "10"],
+      "answer": "10",
+      "clue": "An even double-digit number sitting right between nine and eleven.",
+      "funFact": "He inherited this iconic jersey upon arriving at Anfield in 2023, wearing the same number he previously sported at Brighton (while wearing number 20 for Argentina)."
+    },
+    {
+      "id": 8,
+      "question": "What year did Carlo Ancelotti last manage in the Premier League?",
+      "options": ["2025", "2019", "2021"],
+      "answer": "2021",
+      "clue": "The year the delayed Euro 2020 tournament took place.",
+      "funFact": "He departed Everton in June 2021 after a 10th-place finish to return to Real Madrid for a second spell in charge."
+    },
+    {
+      "id": 9,
+      "question": "Following a 4-0 loss to Brighton on December 20, 2026, which club dismissed manager Gary O'Neil to become the third Premier League team to sack their manager in 2026–27?",
+      "options": ["Coventry City", "Hull City", "Ipswich Town"],
+      "answer": "Ipswich Town",
+      "clue": "Nicknamed \"The Tractor Boys,\" this Suffolk club plays its home matches at Portman Road.",
+      "funFact": "The defeat left them stuck in 19th place on 12 points from 16 matches—with just 3 wins and a -17 goal difference."
+    },
+    {
+      "id": 10,
+      "question": "Which PL club has picked up the most red cards in all competitions so far this season (5)?",
+      "options": ["Hull City", "Manchester City", "Leeds United", "Manchester United"],
+      "answer": "Manchester United",
+      "clue": "The 20-time English champions sitting in 20th place on 11 points.",
+      "funFact": "Their disciplinary woes have only compounded a nightmare campaign that sees them bottom of the Premier League at Christmas."
+    }
+  ]
+}
