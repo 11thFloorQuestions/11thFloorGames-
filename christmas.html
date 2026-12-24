@@ -287,6 +287,12 @@
         .hub-btn-num.demo { color: var(--tile); }
 
         /* Christmas Fun: compact tiles in the archive grid */
+        /* Christmas Day frame: red dots outside, green dots inside */
+        .xmas-day { width: 100%; box-sizing: border-box; padding: 12px; border: 4px dotted #e5484d; border-radius: 18px; outline: 4px dotted #2fbf71; outline-offset: -10px; background: linear-gradient(135deg, rgba(229,72,77,0.14), rgba(47,191,113,0.14)); }
+        .xmas-day-title { text-align: center; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; margin: 6px 0 10px; color: #f4d67a; }
+        .xmas-day .btn-hub-option, .xmas-day .btn-hub-option:hover { border: 2px dashed #2fbf71; }
+        .xmas-day .btn-hub-option:first-child, .xmas-day .btn-hub-option:first-child:hover { border-color: #e5484d; }
+
         .xmas-archive .btn-hub-option { padding: 10px 6px; }
         .xmas-archive .hub-btn-game { font-size: 0.85rem; }
 
@@ -545,7 +551,6 @@
             function bumperTile(track) {
                 var live = Date.now() >= BUMPER_OPENS;
                 var e = el(live ? 'a' : 'div', 'btn-hub-option demo');
-                e.style.borderColor = 'rgba(' + rgb(track.accent) + ',0.3)';
                 e.style.setProperty('--tile', track.accent);
                 if (live) { e.href = 'christmas-quiz.html?quiz=bumper-' + track.id; }
                 else { e.setAttribute('aria-disabled', 'true'); e.style.opacity = '0.55'; e.style.cursor = 'default'; }
@@ -584,20 +589,22 @@
                 if (!ms[0] && !ms[1]) { root.appendChild(note('The quizzes could not load. Reload the page to try again.')); return; }
                 var plans = TRACKS.map(function (t, i) { return plan(t, ms[i], key); });
 
-                // 1. Today's two quizzes
-                root.appendChild(label("TODAY\u2019S QUIZZES", false));
+                // 1. The Christmas Day bumpers, at the top in their own festive frame
+                if (Date.now() < BUMPER_ENDS) {
+                    var frame = box('xmas-day');
+                    frame.appendChild(el('div', 'xmas-day-title', '\uD83C\uDF84 Christmas Day Bumper \uD83C\uDF81'));
+                    var bb = el('div', 'hub-wide-box');
+                    TRACKS.forEach(function (t) { bb.appendChild(bumperTile(t)); });
+                    frame.appendChild(bb);
+                }
+
+                // 2. Today's two quizzes
+                root.appendChild(label("TODAY\u2019S QUIZZES", true));
                 var live = box();
                 TRACKS.forEach(function (t, i) {
                     if (plans[i].today) live.appendChild(liveTile(t, plans[i].today, plans[i].tag));
                     else live.appendChild(note(t.empty));
                 });
-
-                // 2. The Christmas Day teaser
-                if (Date.now() < BUMPER_ENDS) {
-                    root.appendChild(label('CHRISTMAS DAY', true));
-                    var bb = box();
-                    TRACKS.forEach(function (t) { bb.appendChild(bumperTile(t)); });
-                }
 
                 // 3. One archive for both, newest first
                 root.appendChild(label('ARCHIVE', true));
