@@ -76,7 +76,7 @@
     },
     {
       "id": 10,
-      "question": "Which PL club has run the greatest distance on average per match in the PL so far this season?" 120.3 ,
+      "question": "Which PL club has run the greatest distance on average per match in the PL so far this season?",
       "options": ["Hull City", "Manchester United", "Leeds United", "Arsenal"],
       "answer": "Arsenal",
       "clue": "This North London club plays its home matches at the Emirates Stadium.",
