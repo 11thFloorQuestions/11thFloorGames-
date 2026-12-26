@@ -1,38 +1,38 @@
 {
-  "setId": 99,
-  "date": "2026-12-25",
+  "setId": 100,
+  "date": "2026-12-26",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently bottom of the Premier League table, Christmas Day 2026?",
+      "question": "Who is currently bottom of the Premier League table, 26th December 2026?",
       "options": ["Sunderland", "Crystal Palace", "Manchester United"],
       "answer": "Manchester United",
       "clue": "The 20-time English champions who play their home matches at Old Trafford.",
-      "funFact": "They sit 20th on 11 points from 16 matches, becoming only the 3rd team in recent history to spend Christmas Day at the foot of the table while trying to avoid joining the 16 sides who have been relegated from this position."
+      "funFact": "They sit 20th on 11 points from 16 matches, becoming a rare heavyweight side to spend Boxing Day at the foot of the table as they try to avoid relegation."
     },
     {
       "id": 2,
-      "question": "Who is currently top of the Championship, Christmas Day 2026?",
-      "options": ["Wolves", "West Brom", "Middlesbrough"],
-      "answer": "Middlesbrough",
-      "clue": "A Teesside club nicknamed \"Boro\" that plays its home matches at the Riverside Stadium.",
-      "funFact": "They lead the second-tier standings with 45 points from 22 matches (13 wins, 6 draws, 3 losses), sitting three points clear of Wolves, West Brom, and Stoke City."
+      "question": "Which Oxford United manager and Welsh ex-Arsenal midfielder celebrates his birthday today, 26th December 2026 (36)?",
+      "options": ["Theo Walcott", "Leighton Baines", "Aaron Ramsey"],
+      "answer": "Aaron Ramsey",
+      "clue": "A former Wales captain nicknamed \"Rambo\" who also played for Juventus and Cardiff City.",
+      "funFact": "Born in Caerphilly on Boxing Day 1990, he scored FA Cup final-winning goals for Arsenal in both 2014 and 2017 during his 11-year spell in North London."
     },
     {
       "id": 3,
-      "question": "On this day in football history, 25th December 1979, which English player, playing in Germany, was awarded the Ballon d'Or?",
-      "options": ["Sean Dyche", "Vinnie Jones", "Kevin Keegan"],
-      "answer": "Kevin Keegan",
-      "clue": "A two-time European Footballer of the Year nicknamed \"Mighty Mouse,\" who also managed Newcastle United and England.",
-      "funFact": "He won his second consecutive Ballon d'Or while starring for Hamburger SV, having helped fire the German club to the 1978–79 Bundesliga title."
+      "question": "On this day in football history, Boxing Day 1993, which Liverpool player and teenage sensation scored two goals, announcing his PL arrival?",
+      "options": ["Michael Owen", "Steven Gerrard", "Robbie Fowler"],
+      "answer": "Robbie Fowler",
+      "clue": "A clinical left-footed Scouse striker affectionately nicknamed \"God\" by the Anfield faithful.",
+      "funFact": "Scoring twice in a 3–1 win over Sheffield United at age 18, he went on to net 163 Premier League goals—including a then-record 4-minute, 33-second hat-trick against Arsenal the following season."
     },
     {
       "id": 4,
-      "question": "Which Scottish midfielder, ex-Coventry, Leeds, and Liverpool player, celebrates his birthday today, 25th December (62)?",
-      "options": ["Ally McCoist", "Gary McAllister"],
-      "answer": "Gary McAllister",
-      "clue": "A set-piece specialist who famously scored a 44-yard winning free-kick in the Merseyside derby at Goodison Park.",
-      "funFact": "Born in Motherwell on Christmas Day 1964, he joined Liverpool at age 35 on a free transfer and played a starring role in their historic 2000–01 cup treble."
+      "question": "On this day in football history, Boxing Day 2012, Javier Hernández struck a late winner in Sir Alex Ferguson's final Boxing Day in charge at Old Trafford. What was his nickname?",
+      "options": ["Chicatatita", "Chico", "Chicharito"],
+      "answer": "Chicharito",
+      "clue": "A Spanish nickname meaning \"Little Pea.\"",
+      "funFact": "His 90th-minute goal sealed a dramatic 4–3 comeback victory over Newcastle United, cementing his reputation as one of the Premier League's ultimate penalty-box poachers."
     },
     {
       "id": 5,
@@ -44,35 +44,35 @@
     },
     {
       "id": 6,
-      "question": "Who is the second-highest scorer in the PL so far this season after Erling Haaland?",
-      "options": ["Nicolas Jackson", "Alexander Isak", "Dominic Calvert-Lewin"],
-      "answer": "Dominic Calvert-Lewin",
-      "clue": "An English striker who formerly led the line for Everton before moving to Elland Road.",
-      "funFact": "His clinical form in front of goal—highlighted by a brace against Fulham—has powered Leeds United's strong top-half campaign and put him firmly in the Golden Boot chase."
+      "question": "Who is the second-highest scoring defender in the PL so far this season?",
+      "options": ["Virgil van Dijk", "Gabriel Magalhães", "Maxim De Cuyper"],
+      "answer": "Maxim De Cuyper",
+      "clue": "A left-footed Belgian defender who plays his home matches at the Amex Stadium.",
+      "funFact": "The attacking Belgian full-back has been a major creative and goalscoring threat from the flank during Brighton & Hove Albion's impressive 2026–27 campaign."
     },
     {
       "id": 7,
-      "question": "What squad number did birthday boy Gary McAllister wear for Liverpool?",
-      "options": ["29", "31", "21"],
-      "answer": "21",
-      "clue": "An odd double-digit number equal to three multiplied by seven.",
-      "funFact": "He wore this squad number during both of his seasons at Anfield between 2000 and 2002, winning five trophies along the way."
+      "question": "What squad number does Virgil van Dijk wear for Liverpool?",
+      "options": ["2", "24", "4"],
+      "answer": "4",
+      "clue": "An even single-digit number equal to two multiplied by two.",
+      "funFact": "He took this classic centre-back's shirt upon joining Liverpool in January 2018 and has worn it while captaining the club to major domestic and European silverware."
     },
     {
       "id": 8,
-      "question": "What year did Arsène Wenger last manage in the Premier League?",
-      "options": ["2025", "2021", "2015", "2018"],
-      "answer": "2018",
-      "clue": "The year the FIFA World Cup was held in Russia.",
-      "funFact": "He brought the curtain down on his legendary 22-year Arsenal reign in May 2018 with a 1–0 away victory over Huddersfield Town."
+      "question": "What year did Robbie Fowler last play in the Premier League?",
+      "options": ["2010", "2012", "2016", "2008"],
+      "answer": "2008",
+      "clue": "The year the Summer Olympic Games were held in Beijing.",
+      "funFact": "His final top-flight appearance came in December 2008 as a late substitute for Blackburn Rovers against Wigan Athletic before he later moved to Australia's A-League."
     },
     {
       "id": 9,
-      "question": "Which is the only team currently without a permanent manager?",
-      "options": ["Coventry City", "Hull City", "Ipswich Town"],
-      "answer": "Ipswich Town",
-      "clue": "Nicknamed \"The Tractor Boys,\" this Suffolk club plays its home matches at Portman Road.",
-      "funFact": "They entered the search for a new boss after dismissing Gary O'Neil following a 4–0 defeat to Brighton on December 20, leaving them 19th on 12 points."
+      "question": "What nationality is Liverpool player Bradley Barcola?",
+      "options": ["Italian", "Swedish", "Dutch", "French"],
+      "answer": "French",
+      "clue": "He represents the European nation whose capital city is Paris.",
+      "funFact": "Born in Lyon, the pacy winger rose through Olympique Lyonnais' academy before starring for Paris Saint-Germain and earning senior international caps for Les Bleus."
     },
     {
       "id": 10,
