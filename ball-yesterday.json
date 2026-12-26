@@ -1,86 +1,86 @@
 {
-  "setId": 98,
-  "date": "2026-12-24",
+  "setId": 99,
+  "date": "2026-12-25",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently bottom of the Premier League table, Thursday, 24th December 2026?",
+      "question": "Who is currently bottom of the Premier League table, Christmas Day 2026?",
       "options": ["Sunderland", "Crystal Palace", "Manchester United"],
       "answer": "Manchester United",
       "clue": "The 20-time English champions who play their home matches at Old Trafford.",
-      "funFact": "They sit 20th on 11 points from 16 matches (2 wins, 5 draws, 9 defeats) with a -14 goal difference heading into Christmas Day."
+      "funFact": "They sit 20th on 11 points from 16 matches, becoming only the 3rd team in recent history to spend Christmas Day at the foot of the table while trying to avoid joining the 16 sides who have been relegated from this position."
     },
     {
       "id": 2,
-      "question": "Who is currently top of the Scottish Premiership, Thursday, 24th December 2026?",
-      "options": ["Celtic", "Hearts", "Rangers"],
-      "answer": "Rangers",
-      "clue": "A Glasgow powerhouse that plays its home matches at Ibrox Stadium and wears royal blue.",
-      "funFact": "They lead the table on 45 points from 18 matches, holding a two-point advantage over second-placed Celtic with just one league defeat all season."
+      "question": "Who is currently top of the Championship, Christmas Day 2026?",
+      "options": ["Wolves", "West Brom", "Middlesbrough"],
+      "answer": "Middlesbrough",
+      "clue": "A Teesside club nicknamed \"Boro\" that plays its home matches at the Riverside Stadium.",
+      "funFact": "They lead the second-tier standings with 45 points from 22 matches (13 wins, 6 draws, 3 losses), sitting three points clear of Wolves, West Brom, and Stoke City."
     },
     {
       "id": 3,
-      "question": "On this day in football history, 24th December 1968, which Northern Irish Manchester United player was awarded the Ballon d'Or?",
-      "options": ["Bobby Charlton", "Denis Law", "George Best"],
-      "answer": "George Best",
-      "clue": "A dazzling winger nicknamed \"The Fifth Beatle\" who famously starred in Manchester United's 1968 European Cup triumph.",
-      "funFact": "He became the first Northern Irishman to win the prize—edging out teammate Bobby Charlton (61 points to 53)—and completed a clean sweep for Manchester United's \"Holy Trinity\" after Law (1964) and Charlton (1966)."
+      "question": "On this day in football history, 25th December 1979, which English player, playing in Germany, was awarded the Ballon d'Or?",
+      "options": ["Sean Dyche", "Vinnie Jones", "Kevin Keegan"],
+      "answer": "Kevin Keegan",
+      "clue": "A two-time European Footballer of the Year nicknamed \"Mighty Mouse,\" who also managed Newcastle United and England.",
+      "funFact": "He won his second consecutive Ballon d'Or while starring for Hamburger SV, having helped fire the German club to the 1978–79 Bundesliga title."
     },
     {
       "id": 4,
-      "question": "Which Scottish-sounding Argentine and Liverpool player celebrates his birthday today, 24th December?",
-      "options": ["James McConnell", "Conor Bradley", "Alexis Mac Allister"],
-      "answer": "Alexis Mac Allister",
-      "clue": "A World Cup-winning central midfielder whose surname originates from Scottish and Irish ancestry.",
-      "funFact": "Born in Santa Rosa, Argentina, on 24 December 1998, he won the 2022 FIFA World Cup with Argentina before joining Liverpool from Brighton & Hove Albion."
+      "question": "Which Scottish midfielder, ex-Coventry, Leeds, and Liverpool player, celebrates his birthday today, 25th December (62)?",
+      "options": ["Ally McCoist", "Gary McAllister"],
+      "answer": "Gary McAllister",
+      "clue": "A set-piece specialist who famously scored a 44-yard winning free-kick in the Merseyside derby at Goodison Park.",
+      "funFact": "Born in Motherwell on Christmas Day 1964, he joined Liverpool at age 35 on a free transfer and played a starring role in their historic 2000–01 cup treble."
     },
     {
       "id": 5,
-      "question": "Which club boasts the best goal difference in the Premier League at +21 (32 goals scored, 11 conceded) after 16 matches?",
-      "options": ["Brentford", "Liverpool", "Brighton & Hove Albion"],
-      "answer": "Brighton & Hove Albion",
-      "clue": "Nicknamed \"The Seagulls,\" this South Coast club plays its home matches at the Amex Stadium.",
-      "funFact": "Sitting 3rd in the table on 30 points, their +21 goal difference is seven better than leaders Arsenal (+14) and ten better than second-placed Manchester City (+11)."
+      "question": "How many assists has Haaland produced so far this season in the Premier League?",
+      "options": ["2", "5", "7", "0"],
+      "answer": "0",
+      "clue": "The digit representing none at all.",
+      "funFact": "Despite sitting comfortably atop the Golden Boot race with 15 goals, the Norwegian striker has operated purely as a finisher without registering a single league assist so far."
     },
     {
       "id": 6,
-      "question": "Which club surprisingly averages the most shots per match (19.13) in the PL this season?",
-      "options": ["Sunderland", "Nottingham Forest", "Manchester United"],
-      "answer": "Manchester United",
-      "clue": "Known as \"The Red Devils,\" this North West giant plays at Old Trafford.",
-      "funFact": "Despite peppering opposition goals with nearly 20 efforts a game, poor finishing and defensive lapses have left them bottom of the table on 11 points."
+      "question": "Who is the second-highest scorer in the PL so far this season after Erling Haaland?",
+      "options": ["Nicolas Jackson", "Alexander Isak", "Dominic Calvert-Lewin"],
+      "answer": "Dominic Calvert-Lewin",
+      "clue": "An English striker who formerly led the line for Everton before moving to Elland Road.",
+      "funFact": "His clinical form in front of goal—highlighted by a brace against Fulham—has powered Leeds United's strong top-half campaign and put him firmly in the Golden Boot chase."
     },
     {
       "id": 7,
-      "question": "What squad number does birthday boy Alexis Mac Allister wear for Liverpool?",
-      "options": ["11", "12", "10"],
-      "answer": "10",
-      "clue": "An even double-digit number sitting right between nine and eleven.",
-      "funFact": "He inherited this iconic jersey upon arriving at Anfield in 2023, wearing the same number he previously sported at Brighton (while wearing number 20 for Argentina)."
+      "question": "What squad number did birthday boy Gary McAllister wear for Liverpool?",
+      "options": ["29", "31", "21"],
+      "answer": "21",
+      "clue": "An odd double-digit number equal to three multiplied by seven.",
+      "funFact": "He wore this squad number during both of his seasons at Anfield between 2000 and 2002, winning five trophies along the way."
     },
     {
       "id": 8,
-      "question": "What year did Carlo Ancelotti last manage in the Premier League?",
-      "options": ["2025", "2019", "2021"],
-      "answer": "2021",
-      "clue": "The year the delayed Euro 2020 tournament took place.",
-      "funFact": "He departed Everton in June 2021 after a 10th-place finish to return to Real Madrid for a second spell in charge."
+      "question": "What year did Arsène Wenger last manage in the Premier League?",
+      "options": ["2025", "2021", "2015", "2018"],
+      "answer": "2018",
+      "clue": "The year the FIFA World Cup was held in Russia.",
+      "funFact": "He brought the curtain down on his legendary 22-year Arsenal reign in May 2018 with a 1–0 away victory over Huddersfield Town."
     },
     {
       "id": 9,
-      "question": "Following a 4-0 loss to Brighton on December 20, 2026, which club dismissed manager Gary O'Neil to become the third Premier League team to sack their manager in 2026–27?",
+      "question": "Which is the only team currently without a permanent manager?",
       "options": ["Coventry City", "Hull City", "Ipswich Town"],
       "answer": "Ipswich Town",
       "clue": "Nicknamed \"The Tractor Boys,\" this Suffolk club plays its home matches at Portman Road.",
-      "funFact": "The defeat left them stuck in 19th place on 12 points from 16 matches—with just 3 wins and a -17 goal difference."
+      "funFact": "They entered the search for a new boss after dismissing Gary O'Neil following a 4–0 defeat to Brighton on December 20, leaving them 19th on 12 points."
     },
     {
       "id": 10,
-      "question": "Which PL club has picked up the most red cards in all competitions so far this season (5)?",
-      "options": ["Hull City", "Manchester City", "Leeds United", "Manchester United"],
-      "answer": "Manchester United",
-      "clue": "The 20-time English champions sitting in 20th place on 11 points.",
-      "funFact": "Their disciplinary woes have only compounded a nightmare campaign that sees them bottom of the Premier League at Christmas."
+      "question": "Which PL club has picked up the most yellow cards in the PL so far this season?",
+      "options": ["Everton", "Manchester United", "Leeds United", "Hull City"],
+      "answer": "Hull City",
+      "clue": "This newly promoted East Yorkshire club plays its home matches in black and amber stripes.",
+      "funFact": "Averaging three bookings per game, they have racked up 48 yellow cards across their opening 16 fixtures—yet somehow haven't received a single red card."
     }
   ]
 }
