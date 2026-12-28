@@ -1,86 +1,86 @@
 {
-  "setId": 100,
-  "date": "2026-12-26",
+  "setId": 101,
+  "date": "2026-12-27",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently bottom of the Premier League table, 26th December 2026?",
-      "options": ["Sunderland", "Crystal Palace", "Manchester United"],
-      "answer": "Manchester United",
-      "clue": "The 20-time English champions who play their home matches at Old Trafford.",
-      "funFact": "They sit 20th on 11 points from 16 matches, becoming a rare heavyweight side to spend Boxing Day at the foot of the table as they try to avoid relegation."
+      "question": "Who is currently top of the Premier League table, Sunday, 27th December 2026?",
+      "options": ["Manchester City", "Liverpool", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "They sit clear at the summit of the Premier League table heading into the final fixtures of 2026."
     },
     {
       "id": 2,
-      "question": "Which Oxford United manager and Welsh ex-Arsenal midfielder celebrates his birthday today, 26th December 2026 (36)?",
-      "options": ["Theo Walcott", "Leighton Baines", "Aaron Ramsey"],
-      "answer": "Aaron Ramsey",
-      "clue": "A former Wales captain nicknamed \"Rambo\" who also played for Juventus and Cardiff City.",
-      "funFact": "Born in Caerphilly on Boxing Day 1990, he scored FA Cup final-winning goals for Arsenal in both 2014 and 2017 during his 11-year spell in North London."
+      "question": "Which ex-Everton hard-man striker celebrates his birthday today, 27th December 2026 (55)?",
+      "options": ["Tim Cahill", "Phil Neville", "Duncan Ferguson"],
+      "answer": "Duncan Ferguson",
+      "clue": "A towering Scottish forward affectionately nicknamed \"Big Dunc\" who also had two spells as Everton's caretaker manager.",
+      "funFact": "Born in Stirling on 27 December 1971, he scored 60 Premier League goals for Everton across two spells—becoming the first Scotsman to reach that milestone—and famously won the 1995 FA Cup at Goodison Park."
     },
     {
       "id": 3,
-      "question": "On this day in football history, Boxing Day 1993, which Liverpool player and teenage sensation scored two goals, announcing his PL arrival?",
-      "options": ["Michael Owen", "Steven Gerrard", "Robbie Fowler"],
-      "answer": "Robbie Fowler",
-      "clue": "A clinical left-footed Scouse striker affectionately nicknamed \"God\" by the Anfield faithful.",
-      "funFact": "Scoring twice in a 3–1 win over Sheffield United at age 18, he went on to net 163 Premier League goals—including a then-record 4-minute, 33-second hat-trick against Arsenal the following season."
+      "question": "In the first of the Boxing Day matches yesterday, Aston Villa beat which PL team 2-0?",
+      "options": ["Newcastle United", "Coventry City", "Leeds United"],
+      "answer": "Leeds United",
+      "clue": "Nicknamed \"The Whites,\" this Yorkshire club plays its home matches at Elland Road.",
+      "funFact": "The clean-sheet victory on Boxing Day kept Unai Emery's side firmly in the hunt for the European places heading into the New Year."
     },
     {
       "id": 4,
-      "question": "On this day in football history, Boxing Day 2012, Javier Hernández struck a late winner in Sir Alex Ferguson's final Boxing Day in charge at Old Trafford. What was his nickname?",
-      "options": ["Chicatatita", "Chico", "Chicharito"],
-      "answer": "Chicharito",
-      "clue": "A Spanish nickname meaning \"Little Pea.\"",
-      "funFact": "His 90th-minute goal sealed a dramatic 4–3 comeback victory over Newcastle United, cementing his reputation as one of the Premier League's ultimate penalty-box poachers."
+      "question": "Brighton thrashed Fulham yesterday (Boxing Day); what was the score?",
+      "options": ["0-5", "0-3", "0-4"],
+      "answer": "0-4",
+      "clue": "A four-goal away victory in which the home side failed to find the net.",
+      "funFact": "The Seagulls paired another ruthless four-goal attacking display with yet another clean sheet to boost their division-leading goal difference."
     },
     {
       "id": 5,
-      "question": "How many assists has Haaland produced so far this season in the Premier League?",
-      "options": ["2", "5", "7", "0"],
-      "answer": "0",
-      "clue": "The digit representing none at all.",
-      "funFact": "Despite sitting comfortably atop the Golden Boot race with 15 goals, the Norwegian striker has operated purely as a finisher without registering a single league assist so far."
+      "question": "How many assists has Haaland produced so far this season in the Premier League? (He got one on Boxing Day!)",
+      "options": ["2", "8", "10", "1"],
+      "answer": "1",
+      "clue": "The single-digit number representing a solitary assist.",
+      "funFact": "After spending the first half of the campaign strictly as a finisher, he finally broke his league assist duck during Manchester City's Boxing Day win."
     },
     {
       "id": 6,
-      "question": "Who is the second-highest scoring defender in the PL so far this season?",
-      "options": ["Virgil van Dijk", "Gabriel Magalhães", "Maxim De Cuyper"],
-      "answer": "Maxim De Cuyper",
-      "clue": "A left-footed Belgian defender who plays his home matches at the Amex Stadium.",
-      "funFact": "The attacking Belgian full-back has been a major creative and goalscoring threat from the flank during Brighton & Hove Albion's impressive 2026–27 campaign."
+      "question": "Whom did Manchester City beat yesterday (Boxing Day)?",
+      "options": ["Hull City", "Ipswich Town", "Newcastle United"],
+      "answer": "Newcastle United",
+      "clue": "Nicknamed \"The Magpies,\" this North East club plays its home matches at St James' Park.",
+      "funFact": "All three points on Boxing Day kept Enzo Maresca's side right in the title chase behind leaders Arsenal."
     },
     {
       "id": 7,
-      "question": "What squad number does Virgil van Dijk wear for Liverpool?",
-      "options": ["2", "24", "4"],
-      "answer": "4",
-      "clue": "An even single-digit number equal to two multiplied by two.",
-      "funFact": "He took this classic centre-back's shirt upon joining Liverpool in January 2018 and has worn it while captaining the club to major domestic and European silverware."
+      "question": "What squad number does Erling Haaland wear for Manchester City?",
+      "options": ["19", "29", "9"],
+      "answer": "9",
+      "clue": "The traditional single-digit striker's number sitting right between eight and ten.",
+      "funFact": "He inherited this classic centre-forward's shirt upon joining City from Borussia Dortmund in 2022, following in the footsteps of Gabriel Jesus."
     },
     {
       "id": 8,
-      "question": "What year did Robbie Fowler last play in the Premier League?",
-      "options": ["2010", "2012", "2016", "2008"],
-      "answer": "2008",
-      "clue": "The year the Summer Olympic Games were held in Beijing.",
-      "funFact": "His final top-flight appearance came in December 2008 as a late substitute for Blackburn Rovers against Wigan Athletic before he later moved to Australia's A-League."
+      "question": "What year did Frank Lampard last play in the Premier League?",
+      "options": ["2010", "2012", "2015"],
+      "answer": "2015",
+      "clue": "The year right in the middle of the 2010s decade.",
+      "funFact": "He closed out his 609-game Premier League career in May 2015 while playing for Manchester City, scoring in his final appearance against Southampton before moving to New York City FC."
     },
     {
       "id": 9,
-      "question": "What nationality is Liverpool player Bradley Barcola?",
-      "options": ["Italian", "Swedish", "Dutch", "French"],
-      "answer": "French",
-      "clue": "He represents the European nation whose capital city is Paris.",
-      "funFact": "Born in Lyon, the pacy winger rose through Olympique Lyonnais' academy before starring for Paris Saint-Germain and earning senior international caps for Les Bleus."
+      "question": "What nationality is Brighton & Hove Albion defender Maxim De Cuyper?",
+      "options": ["Italian", "French", "Tunisian", "Belgian"],
+      "answer": "Belgian",
+      "clue": "He represents the European nation known as the Red Devils, whose capital city is Brussels.",
+      "funFact": "An attack-minded left-back who rose through Club Brugge's academy, he became a regular fixture for his national team before making the move to the Amex Stadium."
     },
     {
       "id": 10,
-      "question": "Which PL club has picked up the most yellow cards in the PL so far this season?",
-      "options": ["Everton", "Manchester United", "Leeds United", "Hull City"],
-      "answer": "Hull City",
-      "clue": "This newly promoted East Yorkshire club plays its home matches in black and amber stripes.",
-      "funFact": "Averaging three bookings per game, they have racked up 48 yellow cards across their opening 16 fixtures—yet somehow haven't received a single red card."
+      "question": "Which PL club has run the greatest distance on average per match in the PL so far this season?",
+      "options": ["Hull City", "Manchester United", "Leeds United", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "Their relentless off-the-ball work rate and high-pressing intensity have been a driving force behind their run to the top of the table heading into the New Year."
     }
   ]
 }
