@@ -1,0 +1,86 @@
+{
+  "setId": 101,
+  "date": "2026-12-27",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently top of the Premier League table, Sunday, 27th December 2026?",
+      "options": ["Manchester City", "Liverpool", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "They sit clear at the summit of the Premier League table heading into the final fixtures of 2026."
+    },
+    {
+      "id": 2,
+      "question": "Which ex-Everton hard-man striker celebrates his birthday today, 27th December 2026 (55)?",
+      "options": ["Tim Cahill", "Phil Neville", "Duncan Ferguson"],
+      "answer": "Duncan Ferguson",
+      "clue": "A towering Scottish forward affectionately nicknamed \"Big Dunc\" who also had two spells as Everton's caretaker manager.",
+      "funFact": "Born in Stirling on 27 December 1971, he scored 60 Premier League goals for Everton across two spells—becoming the first Scotsman to reach that milestone—and famously won the 1995 FA Cup at Goodison Park."
+    },
+    {
+      "id": 3,
+      "question": "In the first of the Boxing Day matches yesterday, Aston Villa beat which PL team 2-0?",
+      "options": ["Newcastle United", "Coventry City", "Leeds United"],
+      "answer": "Leeds United",
+      "clue": "Nicknamed \"The Whites,\" this Yorkshire club plays its home matches at Elland Road.",
+      "funFact": "The clean-sheet victory on Boxing Day kept Unai Emery's side firmly in the hunt for the European places heading into the New Year."
+    },
+    {
+      "id": 4,
+      "question": "Brighton thrashed Fulham yesterday (Boxing Day); what was the score?",
+      "options": ["0-5", "0-3", "0-4"],
+      "answer": "0-4",
+      "clue": "A four-goal away victory in which the home side failed to find the net.",
+      "funFact": "The Seagulls paired another ruthless four-goal attacking display with yet another clean sheet to boost their division-leading goal difference."
+    },
+    {
+      "id": 5,
+      "question": "How many assists has Haaland produced so far this season in the Premier League? (He got one on Boxing Day!)",
+      "options": ["2", "8", "10", "1"],
+      "answer": "1",
+      "clue": "The single-digit number representing a solitary assist.",
+      "funFact": "After spending the first half of the campaign strictly as a finisher, he finally broke his league assist duck during Manchester City's Boxing Day win."
+    },
+    {
+      "id": 6,
+      "question": "Whom did Manchester City beat yesterday (Boxing Day)?",
+      "options": ["Hull City", "Ipswich Town", "Newcastle United"],
+      "answer": "Newcastle United",
+      "clue": "Nicknamed \"The Magpies,\" this North East club plays its home matches at St James' Park.",
+      "funFact": "All three points on Boxing Day kept Enzo Maresca's side right in the title chase behind leaders Arsenal."
+    },
+    {
+      "id": 7,
+      "question": "What squad number does Erling Haaland wear for Manchester City?",
+      "options": ["19", "29", "9"],
+      "answer": "9",
+      "clue": "The traditional single-digit striker's number sitting right between eight and ten.",
+      "funFact": "He inherited this classic centre-forward's shirt upon joining City from Borussia Dortmund in 2022, following in the footsteps of Gabriel Jesus."
+    },
+    {
+      "id": 8,
+      "question": "What year did Frank Lampard last play in the Premier League?",
+      "options": ["2010", "2012", "2015"],
+      "answer": "2015",
+      "clue": "The year right in the middle of the 2010s decade.",
+      "funFact": "He closed out his 609-game Premier League career in May 2015 while playing for Manchester City, scoring in his final appearance against Southampton before moving to New York City FC."
+    },
+    {
+      "id": 9,
+      "question": "What nationality is Brighton & Hove Albion defender Maxim De Cuyper?",
+      "options": ["Italian", "French", "Tunisian", "Belgian"],
+      "answer": "Belgian",
+      "clue": "He represents the European nation known as the Red Devils, whose capital city is Brussels.",
+      "funFact": "An attack-minded left-back who rose through Club Brugge's academy, he became a regular fixture for his national team before making the move to the Amex Stadium."
+    },
+    {
+      "id": 10,
+      "question": "Which PL club has run the greatest distance on average per match in the PL so far this season?",
+      "options": ["Hull City", "Manchester United", "Leeds United", "Arsenal"],
+      "answer": "Arsenal",
+      "clue": "This North London club plays its home matches at the Emirates Stadium.",
+      "funFact": "Their relentless off-the-ball work rate and high-pressing intensity have been a driving force behind their run to the top of the table heading into the New Year."
+    }
+  ]
+}
