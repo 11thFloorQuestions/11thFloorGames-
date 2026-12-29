@@ -1,86 +1,86 @@
 {
-  "setId": 102,
-  "date": "2026-12-29",
+  "setId": 103,
+  "date": "2026-12-30",
   "questions": [
     {
       "id": 1,
-      "question": "Who is currently bottom of the Premier League table, Tuesday, 29th December 2026?",
-      "options": ["Manchester United", "Fulham", "Crystal Palace", "Ipswich Town"],
-      "answer": "Ipswich Town",
-      "clue": "Nicknamed \"The Tractor Boys,\" this Suffolk club plays its home matches at Portman Road.",
-      "funFact": "Having dismissed Gary O'Neil earlier in the month, they have dropped to 20th place heading into the final days of December."
+      "question": "Who is currently second in the Premier League table, Wednesday, 30th December 2026?",
+      "options": ["Liverpool", "Brighton & Hove Albion", "Manchester City"],
+      "answer": "Manchester City",
+      "clue": "Known as \"The Citizens,\" this sky-blue Manchester club plays its home matches at the Etihad Stadium.",
+      "funFact": "They remain right in the title chase heading into the New Year, chasing leaders Arsenal at the top of the table."
     },
     {
       "id": 2,
-      "question": "Who scored Man Utd’s second goal on Sunday against Forest?",
-      "options": ["Bruno Fernandes", "Harry Maguire", "Marcus Rashford"],
-      "answer": "Marcus Rashford",
-      "clue": "An English forward born in Wythenshawe who wears the number 10 shirt at Old Trafford.",
-      "funFact": "A product of Manchester United's academy, he became the youngest Englishman to score on his debut in major European competition and earned his first senior England cap in 2016."
+      "question": "Leeds United beat which promoted club 5–0 last night (Tuesday)?",
+      "options": ["Coventry City", "Ipswich Town", "Hull City"],
+      "answer": "Hull City",
+      "clue": "Nicknamed \"The Tigers,\" this East Yorkshire club wears black and amber stripes.",
+      "funFact": "The visitors delivered a ruthless five-goal rout away from home at the MKM Stadium, keeping a clean sheet in the process."
     },
     {
       "id": 3,
-      "question": "Kieron Dyer celebrates his birthday today, 29th December (48). Which National League club does he manage?",
-      "options": ["Hartlepool United", "Kidderminster Harriers", "Southend United"],
-      "answer": "Southend United",
-      "clue": "A coastal Essex club nicknamed \"The Shrimpers\" that plays its home matches at Roots Hall.",
-      "funFact": "Born in Ipswich on 29 December 1978, he earned 33 senior caps for England and represented the Three Lions at both the 2002 and 2006 FIFA World Cups."
+      "question": "Everton managed a rare point last night with a draw against which team?",
+      "options": ["Newcastle United", "Spurs", "Manchester City"],
+      "answer": "Manchester City",
+      "clue": "Managed by Enzo Maresca, this club plays its home matches at the Etihad Stadium.",
+      "funFact": "The Toffees held firm for a hard-fought 0–0 stalemate at the Hill Dickinson Stadium to frustrate the title contenders."
     },
     {
       "id": 4,
-      "question": "Who scored a hat-trick for Chelsea on Sunday?",
-      "options": ["Cole Palmer", "Morgan Rogers", "João Pedro"],
-      "answer": "João Pedro",
-      "clue": "A versatile Brazilian forward who previously starred in the Premier League for Watford and Brighton & Hove Albion.",
-      "funFact": "The clinical treble powered Chelsea to an emphatic three points in front of their supporters during the busy festive schedule."
+      "question": "Who was England’s 1966 World Cup-winning goalkeeper, who celebrates his birthday today, 30th December?",
+      "options": ["David Seaman", "Ray Clemence", "Gordon Banks"],
+      "answer": "Gordon Banks",
+      "clue": "A legendary English shot-stopper who played club football for Leicester City and Stoke City.",
+      "funFact": "Born in Sheffield on 30 December 1937, he earned 73 caps for England, was named FIFA Goalkeeper of the Year six times, and famously produced the \"Save of the Century\" against Pelé at the 1970 World Cup."
     },
     {
       "id": 5,
-      "question": "What nationality is Thomas Frank?",
-      "options": ["German", "Dutch", "Danish"],
-      "answer": "Danish",
-      "clue": "He hails from the Scandinavian nation known as the \"Red and White,\" whose capital is Copenhagen.",
-      "funFact": "Before managing in the Premier League, he led his country's U16, U17, and U19 national teams and later managed Brøndby IF in the Superliga."
+      "question": "Who scored Leeds United’s first goal last night (Tuesday)?",
+      "options": ["Sean Longstaff", "Harry Wilson", "Dominic Calvert-Lewin"],
+      "answer": "Dominic Calvert-Lewin",
+      "clue": "An English striker who formerly led the line for Everton before moving to Elland Road.",
+      "funFact": "His clinical opener set Leeds on their way to a commanding 5–0 away win and strengthened his hold on second place in the Golden Boot race."
     },
     {
       "id": 6,
-      "question": "Who is Brighton & Hove Albion’s top scorer so far this season after 17 matches?",
-      "options": ["Charalampos Kostoulas", "Pascal Groß"],
-      "answer": "Pascal Groß",
-      "clue": "Brighton's experienced German captain who wears the number 13 shirt.",
-      "funFact": "Known for his pinpoint set-piece deliveries and trademark \"Cruyff turn,\" the veteran midfielder returned to lead the Seagulls' attack and creativity from the middle of the park."
+      "question": "What country is Omar Marmoush, the Tottenham striker, from?",
+      "options": ["Iraq", "Algeria", "Turkey", "Egypt"],
+      "answer": "Egypt",
+      "clue": "He represents the seven-time Africa Cup of Nations winners known as \"The Pharaohs.\"",
+      "funFact": "Born in Cairo, the pacey forward made his name in the Bundesliga with Wolfsburg and Eintracht Frankfurt before bringing his finishing prowess to the Premier League."
     },
     {
       "id": 7,
-      "question": "What squad number did Kieron Dyer wear for Newcastle United?",
-      "options": ["4", "14", "8"],
-      "answer": "8",
-      "clue": "An even single-digit central midfielder's number sitting right between seven and nine.",
-      "funFact": "During his eight-year spell at St James' Park from 1999 to 2007, he made 250 appearances across all competitions and was named in the PFA Team of the Year for 2002–03."
+      "question": "What squad number does Omar Marmoush wear for Tottenham Hotspur?",
+      "options": ["12", "20", "22"],
+      "answer": "22",
+      "clue": "An even double-digit number equal to eleven multiplied by two.",
+      "funFact": "He wears a double-digit number made up of two identical twos as he leads the attacking line in North London."
     },
     {
       "id": 8,
-      "question": "What year did Eric Cantona last play in the Premier League?",
-      "options": ["2001", "2002", "1997"],
-      "answer": "1997",
-      "clue": "The year Tony Blair became UK Prime Minister and Titanic was released in cinemas.",
-      "funFact": "He made his final appearance in a 2–0 win over West Ham United on 11 May 1997 before stunning the football world by retiring just a week shy of his 31st birthday."
+      "question": "What year did Sadio Mané last play in the Premier League?",
+      "options": ["2019", "2024", "2022"],
+      "answer": "2022",
+      "clue": "The year the FIFA World Cup was held in Qatar.",
+      "funFact": "He departed Liverpool for Bayern Munich in the summer of 2022 after scoring 111 Premier League goals across his spells with Southampton and the Reds."
     },
     {
       "id": 9,
-      "question": "What nationality is Brighton & Hove Albion captain Pascal Groß?",
-      "options": ["Belgian", "French", "Danish", "German"],
-      "answer": "German",
-      "clue": "He represents the four-time FIFA World Cup-winning nation known as Die Mannschaft.",
-      "funFact": "Born in Mannheim, he spent his early career in the Bundesliga with Hoffenheim and Ingolstadt before earning his first senior international cap at age 32 in 2023."
+      "question": "How many different clubs have won the Premier League?",
+      "options": ["5", "6", "7"],
+      "answer": "7",
+      "clue": "The odd single-digit number sitting right between six and eight.",
+      "funFact": "Since the league rebranded in 1992, the trophy has been lifted by Manchester United, Blackburn Rovers, Arsenal, Chelsea, Manchester City, Leicester City, and Liverpool."
     },
     {
       "id": 10,
-      "question": "Which PL club has consistently played the oldest average team so far this season (27.4 years)?",
-      "options": ["Manchester United", "Aston Villa", "Hull City"],
-      "answer": "Hull City",
-      "clue": "Nicknamed \"The Tigers,\" this East Yorkshire club plays its home matches at the MKM Stadium.",
-      "funFact": "Relying on seasoned campaigners and physical resilience, the newly promoted Tigers have used their experience to punch well above their weight in the top flight."
+      "question": "Which PL club consistently has the highest attendance so far this season?",
+      "options": ["Tottenham Hotspur", "Manchester City", "Manchester United"],
+      "answer": "Manchester United",
+      "clue": "Known as \"The Red Devils,\" this club plays its home matches at Old Trafford.",
+      "funFact": "Despite sitting near the foot of the table, their loyal fanbase continues to pack out the largest club stadium in the Premier League week after week."
     }
   ]
 }
