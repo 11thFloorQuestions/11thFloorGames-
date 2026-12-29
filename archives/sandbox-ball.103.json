@@ -1,0 +1,86 @@
+{
+  "setId": 102,
+  "date": "2026-12-29",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who is currently bottom of the Premier League table, Tuesday, 29th December 2026?",
+      "options": ["Manchester United", "Fulham", "Crystal Palace", "Ipswich Town"],
+      "answer": "Ipswich Town",
+      "clue": "Nicknamed \"The Tractor Boys,\" this Suffolk club plays its home matches at Portman Road.",
+      "funFact": "Having dismissed Gary O'Neil earlier in the month, they have dropped to 20th place heading into the final days of December."
+    },
+    {
+      "id": 2,
+      "question": "Who scored Man Utd’s second goal on Sunday against Forest?",
+      "options": ["Bruno Fernandes", "Harry Maguire", "Marcus Rashford"],
+      "answer": "Marcus Rashford",
+      "clue": "An English forward born in Wythenshawe who wears the number 10 shirt at Old Trafford.",
+      "funFact": "A product of Manchester United's academy, he became the youngest Englishman to score on his debut in major European competition and earned his first senior England cap in 2016."
+    },
+    {
+      "id": 3,
+      "question": "Kieron Dyer celebrates his birthday today, 29th December (48). Which National League club does he manage?",
+      "options": ["Hartlepool United", "Kidderminster Harriers", "Southend United"],
+      "answer": "Southend United",
+      "clue": "A coastal Essex club nicknamed \"The Shrimpers\" that plays its home matches at Roots Hall.",
+      "funFact": "Born in Ipswich on 29 December 1978, he earned 33 senior caps for England and represented the Three Lions at both the 2002 and 2006 FIFA World Cups."
+    },
+    {
+      "id": 4,
+      "question": "Who scored a hat-trick for Chelsea on Sunday?",
+      "options": ["Cole Palmer", "Morgan Rogers", "João Pedro"],
+      "answer": "João Pedro",
+      "clue": "A versatile Brazilian forward who previously starred in the Premier League for Watford and Brighton & Hove Albion.",
+      "funFact": "The clinical treble powered Chelsea to an emphatic three points in front of their supporters during the busy festive schedule."
+    },
+    {
+      "id": 5,
+      "question": "What nationality is Thomas Frank?",
+      "options": ["German", "Dutch", "Danish"],
+      "answer": "Danish",
+      "clue": "He hails from the Scandinavian nation known as the \"Red and White,\" whose capital is Copenhagen.",
+      "funFact": "Before managing in the Premier League, he led his country's U16, U17, and U19 national teams and later managed Brøndby IF in the Superliga."
+    },
+    {
+      "id": 6,
+      "question": "Who is Brighton & Hove Albion’s top scorer so far this season after 17 matches?",
+      "options": ["Charalampos Kostoulas", "Pascal Groß"],
+      "answer": "Pascal Groß",
+      "clue": "Brighton's experienced German captain who wears the number 13 shirt.",
+      "funFact": "Known for his pinpoint set-piece deliveries and trademark \"Cruyff turn,\" the veteran midfielder returned to lead the Seagulls' attack and creativity from the middle of the park."
+    },
+    {
+      "id": 7,
+      "question": "What squad number did Kieron Dyer wear for Newcastle United?",
+      "options": ["4", "14", "8"],
+      "answer": "8",
+      "clue": "An even single-digit central midfielder's number sitting right between seven and nine.",
+      "funFact": "During his eight-year spell at St James' Park from 1999 to 2007, he made 250 appearances across all competitions and was named in the PFA Team of the Year for 2002–03."
+    },
+    {
+      "id": 8,
+      "question": "What year did Eric Cantona last play in the Premier League?",
+      "options": ["2001", "2002", "1997"],
+      "answer": "1997",
+      "clue": "The year Tony Blair became UK Prime Minister and Titanic was released in cinemas.",
+      "funFact": "He made his final appearance in a 2–0 win over West Ham United on 11 May 1997 before stunning the football world by retiring just a week shy of his 31st birthday."
+    },
+    {
+      "id": 9,
+      "question": "What nationality is Brighton & Hove Albion captain Pascal Groß?",
+      "options": ["Belgian", "French", "Danish", "German"],
+      "answer": "German",
+      "clue": "He represents the four-time FIFA World Cup-winning nation known as Die Mannschaft.",
+      "funFact": "Born in Mannheim, he spent his early career in the Bundesliga with Hoffenheim and Ingolstadt before earning his first senior international cap at age 32 in 2023."
+    },
+    {
+      "id": 10,
+      "question": "Which PL club has consistently played the oldest average team so far this season (27.4 years)?",
+      "options": ["Manchester United", "Aston Villa", "Hull City"],
+      "answer": "Hull City",
+      "clue": "Nicknamed \"The Tigers,\" this East Yorkshire club plays its home matches at the MKM Stadium.",
+      "funFact": "Relying on seasoned campaigners and physical resilience, the newly promoted Tigers have used their experience to punch well above their weight in the top flight."
+    }
+  ]
+}
