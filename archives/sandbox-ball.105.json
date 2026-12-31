@@ -1,0 +1,86 @@
+{
+  "setId": 104,
+  "date": "2026-12-31",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Sitting with 33 points, who is currently fourth in the Premier League table, Thursday, 31st December 2026?",
+      "options": ["Brighton & Hove Albion", "Manchester City", "Liverpool"],
+      "answer": "Liverpool",
+      "clue": "The famous Merseyside club that plays its home matches at Anfield.",
+      "funFact": "Moving up from sixth to fourth on New Year's Eve, they have now finished the calendar year inside the top four in 10 of their last 11 seasons."
+    },
+    {
+      "id": 2,
+      "question": "Liverpool came from behind to beat which team 2–5 last night (Wednesday)?",
+      "options": ["Newcastle United", "Ipswich Town", "Aston Villa"],
+      "answer": "Aston Villa",
+      "clue": "A West Midlands club that plays its home matches at Villa Park.",
+      "funFact": "Liverpool became the first team in Premier League history to win an away match by a margin of three goals after trailing by two goals."
+    },
+    {
+      "id": 3,
+      "question": "Ipswich Town were thrashed at home by Chelsea last night (Wednesday); what was the score?",
+      "options": ["0–5", "0–4"],
+      "answer": "0–4",
+      "clue": "A four-goal away win in which the home side failed to score.",
+      "funFact": "Moisés Caicedo set Chelsea on their way with a brace at Portman Road before Morgan Rogers and João Pedro added late goals to wrap up a dominant clean-sheet victory."
+    },
+    {
+      "id": 4,
+      "question": "Arsenal won last night, taking them how many points ahead of their nearest rivals?",
+      "options": ["8 points", "4 points", "3 points", "6 points"],
+      "answer": "6 points",
+      "clue": "An even single-digit number representing half a dozen points.",
+      "funFact": "The Gunners lead the table on 41 points from 18 matches, holding a comfortable cushion over second-placed Manchester City (35 points) heading into the New Year."
+    },
+    {
+      "id": 5,
+      "question": "Which Manchester United legend celebrates his birthday today, 31st December?",
+      "options": ["Mark Goldbridge", "Robbie Savage", "Sir Alex Ferguson"],
+      "answer": "Sir Alex Ferguson",
+      "clue": "The legendary Scottish manager who famously masterminded Manchester United's 1999 treble.",
+      "funFact": "Born in Govan, Glasgow, on 31 December 1941, he turns 85 today and remains the most decorated manager in English football history, winning 38 trophies—including 13 Premier League titles—during his 26-year reign at Old Trafford."
+    },
+    {
+      "id": 6,
+      "question": "Which former England squad player was sent off for Aston Villa last night?",
+      "options": ["Ross Barkley", "Tammy Abraham", "Tyrone Mings"],
+      "answer": "Tyrone Mings",
+      "clue": "A towering left-footed English centre-back who joined Aston Villa from Bournemouth in 2019.",
+      "funFact": "His dismissal changed the complexion of the match at Villa Park, allowing Liverpool to surge back from two goals down and score five unanswered goals."
+    },
+    {
+      "id": 7,
+      "question": "What squad number does Tyrone Mings wear for Aston Villa?",
+      "options": ["12", "25", "5"],
+      "answer": "5",
+      "clue": "An odd single-digit defender's number sitting right between four and six.",
+      "funFact": "He originally wore number 40 during his initial loan spell at Villa Park before switching to this classic centre-back's shirt upon signing permanently in 2019."
+    },
+    {
+      "id": 8,
+      "question": "What year did birthday boy Sir Alex Ferguson last manage in the Premier League?",
+      "options": ["2017", "2020", "2011", "2013"],
+      "answer": "2013",
+      "clue": "The year Manchester United won their 20th—and most recent—English top-flight league title.",
+      "funFact": "His 1,500th and final game in charge of Manchester United ended in a chaotic 5–5 draw away at West Bromwich Albion on 19 May 2013."
+    },
+    {
+      "id": 9,
+      "question": "Which is the youngest club in the Premier League, formed in 1919?",
+      "options": ["Brighton & Hove Albion", "Hull City", "Coventry City", "Leeds United"],
+      "answer": "Leeds United",
+      "clue": "Nicknamed \"The Whites,\" this Yorkshire club plays its home matches at Elland Road.",
+      "funFact": "They were founded in October 1919 following the forced dissolution of Leeds City F.C. after a financial scandal involving illegal payments to players during World War I."
+    },
+    {
+      "id": 10,
+      "question": "Which team is bottom of the PL today, Thursday, 31st December 2026?",
+      "options": ["Manchester United", "Crystal Palace", "Ipswich Town"],
+      "answer": "Ipswich Town",
+      "clue": "Nicknamed \"The Tractor Boys,\" this Suffolk club plays its home matches at Portman Road.",
+      "funFact": "They sit 20th on 13 points from 18 matches, locked on the same points total as Fulham (18th) and Crystal Palace (19th) but trailing on goal difference (-21)."
+    }
+  ]
+}
